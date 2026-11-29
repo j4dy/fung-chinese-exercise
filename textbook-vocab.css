@@ -412,3 +412,122 @@
   font-size: 2.6rem;
   line-height: 1;
 }
+
+/* Drag & Drop Icon-Word Match Subgame */
+.drag-match-hint {
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+  margin: 0 0 0.75rem;
+}
+
+.drag-words-pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  padding: 0.9rem;
+  background: #fffbeb;
+  border: 2px dashed #f59e0b;
+  border-radius: 16px;
+  margin-bottom: 1rem;
+  min-height: 76px;
+}
+
+.drag-word-chip-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.drag-word-chip {
+  min-height: 48px;
+  padding: 0.5rem 0.95rem;
+  border-radius: 12px;
+  border: 2px solid #0d9488;
+  background: #ffffff;
+  color: #0f766e;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: grab;
+  user-select: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: transform 0.1s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.drag-word-chip:active {
+  cursor: grabbing;
+}
+
+.drag-word-chip.selected-chip {
+  background: #0d9488;
+  color: #ffffff;
+  box-shadow: 0 0 0 3px #99f6e4;
+}
+
+.drag-word-chip.dragging {
+  opacity: 0.5;
+}
+
+.drag-drop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.85rem;
+}
+
+.drop-icon-card {
+  background: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  text-align: center;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+}
+
+.drop-icon-card.drag-over {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+  transform: scale(1.02);
+}
+
+.drop-icon-card.matched {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.drop-icon-card.wrong-drop {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.drop-icon-emoji {
+  font-size: 2.9rem;
+  line-height: 1.1;
+}
+
+.drop-slot-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.45rem 0.65rem;
+  border-radius: 10px;
+  border: 2px dashed #94a3b8;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.drop-icon-card.matched .drop-slot-btn {
+  border-style: solid;
+  border-color: var(--green);
+  background: #ffffff;
+  color: #14532d;
+  font-size: 1.1rem;
+  font-weight: 900;
+  cursor: default;
+}

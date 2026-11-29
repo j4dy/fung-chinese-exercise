@@ -24,6 +24,10 @@
     icon: {
       heading: "🖼️ 第五關：圖示大配對",
       desc: "睇下生詞意思，選出最能代表呢個詞語嘅圖示！"
+    },
+    dragmatch: {
+      heading: "🧲 第六關：圖詞拖放配對",
+      desc: "把上方生詞卡拖放到對應的圖示格仔（亦可以點一下生詞再點圖示格）！"
     }
   };
 
@@ -1236,7 +1240,7 @@
 
   function getBasePool() {
     let pool =
-      state.mode === "challenge" && state.challengeAllChapters
+      (state.mode === "challenge" || state.mode === "dragmatch") && state.challengeAllChapters
         ? ALL_WORDS
         : getCurrentChapter().words.map((w) => ({
             ...w,
@@ -1333,6 +1337,31 @@
         sentence: pickFreshSentence(w, false),
         solved: false
       }));
+      return;
+    }
+
+    if (state.mode === "dragmatch") {
+      const candidates = shuffleArray(pool);
+      const picked = [];
+      const usedIcons = new Set();
+      for (const w of candidates) {
+        if (!usedIcons.has(w.icon)) {
+          usedIcons.add(w.icon);
+          picked.push(w);
+          if (picked.length === 5) break;
+        }
+      }
+      state.deck = [
+        {
+          wordObj: picked[0],
+          kind: "dragmatch",
+          items: picked,
+          wordOrder: shuffleArray(picked),
+          iconOrder: shuffleArray(picked),
+          matchedIds: [],
+          solved: false
+        }
+      ];
       return;
     }
 
@@ -1499,6 +1528,9 @@
     if (item.kind === "icon") {
       return `請選出代表「${w.word}」的圖示。`;
     }
+    if (item.kind === "dragmatch") {
+      return "請把上方的生詞拖放到對應的圖示格仔。";
+    }
     return item.sentence.replace("____", "什麼");
   }
 
@@ -1521,7 +1553,7 @@
     // Show/hide dynamic controls
     const scopeBtn = document.getElementById("tv-scope-btn");
     const rerollBtn = document.getElementById("tv-reroll-btn");
-    scopeBtn.hidden = state.mode !== "challenge";
+    scopeBtn.hidden = state.mode !== "challenge" && state.mode !== "dragmatch";
     rerollBtn.hidden = state.mode === "cards";
 
     if (!state.deck.length) buildDeck();
@@ -1546,7 +1578,173 @@
     const stage = document.getElementById("tv-stage");
     stage.innerHTML = "";
 
-    if (item.kind === "cards") {
+    if (item.kind === "dragmatch") {
+      let selectedWordId = null;
+      const hint = document.createElement("p");
+      hint.className = "drag-match-hint";
+      hint.textContent = "💡 玩法：拖放生詞到下面圖示格仔，或者先點一下生詞、再點一下圖示格仔！（共 5 個隨機配對）";
+      stage.appendChild(hint);
+
+      const poolEl = document.createElement("div");
+      poolEl.className = "drag-words-pool";
+      poolEl.setAttribute("aria-label", "可配對生詞區");
+
+      const gridEl = document.createElement("div");
+      gridEl.className = "drag-drop-grid";
+
+      function attemptMatch(wordId, targetWordObj) {
+        if (!wordId || item.matchedIds.includes(targetWordObj.id)) return;
+        const draggedWord = item.items.find((x) => x.id === wordId);
+        if (!draggedWord) return;
+
+        if (wordId === targetWordObj.id) {
+          item.matchedIds.push(wordId);
+          selectedWordId = null;
+          playTone("correct");
+          markMastered({ wordObj: targetWordObj }, "icon");
+          if (item.matchedIds.length === item.items.length) {
+            item.solved = true;
+            statusEl.textContent = "⭐ 已過關";
+            statusEl.className = "status-badge mastered";
+            showFeedback(true, "🏆 太厲害啦！呢組 5 個圖詞全部配對成功！按「🔄 換一組新題目」再挑戰！");
+          } else {
+            showFeedback(
+              true,
+              `🎉 配對成功！${targetWordObj.icon} ${targetWordObj.word}（${targetWordObj.en}）：${targetWordObj.meaning}`
+            );
+          }
+          renderDragBoard();
+        } else {
+          recordMistake(targetWordObj.id);
+          playTone("wrong");
+          const card = gridEl.querySelector(`[data-target-id="${targetWordObj.id}"]`);
+          if (card) {
+            card.classList.add("wrong-drop");
+            setTimeout(() => card.classList.remove("wrong-drop"), 450);
+          }
+          showFeedback(
+            false,
+            `💡 唔係「${draggedWord.word}」喔！提示：這個圖示代表的意思是「${targetWordObj.meaning}」。`
+          );
+        }
+      }
+
+      function renderDragBoard() {
+        poolEl.innerHTML = "";
+        const remaining = item.wordOrder.filter((w) => !item.matchedIds.includes(w.id));
+        if (!remaining.length) {
+          const doneBanner = document.createElement("div");
+          doneBanner.style.display = "flex";
+          doneBanner.style.alignItems = "center";
+          doneBanner.style.gap = "0.75rem";
+          doneBanner.style.flexWrap = "wrap";
+          const txt = document.createElement("strong");
+          txt.style.color = "#15803d";
+          txt.textContent = "✅ 全部 5 個生詞已經配對完成！";
+          const nextRoundBtn = document.createElement("button");
+          nextRoundBtn.type = "button";
+          nextRoundBtn.className = "primary-btn";
+          nextRoundBtn.textContent = "🔄 再玩新一組（隨機 5 詞）";
+          nextRoundBtn.addEventListener("click", () => {
+            playTone("tap");
+            buildDeck();
+            renderStage();
+          });
+          doneBanner.appendChild(txt);
+          doneBanner.appendChild(nextRoundBtn);
+          poolEl.appendChild(doneBanner);
+        } else {
+          remaining.forEach((w) => {
+            const wrap = document.createElement("div");
+            wrap.className = "drag-word-chip-wrap";
+            const chip = document.createElement("button");
+            chip.type = "button";
+            chip.className = `drag-word-chip${selectedWordId === w.id ? " selected-chip" : ""}`;
+            chip.draggable = true;
+            chip.setAttribute("aria-pressed", String(selectedWordId === w.id));
+            chip.textContent = `${w.word}（${w.pinyin}）`;
+
+            chip.addEventListener("dragstart", (e) => {
+              selectedWordId = w.id;
+              chip.classList.add("dragging");
+              if (e.dataTransfer) {
+                e.dataTransfer.setData("text/plain", w.id);
+                e.dataTransfer.effectAllowed = "move";
+              }
+            });
+            chip.addEventListener("dragend", () => {
+              chip.classList.remove("dragging");
+            });
+            chip.addEventListener("click", () => {
+              playTone("tap");
+              selectedWordId = selectedWordId === w.id ? null : w.id;
+              renderDragBoard();
+            });
+
+            wrap.appendChild(chip);
+            wrap.appendChild(createSpeakBtn(w.word, "🗣️ 讀", chip));
+            poolEl.appendChild(wrap);
+          });
+        }
+
+        gridEl.innerHTML = "";
+        item.iconOrder.forEach((target) => {
+          const isMatched = item.matchedIds.includes(target.id);
+          const card = document.createElement("div");
+          card.className = `drop-icon-card${isMatched ? " matched" : ""}`;
+          card.dataset.targetId = target.id;
+
+          const emoji = document.createElement("div");
+          emoji.className = "drop-icon-emoji";
+          emoji.setAttribute("aria-hidden", "true");
+          emoji.textContent = target.icon;
+
+          const slotBtn = document.createElement("button");
+          slotBtn.type = "button";
+          slotBtn.className = "drop-slot-btn";
+          slotBtn.disabled = isMatched;
+          slotBtn.textContent = isMatched
+            ? `✅ ${target.word}`
+            : selectedWordId
+            ? "📥 點這裏放入生詞"
+            : "把生詞拖到這裏";
+
+          if (!isMatched) {
+            card.addEventListener("dragover", (e) => {
+              e.preventDefault();
+              card.classList.add("drag-over");
+            });
+            card.addEventListener("dragleave", () => {
+              card.classList.remove("drag-over");
+            });
+            card.addEventListener("drop", (e) => {
+              e.preventDefault();
+              card.classList.remove("drag-over");
+              const droppedId = (e.dataTransfer && e.dataTransfer.getData("text/plain")) || selectedWordId;
+              attemptMatch(droppedId, target);
+            });
+            slotBtn.addEventListener("click", () => {
+              if (selectedWordId) {
+                attemptMatch(selectedWordId, target);
+              } else {
+                showFeedback(false, "👆 請先在上方點選一個生詞，或者直接把生詞拖到圖示格仔！");
+              }
+            });
+          }
+
+          card.appendChild(emoji);
+          card.appendChild(slotBtn);
+          if (isMatched) {
+            card.appendChild(createSpeakBtn(target.word, "🗣️ 讀", card));
+          }
+          gridEl.appendChild(card);
+        });
+      }
+
+      renderDragBoard();
+      stage.appendChild(poolEl);
+      stage.appendChild(gridEl);
+    } else if (item.kind === "cards") {
       const card = document.createElement("div");
       card.className = "vocab-flashcard";
 
