@@ -13,8 +13,11 @@ const IDIOMS = [
       "去年暑假和家人去旅行的快樂時光，真是令我難以忘懷。",
       "老師在畢業典禮上送給我們的祝福，教人難以忘懷。"
     ],
-    wrongSentence: "這支普通的鉛筆我昨天剛買，今天就忘記放在哪裏了，太難以忘懷了。",
-    wrongReason: "「難以忘懷」是不容易忘記的意思，既然「今天就忘記了」，就不能用難以忘懷喔！",
+    wrongSentences: [
+      "這支普通的鉛筆我昨天剛買，今天就忘記放在哪裏了，太難以忘懷了。",
+      "他每天刷牙這件小事做完就忘了，對他來說真是難以忘懷。"
+    ],
+    wrongReason: "「難以忘懷」是不容易忘記的意思，既然「忘了」就不能用難以忘懷喔！",
     quizPrompt: "去年在山頂看日出的美麗景色，至今仍令我（　　　　）。"
   },
   {
@@ -31,8 +34,11 @@ const IDIOMS = [
       "他在眾目睽睽之下上台領獎，臉上露出自信的笑容。",
       "小偷竟然敢在眾目睽睽之下偷東西，真是太大膽了！"
     ],
-    wrongSentence: "深夜裏只有他一個人在漆黑的房間睡覺，在眾目睽睽之下夢見了糖果。",
-    wrongReason: "「眾目睽睽」是指很多人的眼睛都在注視著，一個人在漆黑房間睡覺沒有人看，不能用這個成語！",
+    wrongSentences: [
+      "深夜裏只有他一個人在漆黑的房間睡覺，在眾目睽睽之下夢見了糖果。",
+      "他一個人躲在無人的山洞裏看書，四周眾目睽睽，非常安靜。"
+    ],
+    wrongReason: "「眾目睽睽」是指很多人的眼睛都在注視著，一個人在沒人的地方不能用這個成語！",
     quizPrompt: "小偷竟然敢在（　　　　）之下偷東西，真是太大膽了！"
   },
   {
@@ -49,8 +55,11 @@ const IDIOMS = [
       "火警演習時，全校同學排隊下樓，現場真是秩序井然。",
       "圖書館裏的書本擺放得十分整齊，閱讀區也秩序井然。"
     ],
-    wrongSentence: "下課鐘聲一響，同學們在走廊上推來撞去、亂成一團，顯得秩序井然。",
-    wrongReason: "「秩序井然」是指很有條理和次序，推來撞去、亂成一團正好相反！",
+    wrongSentences: [
+      "下課鐘聲一響，同學們在走廊上推來撞去、亂成一團，顯得秩序井然。",
+      "書桌上的書本和文具散落一地，亂七八糟的，看起來秩序井然。"
+    ],
+    wrongReason: "「秩序井然」是指很有條理和次序，亂成一團、亂七八糟正好相反！",
     quizPrompt: "火警演習時，全校同學聽從老師指示排隊下樓，現場（　　　　）。"
   },
   {
@@ -67,8 +76,11 @@ const IDIOMS = [
       "這位大將軍在古代戰場上叱吒風雲，立下不少戰功。",
       "他曾經在國際體壇上叱吒風雲，真是令人佩服。"
     ],
-    wrongSentence: "剛出生的小貓安靜地蜷縮在籃子裏睡午覺，模樣十分叱吒風雲。",
-    wrongReason: "「叱吒風雲」形容威風凜凜、足以左右大局，用來形容睡覺的小貓不適合喔！",
+    wrongSentences: [
+      "剛出生的小貓安靜地蜷縮在籃子裏睡午覺，模樣十分叱吒風雲。",
+      "小螞蟻小心翼翼地搬著一粒麵包屑走回洞裏，顯得叱吒風雲。"
+    ],
+    wrongReason: "「叱吒風雲」形容威風凜凜、足以左右大局，用來形容小貓睡覺或螞蟻搬食物不適合喔！",
     quizPrompt: "這名運動員曾經在國際賽場上（　　　　），贏得多面金牌。"
   },
   {
@@ -85,8 +97,11 @@ const IDIOMS = [
       "雖然他的生活不富裕，但他懂得知足常樂，真是個快樂的人。",
       "爺爺常教導我們要學會感恩和知足常樂。"
     ],
-    wrongSentence: "他已經有了十輛玩具車，卻還是天天哭鬧著要買更多，表現得非常知足常樂。",
-    wrongReason: "「知足常樂」是懂得滿足才會快樂，一直貪心要更多就不是知足了！",
+    wrongSentences: [
+      "他已經有了十輛玩具車，卻還是天天哭鬧著要買更多，表現得非常知足常樂。",
+      "每次拿到零用錢他都嫌太少而發脾氣，真是個知足常樂的孩子。"
+    ],
+    wrongReason: "「知足常樂」是懂得滿足才會快樂，一直貪心或嫌少發脾氣就不是知足了！",
     quizPrompt: "雖然他的生活不富裕，但他懂得（　　　　），每天都過得很開心。"
   },
   {
@@ -103,8 +118,11 @@ const IDIOMS = [
       "為了在游泳比賽中取得好成績，他每天努力練習、力爭上游。",
       "他那種不服輸、力爭上游的精神，真是值得我們學習。"
     ],
-    wrongSentence: "他每天放學後只顧著躺著玩手機，功課一題也不肯寫，一直在力爭上游。",
-    wrongReason: "「力爭上游」是努力爭取進步和領先，偷懶不用功不能說是力爭上游喔！",
+    wrongSentences: [
+      "他每天放學後只顧著躺著玩手機，功課一題也不肯寫，一直在力爭上游。",
+      "比賽還沒開始他就主動認輸退出，大家都稱讚他力爭上游。"
+    ],
+    wrongReason: "「力爭上游」是努力爭取進步和領先，偷懶或不戰而退不能說是力爭上游喔！",
     quizPrompt: "為了在游泳比賽中取得好成績，他每天努力練習，（　　　　）。"
   },
   {
@@ -121,8 +139,11 @@ const IDIOMS = [
       "小華每天早上都練習跳繩，這樣持之以恆，體能一定會變好。",
       "學英文最重要的是每天多讀多聽，持之以恆才會進步。"
     ],
-    wrongSentence: "他學彈鋼琴只練了兩天就嫌太累而放棄了，果然很能持之以恆。",
-    wrongReason: "「持之以恆」是有恆心地堅持到底，練了兩天就放棄正好相反！",
+    wrongSentences: [
+      "他學彈鋼琴只練了兩天就嫌太累而放棄了，果然很能持之以恆。",
+      "她買了畫冊只畫了一頁就丟在一旁不理，做事十分持之以恆。"
+    ],
+    wrongReason: "「持之以恆」是有恆心地堅持到底，做一兩天就放棄正好相反！",
     quizPrompt: "小華每天早上都練習跳繩，只要（　　　　），體能一定會變好。"
   },
   {
@@ -139,8 +160,11 @@ const IDIOMS = [
       "哥哥把最後一塊蛋糕讓給弟弟吃，展現了深厚的手足之情。",
       "他們兩兄弟從小互相照顧，這份手足之情真是令人羨慕。"
     ],
-    wrongSentence: "小強和鄰居養的小狗天天一起散步，他們之間有著深厚的手足之情。",
-    wrongReason: "「手足之情」專指兄弟姊妹之間的親情，不能用來形容人和小狗喔！",
+    wrongSentences: [
+      "小強和鄰居養的小狗天天一起散步，他們之間有著深厚的手足之情。",
+      "他每天都很愛護自己的新書包，對書包有著深厚的手足之情。"
+    ],
+    wrongReason: "「手足之情」專指兄弟姊妹之間的親情，不能用來形容人和小狗或書包喔！",
     quizPrompt: "哥哥把最後一塊蛋糕讓給弟弟吃，展現了深厚的（　　　　）。"
   },
   {
@@ -157,8 +181,11 @@ const IDIOMS = [
       "我和小學同學分開五年後再次遇見，久別重逢，大家都非常開心。",
       "移民多年的表姐終於回來探望我們，家人久別重逢，真是高興。"
     ],
-    wrongSentence: "我們昨天下午才剛一起放學回家，今天早上又在課室見面，算得上久別重逢。",
-    wrongReason: "「久別重逢」是指長久分別之後才再次見面，昨天剛見過就不算久別了！",
+    wrongSentences: [
+      "我們昨天下午才剛一起放學回家，今天早上又在課室見面，算得上久別重逢。",
+      "哥哥剛才走進廚房倒了杯水就出來，和客廳裏的我久別重逢。"
+    ],
+    wrongReason: "「久別重逢」是指長久分別之後才再次見面，剛見過不久就不算久別了！",
     quizPrompt: "我和小學同學分開五年後再次在街上遇見，（　　　　），大家都非常開心。"
   },
   {
@@ -175,8 +202,11 @@ const IDIOMS = [
       "他們是一起長大的好朋友，無論遇到順境還是逆境都同甘共苦。",
       "這支籃球隊的隊員們一起訓練、一起比賽，真正做到了同甘共苦。"
     ],
-    wrongSentence: "他有好玩的遊戲總是自己偷玩，遇到打掃課室卻馬上溜走，和大家同甘共苦。",
-    wrongReason: "「同甘共苦」是有福同享、有難同當，自私獨佔又逃避責任就不是同甘共苦啦！",
+    wrongSentences: [
+      "他有好玩的遊戲總是自己偷玩，遇到打掃課室卻馬上溜走，和大家同甘共苦。",
+      "小美只肯在朋友開生日派對時出現，朋友生病需要幫忙時卻不理不睬，真是同甘共苦。"
+    ],
+    wrongReason: "「同甘共苦」是有福同享、有難同當，自私獨佔又逃避困難就不是同甘共苦啦！",
     quizPrompt: "他們是一起長大的好朋友，無論遇到順境還是逆境都（　　　　）。"
   },
   {
@@ -193,8 +223,11 @@ const IDIOMS = [
       "班主任語重心長地教導我們，做人一定要誠實守信。",
       "爸爸語重心長地提醒我，要懂得珍惜身邊的朋友。"
     ],
-    wrongSentence: "小弟弟生氣地大喊大叫，語重心長地把玩具摔在地上。",
-    wrongReason: "「語重心長」是言辭誠懇、情意深長地勸勉別人，大喊大叫摔玩具並不誠懇！",
+    wrongSentences: [
+      "小弟弟生氣地大喊大叫，語重心長地把玩具摔在地上。",
+      "他隨口開了一個無聊的玩笑就跑開了，說得十分語重心長。"
+    ],
+    wrongReason: "「語重心長」是言辭誠懇、情意深長地勸勉別人，發脾氣摔玩具或隨口開玩笑並不誠懇！",
     quizPrompt: "班主任（　　　　）地教導我們，做人一定要誠實守信。"
   },
   {
@@ -211,8 +244,11 @@ const IDIOMS = [
       "這道數學題我想了半天也不會，經老師指點一下，我立刻茅塞頓開。",
       "讀完這本偵探故事的結局，我才對主角的計畫茅塞頓開。"
     ],
-    wrongSentence: "老師把這道題講解了三遍，我還是完全聽不懂怎麼算，只好茅塞頓開。",
-    wrongReason: "「茅塞頓開」是指突然想通、明白了，如果完全聽不懂就不是茅塞頓開喔！",
+    wrongSentences: [
+      "老師把這道題講解了三遍，我還是完全聽不懂怎麼算，只好茅塞頓開。",
+      "他越看說明書越覺得頭暈迷糊，完全不知道怎麼拼，真是茅塞頓開。"
+    ],
+    wrongReason: "「茅塞頓開」是指突然想通、明白了，如果完全聽不懂或越看越迷糊就不是茅塞頓開喔！",
     quizPrompt: "這道數學題我想了半天也不會，經老師指點一下，我立刻（　　　　）。"
   },
   {
@@ -229,8 +265,11 @@ const IDIOMS = [
       "一次比賽輸了並不可怕，最怕的是從此自暴自棄，不再練習。",
       "媽媽鼓勵我說，即使這次考得不理想，也絕不能自暴自棄。"
     ],
-    wrongSentence: "他雖然跌倒受了傷，但依然每天努力做復健練習走路，大家都誇他自暴自棄。",
-    wrongReason: "「自暴自棄」是放棄自己、不求上進，努力練習復健怎麼會是自暴自棄呢！",
+    wrongSentences: [
+      "他雖然跌倒受了傷，但依然每天努力做復健練習走路，大家都誇他自暴自棄。",
+      "為了考進理想的中學，她每天早起背單詞、複習功課，非常自暴自棄。"
+    ],
+    wrongReason: "「自暴自棄」是放棄自己、不求上進，努力練習復健或用功讀書正好相反！",
     quizPrompt: "一次比賽輸了並不可怕，最怕的是從此（　　　　），不再練習。"
   },
   {
@@ -247,7 +286,10 @@ const IDIOMS = [
       "這家餐廳裝修後，給人的感覺跟以前截然不同，變得十分明亮。",
       "南極的冰雪世界和熱帶雨林的景色真是截然不同。"
     ],
-    wrongSentence: "這兩張影印出來的考卷一模一樣，連一點點差別都沒有，看起來截然不同。",
+    wrongSentences: [
+      "這兩張影印出來的考卷一模一樣，連一點點差別都沒有，看起來截然不同。",
+      "這兩雙同款同色的運動鞋大小也一樣，穿起來截然不同。"
+    ],
     wrongReason: "「截然不同」是指差別非常明顯，一模一樣就完全不能用截然不同囉！",
     quizPrompt: "這家餐廳裝修後，給人的感覺跟以前（　　　　），變得十分明亮。"
   },
@@ -265,8 +307,11 @@ const IDIOMS = [
       "雖然他們是雙胞胎兄弟，但性格卻迥然不同，一個好動，一個文靜。",
       "城市和鄉村的生活節奏迥然不同，各有各的樂趣。"
     ],
-    wrongSentence: "這兩支新買的藍色原子筆顏色、長短和品牌都完全相同，真是迥然不同。",
-    wrongReason: "「迥然不同」是完全不同、相差很遠，兩支完全相同的筆不能用迥然不同！",
+    wrongSentences: [
+      "這兩支新買的藍色原子筆顏色、長短和品牌都完全相同，真是迥然不同。",
+      "今天的天氣和昨天一樣都是晴朗的大太陽，氣溫也一樣，真是迥然不同。"
+    ],
+    wrongReason: "「迥然不同」是完全不同、相差很遠，兩支相同的筆或完全一樣的天氣不能用迥然不同！",
     quizPrompt: "雖然他們是雙胞胎兄弟，但性格卻（　　　　），一個好動，一個文靜。"
   },
   {
@@ -283,8 +328,11 @@ const IDIOMS = [
       "科學家必須勇於嘗試新方法，如果只懂墨守成規，就難有新發明。",
       "寫作文時我們要多發揮想像力，切忌墨守成規。"
     ],
-    wrongSentence: "這位設計師每天都想出各種充滿創意的新點子，從不重複，大家都說他墨守成規。",
-    wrongReason: "「墨守成規」是指固守舊規矩、不肯改變，充滿創意就不是墨守成規了！",
+    wrongSentences: [
+      "這位設計師每天都想出各種充滿創意的新點子，從不重複，大家都說他墨守成規。",
+      "他用了一個從沒人試過的新方法解決難題，真是墨守成規。"
+    ],
+    wrongReason: "「墨守成規」是指固守舊規矩、不肯改變，充滿創意或用新方法就不是墨守成規了！",
     quizPrompt: "科學家必須勇於嘗試新方法，如果只懂（　　　　），就難有新發明。"
   },
   {
@@ -301,8 +349,11 @@ const IDIOMS = [
       "雖然你這次考了第一名，但千萬不要故步自封，仍要繼續努力。",
       "如果我們安於現狀、故步自封，很快就會被別人超越。"
     ],
-    wrongSentence: "他每天都虛心向同學請教新知識，不斷挑戰自己，決心要故步自封。",
-    wrongReason: "「故步自封」是安於現狀、不求進步，不斷學習挑戰自己正好相反！",
+    wrongSentences: [
+      "他每天都虛心向同學請教新知識，不斷挑戰自己，決心要故步自封。",
+      "為了讓球隊更強，教練不斷研究新戰術並加強訓練，真是故步自封。"
+    ],
+    wrongReason: "「故步自封」是安於現狀、不求進步，不斷學習和研究新戰術正好相反！",
     quizPrompt: "雖然你這次考了第一名，但千萬不要（　　　　），仍要繼續努力。"
   },
   {
@@ -319,8 +370,11 @@ const IDIOMS = [
       "姐姐熬夜溫習了幾個月，終於考上心儀的中學，真是苦盡甘來。",
       "這家小店熬過了生意最困難的時期，現在總算苦盡甘來。"
     ],
-    wrongSentence: "他以前生活非常快樂，最近卻接連遇到一連串倒霉的事，過得苦盡甘來。",
-    wrongReason: "「苦盡甘來」是辛苦結束後迎來好日子，從快樂變倒霉剛好相反喔！",
+    wrongSentences: [
+      "他以前生活非常快樂，最近卻接連遇到一連串倒霉的事，過得苦盡甘來。",
+      "原本天氣晴朗，下午卻突然下起大雨還停電，真是苦盡甘來。"
+    ],
+    wrongReason: "「苦盡甘來」是辛苦結束後迎來好日子，從順利變倒霉剛好相反喔！",
     quizPrompt: "姐姐熬夜溫習了幾個月，終於考上心儀的中學，真是（　　　　）。"
   },
   {
@@ -337,8 +391,11 @@ const IDIOMS = [
       "為了趕時間而亂過馬路，一旦發生意外就得不償失了。",
       "為了玩遊戲而熬夜，結果上課沒精神又考不好，真是得不償失。"
     ],
-    wrongSentence: "他每天花十五分鐘整理書包，結果考試成績進步了很多，這件事讓他得不償失。",
-    wrongReason: "「得不償失」是失去的比得到的還要多（吃虧了），成績進步很多是件好事，不能用這個詞！",
+    wrongSentences: [
+      "他每天花十五分鐘整理書包，結果考試成績進步了很多，這件事讓他得不償失。",
+      "媽媽買了一把很耐用又便宜的雨傘，用了五年都沒壞，真是得不償失。"
+    ],
+    wrongReason: "「得不償失」是失去的比得到的還要多（吃虧了），成績進步或買到物美價廉的東西都不是得不償失！",
     quizPrompt: "為了趕時間而亂過馬路，一旦發生意外就（　　　　）了。"
   },
   {
@@ -355,8 +412,11 @@ const IDIOMS = [
       "這個關於導盲犬忠心護主的故事十分感人肺腑，令大家紅了眼眶。",
       "她在台上分享媽媽照顧家人的點滴，講得真是感人肺腑。"
     ],
-    wrongSentence: "這張空白的計算紙上寫滿了加減乘除的算式，看起來非常感人肺腑。",
-    wrongReason: "「感人肺腑」是形容讓人內心深深感動的事物，普通數學算式不會讓人感動落淚喔！",
+    wrongSentences: [
+      "這張空白的計算紙上寫滿了加減乘除的算式，看起來非常感人肺腑。",
+      "今天超市的紅蘿蔔和馬鈴薯價錢跟昨天一樣，這件事真是感人肺腑。"
+    ],
+    wrongReason: "「感人肺腑」是形容讓人內心深深感動的事物，普通算式或菜價不會讓人感動落淚喔！",
     quizPrompt: "這個關於導盲犬忠心護主的故事十分（　　　　），令大家紅了眼眶。"
   },
   {
@@ -373,8 +433,11 @@ const IDIOMS = [
       "雖然之前落後了不少功課，但現在開始加緊追趕，亡羊補牢還未晚。",
       "發現作業寫錯後立刻訂正，這真是亡羊補牢的好習慣。"
     ],
-    wrongSentence: "他從來沒有犯過任何錯，每次考試都拿滿分，每天都在忙著亡羊補牢。",
-    wrongReason: "「亡羊補牢」是指犯錯或損失後及時補救，沒有犯錯就不需要補救喔！",
+    wrongSentences: [
+      "他從來沒有犯過任何錯，每次考試都拿滿分，每天都在忙著亡羊補牢。",
+      "花瓶已經摔得粉碎再也拼不回來了，他卻還不收拾，這就是亡羊補牢。"
+    ],
+    wrongReason: "「亡羊補牢」是指犯錯或損失後及時補救，沒有犯錯或完全不肯補救都不是亡羊補牢喔！",
     quizPrompt: "雖然之前落後了不少功課，但現在開始加緊追趕，（　　　　）還未晚。"
   },
   {
@@ -391,8 +454,11 @@ const IDIOMS = [
       "這次去舊區尋訪美食，幸好有老馬識途的叔叔帶路，才不會迷路。",
       "李老師教書三十多年，處理各種學生問題真是老馬識途。"
     ],
-    wrongSentence: "他今天第一天來到這個陌生的城市，連東南西北都分不清，可說是老馬識途。",
-    wrongReason: "「老馬識途」是比喻很有經驗、熟悉情況的人，剛到陌生地方迷糊不清不是老馬識途！",
+    wrongSentences: [
+      "他今天第一天來到這個陌生的城市，連東南西北都分不清，可說是老馬識途。",
+      "小寶寶才剛學會走路，連門檻都跨不過去，真是老馬識途。"
+    ],
+    wrongReason: "「老馬識途」是比喻很有經驗、熟悉情況的人，剛到陌生地方迷路或剛學走路的小寶寶不是老馬識途！",
     quizPrompt: "這次去舊區尋訪美食，幸好有（　　　　）的叔叔帶路，才不會迷路。"
   },
   {
@@ -409,8 +475,11 @@ const IDIOMS = [
       "小美在鋼琴比賽中彈得流暢又動聽，表現十分可圈可點。",
       "我們學校合唱團在決賽的演出精彩極了，成績真是可圈可點。"
     ],
-    wrongSentence: "他寫作文的時候錯字連篇，句子也寫得不通順，老師誇他寫得可圈可點。",
-    wrongReason: "「可圈可點」是用來讚美表現突出、值得肯定的，錯字連篇不能用可圈可點！",
+    wrongSentences: [
+      "他寫作文的時候錯字連篇，句子也寫得不通順，老師誇他寫得可圈可點。",
+      "這場球賽我們隊頻頻失誤還輸了二十分，表現可圈可點。"
+    ],
+    wrongReason: "「可圈可點」是用來讚美表現突出、值得肯定的，錯字連篇或頻頻失誤不能用可圈可點！",
     quizPrompt: "小美在鋼琴比賽中彈得流暢又動聽，表現十分（　　　　）。"
   },
   {
@@ -427,8 +496,11 @@ const IDIOMS = [
       "我們應該多出外見識和閱讀，否則就會變成見識淺薄的井底之蛙。",
       "他沒見過外面的世界，還以為自己最厲害，就像一隻井底之蛙。"
     ],
-    wrongSentence: "這位教授博學多才，讀過成千上萬本書又去過世界各地，大家都叫他井底之蛙。",
-    wrongReason: "「井底之蛙」是比喻見識淺薄的人，博學多才正好相反喔！",
+    wrongSentences: [
+      "這位教授博學多才，讀過成千上萬本書又去過世界各地，大家都叫他井底之蛙。",
+      "她非常虛心好學，每天都會看新聞和百科全書，真是個井底之蛙。"
+    ],
+    wrongReason: "「井底之蛙」是比喻見識淺薄的人，博學多才或虛心好學正好相反喔！",
     quizPrompt: "我們應該多出外見識和閱讀，否則就會變成見識淺薄的（　　　　）。"
   },
   {
@@ -445,8 +517,11 @@ const IDIOMS = [
       "他仗著表哥是籃球隊隊長，就在球場上狐假虎威，欺負低年級同學。",
       "做人要靠真本事，不可以藉著別人的名氣狐假虎威。"
     ],
-    wrongSentence: "他靠自己每天努力練習，終於成為全校跑得最快的選手，大家都讚他狐假虎威。",
-    wrongReason: "「狐假虎威」是借別人的威勢來欺負人（貶義詞），靠自己努力得第一名不能用喔！",
+    wrongSentences: [
+      "他靠自己每天努力練習，終於成為全校跑得最快的選手，大家都讚他狐假虎威。",
+      "班長總是用溫柔的態度幫助同學解決困難，大家都說他狐假虎威。"
+    ],
+    wrongReason: "「狐假虎威」是借別人的威勢來欺負人（貶義詞），靠自己努力或溫柔幫助同學不能用喔！",
     quizPrompt: "那隻小狗每次有大狗在身邊就對別的動物大叫，真是（　　　　）。"
   },
   {
@@ -463,8 +538,11 @@ const IDIOMS = [
       "學習彈鋼琴不能心急，只要按部就班地練習，自然會愈彈愈好。",
       "做科學實驗時必須按部就班，照著步驟進行才安全。"
     ],
-    wrongSentence: "他拼積木從來不看說明書，隨便亂拼一通，做法十分按部就班。",
-    wrongReason: "「按部就班」是按照一定的步驟順序來做，隨便亂拼一通完全沒有按步驟！",
+    wrongSentences: [
+      "他拼積木從來不看說明書，隨便亂拼一通，做法十分按部就班。",
+      "這道菜還沒洗切就直接整顆放進鍋裏亂炒，真是按部就班。"
+    ],
+    wrongReason: "「按部就班」是按照一定的步驟順序來做，隨便亂拼或沒按步驟亂炒都不算按部就班！",
     quizPrompt: "學習彈鋼琴不能心急，只要（　　　　）地練習，自然會愈彈愈好。"
   },
   {
@@ -481,7 +559,10 @@ const IDIOMS = [
       "爸爸工作正忙得焦頭爛額，他卻偏偏這時吵著要買玩具，真是不識時務。",
       "大家都在圖書館安靜溫習，他卻大聲唱歌，真是太不識時務了。"
     ],
-    wrongSentence: "他很懂得看別人的臉色，總是在大家需要的時候默默幫忙，做人非常不識時務。",
+    wrongSentences: [
+      "他很懂得看別人的臉色，總是在大家需要的時候默默幫忙，做人非常不識時務。",
+      "看到媽媽累了，小美立刻端來一杯溫水請媽媽休息，她真是不識時務。"
+    ],
     wrongReason: "「不識時務」是指看不清形勢或不知趣，懂事又體貼別人剛好相反喔！",
     quizPrompt: "爸爸工作正忙得焦頭爛額，他卻偏偏這時吵著要買玩具，真是（　　　　）。"
   },
@@ -499,8 +580,11 @@ const IDIOMS = [
       "看到有人作弊還幫他隱瞞，這簡直是助紂為虐，非常不對！",
       "我們應該伸張正義，絕不能助紂為虐，去幫壞人欺負弱小。"
     ],
-    wrongSentence: "他和義工們每個星期六都一起去幫獨居老人打掃屋子，大家一起助紂為虐。",
-    wrongReason: "「助紂為虐」是幫助壞人做壞事，幫老人打掃是做好事，絕對不能用助紂為虐！",
+    wrongSentences: [
+      "他和義工們每個星期六都一起去幫獨居老人打掃屋子，大家一起助紂為虐。",
+      "看到小同學跌倒了，大哥哥馬上扶他起來並擦藥，這真是助紂為虐。"
+    ],
+    wrongReason: "「助紂為虐」是幫助壞人做壞事，幫老人打掃或扶起跌倒的小朋友都是好事，絕對不能用助紂為虐！",
     quizPrompt: "看到有人作弊還幫他隱瞞，這簡直是（　　　　），非常不對！"
   },
   {
@@ -517,8 +601,11 @@ const IDIOMS = [
       "他問問題的態度非常咄咄逼人，讓回答的同學感到十分緊張。",
       "與人溝通要和氣有禮貌，不要總是咄咄逼人。"
     ],
-    wrongSentence: "這位護士姐姐說話總是溫柔親切、面帶微笑，態度十分咄咄逼人。",
-    wrongReason: "「咄咄逼人」是盛氣凌人、態度很兇讓別人難堪，溫柔親切不能用咄咄逼人！",
+    wrongSentences: [
+      "這位護士姐姐說話總是溫柔親切、面帶微笑，態度十分咄咄逼人。",
+      "他對待弟弟非常有耐心，總是輕聲細語地講故事，看起來咄咄逼人。"
+    ],
+    wrongReason: "「咄咄逼人」是盛氣凌人、態度很兇讓別人難堪，溫柔親切或有耐心不能用咄咄逼人！",
     quizPrompt: "他問問題的態度非常（　　　　），讓回答的同學感到十分緊張。"
   },
   {
@@ -535,8 +622,11 @@ const IDIOMS = [
       "甲乙兩隊的分數只差一分，這場決賽究竟鹿死誰手，還很難說！",
       "兩位棋手實力不相伯仲，不到最後一步都不知道鹿死誰手。"
     ],
-    wrongSentence: "他一個人獨自在家裏安靜地看故事書，完全沒有跟別人比賽，結果鹿死誰手。",
-    wrongReason: "「鹿死誰手」是用來形容競爭或比賽誰能獲勝，一個人安靜看書沒有比賽喔！",
+    wrongSentences: [
+      "他一個人獨自在家裏安靜地看故事書，完全沒有跟別人比賽，結果鹿死誰手。",
+      "早上起床後我喝了一杯牛奶配麵包，真是鹿死誰手。"
+    ],
+    wrongReason: "「鹿死誰手」是用來形容競爭或比賽誰能獲勝，一個人看書或吃早餐沒有比賽喔！",
     quizPrompt: "甲乙兩隊的分數只差一分，這場決賽究竟（　　　　），還很難說！"
   }
 ];
@@ -714,14 +804,33 @@ function renderPillStrip() {
 
 function renderStep2Spot(item) {
   const choicesEl = document.getElementById("sentence-choices");
+  const headingEl = document.getElementById("step2-heading");
   choicesEl.innerHTML = "";
   feedbackEl.hidden = true;
 
-  const mixed = shuffle([
-    { text: item.goodSentences[0], isWrong: false },
-    { text: item.goodSentences[1], isWrong: false },
-    { text: item.wrongSentence, isWrong: true }
-  ]);
+  // Randomly pick whether to find the WRONG sentence (2 good + 1 wrong) or RIGHT sentence (1 good + 2 wrong)
+  const findRight = Math.random() < 0.5;
+  const pickedGood = shuffle(item.goodSentences);
+  const pickedWrong = shuffle(item.wrongSentences);
+
+  let pool;
+  if (findRight) {
+    headingEl.innerHTML = `✅ 第二關：下面哪一句話把「<strong>${escapeHtml(item.idiom)}</strong>」<span class="qtype-badge find-right">用對了 ✅</span>？請點出來！`;
+    pool = [
+      { text: pickedGood[0], isCorrectSentence: true, isTarget: true },
+      { text: pickedWrong[0], isCorrectSentence: false, isTarget: false },
+      { text: pickedWrong[1], isCorrectSentence: false, isTarget: false }
+    ];
+  } else {
+    headingEl.innerHTML = `🔍 第二關：下面哪一句話把「<strong>${escapeHtml(item.idiom)}</strong>」<span class="qtype-badge find-wrong">用錯了 ❌</span>？請點出來！`;
+    pool = [
+      { text: pickedGood[0], isCorrectSentence: true, isTarget: false },
+      { text: pickedGood[1], isCorrectSentence: true, isTarget: false },
+      { text: pickedWrong[0], isCorrectSentence: false, isTarget: true }
+    ];
+  }
+
+  const mixed = shuffle(pool);
   state.currentStep2Options = mixed;
 
   const labels = ["A", "B", "C"];
@@ -738,20 +847,24 @@ function renderStep2Spot(item) {
     `;
     btn.addEventListener("click", () => {
       if (solved) return;
-      if (opt.isWrong) {
+      if (opt.isTarget) {
         solved = true;
         btn.classList.add("found-error");
         choicesEl.querySelectorAll("button").forEach((b) => {
           b.disabled = true;
         });
 
+        const winDetail = findRight
+          ? `這句話正確使用了「${item.idiom}」（${item.meaning}）。`
+          : item.wrongReason;
+
         if (missedOnce) {
           playTone("success");
           feedbackEl.hidden = false;
           feedbackEl.className = "feedback-box warn";
           feedbackEl.innerHTML = `
-            <p class="feedback-title">對！這一句（${labels[idx]}）才是用錯的！</p>
-            <p>${escapeHtml(item.wrongReason)}（因為剛剛猜錯過一次，請再挑戰一次這題就能拿到 ⭐ 星星喔！）</p>
+            <p class="feedback-title">對！這一句（${labels[idx]}）才是正確答案！</p>
+            <p>${escapeHtml(winDetail)}（因為剛剛猜錯過一次，請再挑戰一次這題就能拿到 ⭐ 星星喔！）</p>
             <p><button type="button" id="retry-step2-btn" class="secondary-btn">🔄 再挑戰一次拿星星</button></p>
           `;
           document.getElementById("retry-step2-btn").addEventListener("click", () => renderStep2Spot(item));
@@ -760,7 +873,7 @@ function renderStep2Spot(item) {
 
         state.progress[item.id] = {
           passed: true,
-          wrongSentence: item.wrongSentence,
+          wrongSentence: item.wrongSentences[0],
           updatedAt: Date.now()
         };
         saveProgress();
@@ -777,8 +890,8 @@ function renderStep2Spot(item) {
         feedbackEl.hidden = false;
         feedbackEl.className = "feedback-box success";
         feedbackEl.innerHTML = `
-          <p class="feedback-title">🎉 火眼金睛！你找出用錯「${escapeHtml(item.idiom)}」的句子了！⭐</p>
-          <p>${escapeHtml(item.wrongReason)}</p>
+          <p class="feedback-title">🎉 火眼金睛！你成功${findRight ? "找出用對" : "找出用錯"}「${escapeHtml(item.idiom)}」的句子了！⭐</p>
+          <p>${escapeHtml(winDetail)}</p>
         `;
       } else {
         missedOnce = true;
@@ -787,10 +900,17 @@ function renderStep2Spot(item) {
         playTone("error");
         feedbackEl.hidden = false;
         feedbackEl.className = "feedback-box warn";
-        feedbackEl.innerHTML = `
-          <p class="feedback-title">這一句（${labels[idx]}）其實用對了喔！</p>
-          <p>「${escapeHtml(item.idiom)}」的意思是「${escapeHtml(item.meaning)}」。請仔細讀完剩下的句子再選！</p>
-        `;
+        if (findRight) {
+          feedbackEl.innerHTML = `
+            <p class="feedback-title">這一句（${labels[idx]}）其實用錯了喔！</p>
+            <p>${escapeHtml(item.wrongReason)} 請仔細讀完剩下的句子，找出<strong>用對</strong>的那一句！</p>
+          `;
+        } else {
+          feedbackEl.innerHTML = `
+            <p class="feedback-title">這一句（${labels[idx]}）其實用對了喔！</p>
+            <p>「${escapeHtml(item.idiom)}」的意思是「${escapeHtml(item.meaning)}」。請仔細讀完剩下的句子，找出<strong>用錯</strong>的那一句！</p>
+          `;
+        }
       }
     });
     choicesEl.appendChild(btn);
@@ -909,7 +1029,6 @@ function renderCurrentChallenge() {
   document.getElementById("current-meaning").textContent = item.meaning;
   document.getElementById("current-example").innerHTML = highlightIdiom(escapeHtml(item.example), item.idiom);
   document.getElementById("current-tip").textContent = item.tip;
-  document.getElementById("label-idiom").textContent = item.idiom;
 
   feedbackEl.hidden = true;
   exampleDrawerEl.hidden = true;
@@ -1148,7 +1267,7 @@ function openIdiomDialog(item) {
   const savedWrap = document.getElementById("dialog-saved-wrap");
   if (isMastered(item.id)) {
     savedWrap.hidden = false;
-    document.getElementById("dialog-saved-sentence").textContent = `已識破錯句：「${item.wrongSentence}」`;
+    document.getElementById("dialog-saved-sentence").textContent = `已識破錯句：「${item.wrongSentences[0]}」`;
   } else {
     savedWrap.hidden = true;
   }
