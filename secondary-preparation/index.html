@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPERS-Sec (Sec 1) &amp; PSLE MCQ Mock Test | Secondary Preparation</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-12WX6N0ECN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-12WX6N0ECN');
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">🎓</span>
+        <div>
+          <h1>SPERS-Sec (Sec 1) &amp; PSLE Mock Test</h1>
+          <p class="subtitle">MCQ-Only Diagnostic Assessment • English &amp; Mathematics (No Calculator)</p>
+        </div>
+      </div>
+      <nav aria-label="Site navigation" class="top-nav">
+        <a href="../index.html" class="back-link">← Learning Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="app-main" tabindex="-1">
+    <!-- Setup / Start Screen -->
+    <section id="setup-screen" class="card setup-card" aria-labelledby="setup-heading">
+      <h2 id="setup-heading">Choose Your Mock Paper</h2>
+      <p class="lead">
+        This diagnostic test mirrors the <strong>SPERS-Sec (Secondary 1 entry)</strong> and <strong>PSLE</strong> MCQ format.
+        Select a paper and mode to check your child's current level.
+      </p>
+
+      <form id="setup-form" class="setup-form">
+        <fieldset class="option-fieldset">
+          <legend>1. Select Subject Paper</legend>
+          <div class="choice-grid">
+            <div class="radio-card">
+              <input type="radio" id="paper-english" name="paper" value="english" checked>
+              <label for="paper-english">
+                <span class="choice-title">📘 English Language (30 MCQs)</span>
+                <span class="choice-desc">Grammar (8), Vocabulary (8), Comprehension Cloze (7), Reading Comprehension (7)</span>
+              </label>
+            </div>
+            <div class="radio-card">
+              <input type="radio" id="paper-math" name="paper" value="math">
+              <label for="paper-math">
+                <span class="choice-title">📐 Mathematics — No Calculator (20 MCQs)</span>
+                <span class="choice-desc">Arithmetic, Fractions &amp; Ratio, Percentage, Speed, Geometry &amp; Basic Algebra</span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="option-fieldset">
+          <legend>2. Select Test Mode</legend>
+          <div class="choice-grid">
+            <div class="radio-card">
+              <input type="radio" id="mode-exam" name="mode" value="exam" checked>
+              <label for="mode-exam">
+                <span class="choice-title">⏱️ Exam Mode (Timed)</span>
+                <span class="choice-desc">Simulates SPERS-Sec speed pressure (25 mins English / 18 mins Math). Explanations shown after submission.</span>
+              </label>
+            </div>
+            <div class="radio-card">
+              <input type="radio" id="mode-practice" name="mode" value="practice">
+              <label for="mode-practice">
+                <span class="choice-title">💡 Practice Mode (Untimed)</span>
+                <span class="choice-desc">No countdown. Check your answer and see step-by-step explanations after each question.</span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="notice-box" role="note">
+          <strong>Note for Mathematics:</strong> Calculators are <strong>strictly not allowed</strong> in SPERS-Sec. Please have rough paper and a pencil ready.
+        </div>
+
+        <div class="setup-actions">
+          <button type="submit" class="primary-btn">Start Mock Test</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quiz-screen" class="quiz-layout" hidden aria-labelledby="quiz-paper-title">
+      <div class="quiz-topbar card">
+        <div class="quiz-meta">
+          <h2 id="quiz-paper-title">English Language Mock</h2>
+          <span class="badge" id="quiz-mode-badge">Exam Mode</span>
+          <span class="badge badge-section" id="quiz-section-badge">Grammar</span>
+        </div>
+        <div class="quiz-status">
+          <div class="timer-pill" id="timer-pill" aria-label="Time remaining">
+            <span aria-hidden="true">⏱️</span>
+            <span id="timer-display">25:00</span>
+          </div>
+          <div class="progress-text" id="progress-text">Question 1 of 30</div>
+          <button type="button" id="quit-btn" class="ghost-btn">Exit</button>
+        </div>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="quiz-body">
+        <!-- Passage panel (shown only for Cloze & Comprehension) -->
+        <aside id="passage-panel" class="card passage-panel" hidden aria-labelledby="passage-title">
+          <h3 id="passage-title">Reading Passage</h3>
+          <div id="passage-content" class="passage-content"></div>
+        </aside>
+
+        <!-- Question card -->
+        <div class="card question-card">
+          <form id="question-form">
+            <fieldset class="question-fieldset">
+              <legend id="question-legend" class="question-prompt"></legend>
+              <div id="options-container" class="options-list"></div>
+            </fieldset>
+
+            <div id="practice-feedback" class="feedback-box" hidden aria-live="polite"></div>
+
+            <div class="question-actions">
+              <button type="button" id="prev-btn" class="secondary-btn">← Previous</button>
+              <button type="button" id="check-btn" class="teal-btn" hidden>Check Answer</button>
+              <button type="button" id="next-btn" class="primary-btn">Next →</button>
+              <button type="submit" id="submit-paper-btn" class="submit-btn" hidden>Finish &amp; See Results</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Question Navigator -->
+      <nav class="card navigator-card" aria-label="Question navigator">
+        <div class="navigator-header">
+          <span>Question Map</span>
+          <span class="navigator-hint" id="answered-count">0 / 30 answered</span>
+        </div>
+        <div id="question-map" class="question-map"></div>
+      </nav>
+    </section>
+
+    <!-- Results Screen -->
+    <section id="results-screen" class="results-layout" hidden aria-labelledby="results-heading">
+      <div class="card results-summary">
+        <div class="results-hero">
+          <div class="score-circle" id="score-circle">
+            <span class="score-value" id="score-value">0%</span>
+            <span class="score-fraction" id="score-fraction">0 / 30</span>
+          </div>
+          <div class="results-overview">
+            <h2 id="results-heading" tabindex="-1">Diagnostic Results</h2>
+            <p class="level-badge" id="level-badge">Level Assessment</p>
+            <p id="level-summary" class="level-summary"></p>
+            <p class="time-summary" id="time-summary"></p>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button type="button" id="retake-btn" class="primary-btn">Try Another Paper</button>
+          <button type="button" id="retry-wrong-btn" class="secondary-btn" hidden>Review Incorrect Only</button>
+          <button type="button" id="show-all-review-btn" class="ghost-btn" hidden>Show All Questions</button>
+        </div>
+      </div>
+
+      <div class="card breakdown-card">
+        <h3>Topic Breakdown</h3>
+        <div id="topic-breakdown" class="topic-grid"></div>
+      </div>
+
+      <div class="card review-card">
+        <h3>Detailed Question Review</h3>
+        <div id="review-list" class="review-list"></div>
+      </div>
+    </section>
+
+    <div id="live-announcer" class="visually-hidden" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Practice resource aligned with Singapore MOE SPERS-Sec (Sec 1 Entry) &amp; PSLE English/Math MCQ standards.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
