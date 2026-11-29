@@ -651,6 +651,12 @@ const state = {
   currentStep2Options: []
 };
 
+function trackEvent(eventName, params = {}) {
+  if (typeof window.gtag === "function") {
+    window.gtag("event", eventName, params);
+  }
+}
+
 function loadProgress() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -887,6 +893,11 @@ function renderStep2Spot(item) {
 
         playTone("success");
         launchConfetti();
+        trackEvent("idiom_step2_pass", {
+          idiom: item.idiom,
+          idiom_id: item.id,
+          challenge_type: findRight ? "find_right" : "find_wrong"
+        });
         feedbackEl.hidden = false;
         feedbackEl.className = "feedback-box success";
         feedbackEl.innerHTML = `
@@ -980,6 +991,7 @@ function renderStep1(item, alreadyMastered) {
       if (ch === targetChar) {
         btn.classList.add("correct");
         playTone("success");
+        trackEvent("idiom_step1_complete", { idiom: item.idiom, idiom_id: item.id });
         renderSlots(true);
         step1Feedback.hidden = false;
         step1Feedback.className = "feedback-box success";
@@ -1109,6 +1121,7 @@ const modeTabs = document.querySelectorAll(".mode-tab");
 const modePanels = document.querySelectorAll(".mode-panel");
 
 function switchMode(mode) {
+  trackEvent("mode_switch", { mode });
   modeTabs.forEach((tab) => {
     const active = tab.dataset.mode === mode;
     tab.classList.toggle("active", active);
