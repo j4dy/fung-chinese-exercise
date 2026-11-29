@@ -1419,22 +1419,46 @@
   function renderChapterNav() {
     const nav = document.getElementById("tv-chapter-nav");
     nav.innerHTML = "";
+    const inDragMatch = state.mode === "dragmatch";
     CHAPTERS.forEach((ch) => {
       const done = ch.words.filter((w) => isWordMasteredAny(w.id)).length;
+      const isActive = !inDragMatch && ch.id === state.chapterId;
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = `chapter-tab${ch.id === state.chapterId ? " active" : ""}`;
-      btn.setAttribute("aria-pressed", String(ch.id === state.chapterId));
+      btn.className = `chapter-tab${isActive ? " active" : ""}`;
+      btn.setAttribute("aria-pressed", String(isActive));
       btn.innerHTML = `<span>${ch.shortTitle}</span><span class="chapter-count">${done}/${ch.words.length}</span>`;
       btn.addEventListener("click", () => {
         playTone("tap");
         state.chapterId = ch.id;
         state.index = 0;
+        if (state.mode === "dragmatch") {
+          state.mode = "cards";
+          document.querySelectorAll(".mode-tab").forEach((t) => {
+            const active = t.dataset.mode === "cards";
+            t.classList.toggle("active", active);
+            t.setAttribute("aria-pressed", String(active));
+          });
+        }
         buildDeck();
         renderAll();
       });
       nav.appendChild(btn);
     });
+
+    const overallBtn = document.createElement("button");
+    overallBtn.type = "button";
+    overallBtn.className = `chapter-tab overall-tab${inDragMatch ? " active" : ""}`;
+    overallBtn.setAttribute("aria-pressed", String(inDragMatch));
+    overallBtn.innerHTML = `<span>🧲 全課圖詞拖放配對</span><span class="chapter-count">105詞</span>`;
+    overallBtn.addEventListener("click", () => {
+      playTone("tap");
+      state.mode = "dragmatch";
+      state.index = 0;
+      buildDeck();
+      renderAll();
+    });
+    nav.appendChild(overallBtn);
   }
 
   function renderLevelStrip() {
@@ -1551,6 +1575,8 @@
     document.getElementById("tv-mode-desc").textContent = modeMeta.desc;
 
     // Show/hide dynamic controls
+    const modeNav = document.querySelector(".mode-nav");
+    if (modeNav) modeNav.hidden = state.mode === "dragmatch";
     const scopeBtn = document.getElementById("tv-scope-btn");
     const rerollBtn = document.getElementById("tv-reroll-btn");
     scopeBtn.hidden = state.mode !== "challenge";
@@ -1564,7 +1590,8 @@
 
     renderLevelStrip();
 
-    document.getElementById("tv-chapter-tag").textContent = wordObj.chapterTitle || getCurrentChapter().title;
+    document.getElementById("tv-chapter-tag").textContent =
+      state.mode === "dragmatch" ? "🌐 全 6 課總複習（105 詞）" : wordObj.chapterTitle || getCurrentChapter().title;
     const typeTag = document.getElementById("tv-type-tag");
     typeTag.textContent = wordObj.type === "read" ? "👁️ 認讀" : "✍️ 書寫與運用";
     typeTag.className = `vocab-type-tag ${wordObj.type === "read" ? "is-read" : "is-write"}`;

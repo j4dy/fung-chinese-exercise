@@ -35,6 +35,23 @@
   color: #ffffff;
 }
 
+.chapter-tab.overall-tab {
+  border-color: #f59e0b;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.chapter-tab.overall-tab:hover {
+  background: #fef3c7;
+  border-color: #d97706;
+}
+
+.chapter-tab.overall-tab.active {
+  background: var(--primary);
+  border-color: var(--primary-dark);
+  color: #ffffff;
+}
+
 .chapter-count {
   font-size: 0.8rem;
   padding: 0.1rem 0.45rem;
