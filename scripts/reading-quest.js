@@ -385,9 +385,12 @@
     index: 0,
     streak: 0,
     rulerOn: false,
+    autoRead: true,
     focusedLine: 0,
     mastered: loadProgress()
   };
+
+  let speechToken = 0;
 
   let audioCtx = null;
 
@@ -473,19 +476,110 @@
     }
   }
 
+  function getCantoneseVoice() {
+    if (!("speechSynthesis" in window)) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    const norm = (s) => (s || "").toLowerCase();
+    return (
+      voices.find((v) => norm(v.lang) === "zh-hk" || norm(v.lang) === "zh_hk" || norm(v.lang) === "yue-hk") ||
+      voices.find((v) => norm(v.lang).includes("hk") || norm(v.lang).includes("yue")) ||
+      voices.find((v) => /cantonese|粵語|sinji|tracy|danny|hiugaai|hiumaan|wanlung|hong kong/i.test(v.name)) ||
+      voices.find((v) => norm(v.lang).startsWith("zh-tw")) ||
+      voices.find((v) => norm(v.lang).startsWith("zh")) ||
+      null
+    );
+  }
+
+  if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
+    window.speechSynthesis.addEventListener("voiceschanged", () => {
+      getCantoneseVoice();
+    });
+  }
+
+  function setSpeakingUI(isSpeaking) {
+    const stopBtn = document.getElementById("rq-stop-speak-btn");
+    if (stopBtn) stopBtn.hidden = !isSpeaking;
+    if (!isSpeaking) {
+      document.querySelectorAll(".sentence-line.reading-now").forEach((el) => {
+        el.classList.remove("reading-now");
+      });
+    }
+  }
+
+  function stopSpeaking() {
+    speechToken += 1;
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+    setSpeakingUI(false);
+  }
+
+  function speakQueue(segments) {
+    if (!("speechSynthesis" in window) || !segments || !segments.length) return;
+    stopSpeaking();
+    const myToken = speechToken;
+    const hkVoice = getCantoneseVoice();
+    let idx = 0;
+
+    function next() {
+      if (myToken !== speechToken || idx >= segments.length) {
+        if (myToken === speechToken) setSpeakingUI(false);
+        return;
+      }
+      const seg = segments[idx];
+      idx += 1;
+
+      document.querySelectorAll(".sentence-line.reading-now").forEach((el) => {
+        el.classList.remove("reading-now");
+      });
+      if (typeof seg.lineIndex === "number") {
+        const lines = document.querySelectorAll(".sentence-line");
+        if (lines[seg.lineIndex]) {
+          lines[seg.lineIndex].classList.add("reading-now");
+        }
+      }
+
+      const utter = new SpeechSynthesisUtterance(seg.text);
+      if (hkVoice) utter.voice = hkVoice;
+      utter.lang = "zh-HK";
+      utter.rate = 0.9;
+      utter.onend = () => next();
+      utter.onerror = () => next();
+      setSpeakingUI(true);
+      window.speechSynthesis.speak(utter);
+    }
+
+    next();
+  }
+
   function speakText(text) {
-    if (!("speechSynthesis" in window) || !text) return;
-    window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(text);
-    const voices = window.speechSynthesis.getVoices();
-    const hkVoice =
-      voices.find((v) => v.lang === "zh-HK") ||
-      voices.find((v) => v.lang && v.lang.startsWith("zh-TW")) ||
-      voices.find((v) => v.lang && v.lang.startsWith("zh"));
-    if (hkVoice) utter.voice = hkVoice;
-    utter.lang = hkVoice ? hkVoice.lang : "zh-HK";
-    utter.rate = 0.92;
-    window.speechSynthesis.speak(utter);
+    if (!text) return;
+    speakQueue([{ text }]);
+  }
+
+  function buildCurrentReadalongSegments() {
+    const item = DATA[state.mode][state.index];
+    if (state.mode === "evidence") {
+      const segs = [{ text: `${item.title}。` }];
+      item.sentences.forEach((s, idx) => segs.push({ text: s, lineIndex: idx }));
+      segs.push({ text: `問題：${item.questionPlain}` });
+      return segs;
+    }
+    if (state.mode === "pronoun") {
+      return [{ text: `${item.before}${item.target}${item.after} 問題：${item.question}` }];
+    }
+    if (state.mode === "logic") {
+      const clean = (s) => s.replace(/（\s*）/g, "……");
+      return [{ text: `${clean(item.left)}${clean(item.right)} 請選出正確的關聯詞。` }];
+    }
+    if (item.kind === "sequence") {
+      return [{ text: "請按順序排列以下句子：" + item.sentencesInOrder.join(" ") }];
+    }
+    return [{ text: `${item.passage} 問題：${item.question}` }];
+  }
+
+  function readCurrentQuest() {
+    speakQueue(buildCurrentReadalongSegments());
   }
 
   function spawnConfetti() {
@@ -573,6 +667,9 @@
     fb.className = "feedback-box " + (ok ? "ok" : "err");
     fb.textContent = text;
     fb.hidden = false;
+    if (ok && state.autoRead) {
+      setTimeout(() => speakText(text), 260);
+    }
   }
 
   function hideFeedback() {
@@ -617,6 +714,11 @@
 
     renderLevelStrip();
     updateStats();
+
+    stopSpeaking();
+    if (state.autoRead) {
+      readCurrentQuest();
+    }
   }
 
   function renderEvidenceStage(stage, item, statusEl) {
@@ -953,19 +1055,23 @@
     });
   });
 
-  document.getElementById("rq-speak-btn").addEventListener("click", () => {
-    const item = DATA[state.mode][state.index];
-    if (state.mode === "evidence") {
-      speakText(`${item.title}。${item.sentences.join(" ")} 問題：${item.questionPlain}`);
-    } else if (state.mode === "pronoun") {
-      speakText(`${item.before}${item.target}${item.after} ${item.question}`);
-    } else if (state.mode === "logic") {
-      speakText(`${item.left}，${item.right}`);
-    } else if (item.kind === "sequence") {
-      speakText("請按順序排列：" + item.sentencesInOrder.join(" "));
+  document.getElementById("rq-auto-read-btn").addEventListener("click", (e) => {
+    state.autoRead = !state.autoRead;
+    e.currentTarget.setAttribute("aria-pressed", String(state.autoRead));
+    e.currentTarget.textContent = state.autoRead ? "🎧 自動粵語伴讀：開" : "🎧 自動粵語伴讀：關";
+    if (state.autoRead) {
+      readCurrentQuest();
     } else {
-      speakText(`${item.passage} 問題：${item.question}`);
+      stopSpeaking();
     }
+  });
+
+  document.getElementById("rq-speak-btn").addEventListener("click", () => {
+    readCurrentQuest();
+  });
+
+  document.getElementById("rq-stop-speak-btn").addEventListener("click", () => {
+    stopSpeaking();
   });
 
   document.getElementById("rq-prev-btn").addEventListener("click", () => {
