@@ -32,7 +32,7 @@
       title: "《諾貝爾——炸藥之父》",
       words: [
         {
-          id: "c1_1", word: "炸藥", pinyin: "zhà yào", type: "read",
+          id: "c1_1", word: "炸藥", pinyin: "zhà yào", type: "read", en: "explosives / dynamite",
           meaning: "受撞擊或點火後會劇烈爆炸的物質，常用於開山築路或採礦。",
           sentences: [
             "諾貝爾成功研製出可以安全運送的固態____。",
@@ -40,7 +40,7 @@
           ]
         },
         {
-          id: "c1_2", word: "刨", pinyin: "páo", type: "read",
+          id: "c1_2", word: "刨", pinyin: "páo", type: "read", en: "to dig / chip away (with a pickaxe)",
           meaning: "用十字鎬等工具一下一下地挖掘、削去。",
           sentences: [
             "過去工人要用十字鎬一下一下地____着堅硬的石塊。",
@@ -48,7 +48,7 @@
           ]
         },
         {
-          id: "c1_3", word: "爆炸", pinyin: "bào zhà", type: "read",
+          id: "c1_3", word: "爆炸", pinyin: "bào zhà", type: "read", en: "explosion / to explode",
           meaning: "物體體積急劇膨脹並發出巨響和巨大衝擊力。",
           sentences: [
             "液態硝化甘油在運送途中極容易發生____。",
@@ -56,7 +56,7 @@
           ]
         },
         {
-          id: "c1_4", word: "瀰漫", pinyin: "mí màn", type: "read",
+          id: "c1_4", word: "瀰漫", pinyin: "mí màn", type: "read", en: "to fill the air / permeate (smoke, scent)",
           meaning: "煙霧、氣味或塵埃等充滿、布滿空間。",
           sentences: [
             "實驗室發生意外後，空氣中____着濃烈的煙味。",
@@ -64,7 +64,7 @@
           ]
         },
         {
-          id: "c1_5", word: "扭曲", pinyin: "niǔ qū", type: "read",
+          id: "c1_5", word: "扭曲", pinyin: "niǔ qū", type: "read", en: "to twist / distort",
           meaning: "使物體變形，或歪曲事實與原意。",
           sentences: [
             "強大的衝擊力把鐵門都____得變了形。",
@@ -72,7 +72,7 @@
           ]
         },
         {
-          id: "c1_6", word: "遺囑", pinyin: "yí zhǔ", type: "read",
+          id: "c1_6", word: "遺囑", pinyin: "yí zhǔ", type: "read", en: "will / testament",
           meaning: "人在生前寫下、交代死後財產或事務安排的書面文件。",
           sentences: [
             "諾貝爾在____中表示要將財產設立獎項，獎勵有貢獻的人。",
@@ -80,7 +80,7 @@
           ]
         },
         {
-          id: "c1_7", word: "留神", pinyin: "liú shén", type: "write",
+          id: "c1_7", word: "留神", pinyin: "liú shén", type: "write", en: "to pay close attention / be careful",
           meaning: "小心注意，不敢大意。",
           sentences: [
             "做化學實驗時必須十分____，稍一不慎就會發生危險。",
@@ -88,7 +88,7 @@
           ]
         },
         {
-          id: "c1_8", word: "置身", pinyin: "zhì shēn", type: "write",
+          id: "c1_8", word: "置身", pinyin: "zhì shēn", type: "write", en: "to place oneself in (a situation)",
           meaning: "把自己放在某個環境或處境之中。",
           sentences: [
             "科學家明知____於危險之中，依然堅持繼續研究。",
@@ -96,7 +96,7 @@
           ]
         },
         {
-          id: "c1_9", word: "威脅", pinyin: "wēi xié", type: "write",
+          id: "c1_9", word: "威脅", pinyin: "wēi xié", type: "write", en: "threat / to threaten",
           meaning: "使人感到危險或受到逼迫。",
           sentences: [
             "不穩定的液態炸藥隨時會帶來死亡的____。",
@@ -104,7 +104,7 @@
           ]
         },
         {
-          id: "c1_10", word: "研製", pinyin: "yán zhì", type: "write",
+          id: "c1_10", word: "研製", pinyin: "yán zhì", type: "write", en: "to research and manufacture / develop",
           meaning: "經過研究並製造出新的物品或技術。",
           sentences: [
             "諾貝爾的父親曾經參與____魚雷等軍事發明。",
@@ -112,7 +112,7 @@
           ]
         },
         {
-          id: "c1_11", word: "醉心", pinyin: "zuì xīn", type: "write",
+          id: "c1_11", word: "醉心", pinyin: "zuì xīn", type: "write", en: "to be absorbed in / passionate about",
           meaning: "全神貫注、深深喜愛並投入某項事物。",
           sentences: [
             "諾貝爾從少年時期就____於科學發明和創造。",
@@ -120,7 +120,7 @@
           ]
         },
         {
-          id: "c1_12", word: "依賴", pinyin: "yī lài", type: "write",
+          id: "c1_12", word: "依賴", pinyin: "yī lài", type: "write", en: "to rely on / depend on",
           meaning: "倚靠別人或某種工具，不能獨立完成。",
           sentences: [
             "以前採礦工程只能____工人用人手慢慢開鑿。",
@@ -128,7 +128,7 @@
           ]
         },
         {
-          id: "c1_13", word: "汗流浹背", pinyin: "hàn liú jiā bèi", type: "write",
+          id: "c1_13", word: "汗流浹背", pinyin: "hàn liú jiā bèi", type: "write", en: "drenched in sweat",
           meaning: "汗水濕透了背脊，形容非常辛苦或炎熱。",
           sentences: [
             "工人在烈日下不停鑿石，個個累得____。",
@@ -136,7 +136,7 @@
           ]
         },
         {
-          id: "c1_14", word: "震盪", pinyin: "zhèn dàng", type: "write",
+          id: "c1_14", word: "震盪", pinyin: "zhèn dàng", type: "write", en: "vibration / shockwave",
           meaning: "劇烈地搖動、震動。",
           sentences: [
             "猛烈的____把實驗室附近的玻璃窗都震碎了。",
@@ -144,7 +144,7 @@
           ]
         },
         {
-          id: "c1_15", word: "屢次", pinyin: "lǚ cì", type: "write",
+          id: "c1_15", word: "屢次", pinyin: "lǚ cì", type: "write", en: "repeatedly / time and again",
           meaning: "一次又一次，多次。",
           sentences: [
             "雖然經歷了____失敗，但諾貝爾從沒有動搖決心。",
@@ -152,7 +152,7 @@
           ]
         },
         {
-          id: "c1_16", word: "百折不撓", pinyin: "bǎi zhé bù náo", type: "write",
+          id: "c1_16", word: "百折不撓", pinyin: "bǎi zhé bù náo", type: "write", en: "indomitable / never giving up despite setbacks",
           meaning: "意志堅強，無論遇到多少挫折都不屈服。",
           sentences: [
             "憑着____的精神，他終於解決了安全炸藥的難題。",
@@ -160,7 +160,7 @@
           ]
         },
         {
-          id: "c1_17", word: "頒發", pinyin: "bān fā", type: "write",
+          id: "c1_17", word: "頒發", pinyin: "bān fā", type: "write", en: "to award / issue (a prize or certificate)",
           meaning: "公開發給或授予獎項、證書。",
           sentences: [
             "每年大會都會向傑出的科學家和作家____諾貝爾獎。",
@@ -168,7 +168,7 @@
           ]
         },
         {
-          id: "c1_18", word: "獎勵", pinyin: "jiǎng lì", type: "write",
+          id: "c1_18", word: "獎勵", pinyin: "jiǎng lì", type: "write", en: "reward / to reward",
           meaning: "給予榮譽或財物來鼓勵表現優秀的人。",
           sentences: [
             "設立獎項的目的是____對人類有重大貢獻的人。",
@@ -183,7 +183,7 @@
       title: "《捐誠》",
       words: [
         {
-          id: "c2_1", word: "募捐", pinyin: "mù juān", type: "read",
+          id: "c2_1", word: "募捐", pinyin: "mù juān", type: "read", en: "to raise funds / solicit donations",
           meaning: "為公益或幫助有需要的人而向大家籌集捐款。",
           sentences: [
             "兩個小男孩在街上為患小兒麻痹的夥伴____。",
@@ -191,7 +191,7 @@
           ]
         },
         {
-          id: "c2_2", word: "忘懷", pinyin: "wàng huái", type: "read",
+          id: "c2_2", word: "忘懷", pinyin: "wàng huái", type: "read", en: "to forget (often 難以忘懷: unforgettable)",
           meaning: "忘記、不再放在心上（常作「難以忘懷」）。",
           sentences: [
             "我在加拿大讀書時遇到的一件小事，至今令我難以____。",
@@ -199,7 +199,7 @@
           ]
         },
         {
-          id: "c2_3", word: "麻痹", pinyin: "má bì", type: "read",
+          id: "c2_3", word: "麻痹", pinyin: "má bì", type: "read", en: "paralysis / numb (小兒麻痹: polio)",
           meaning: "身體部分失去知覺或活動能力；也指思想放鬆警惕。",
           sentences: [
             "那頂紙帽上寫着「為幫助患小兒____的夥伴募捐」。",
@@ -207,7 +207,7 @@
           ]
         },
         {
-          id: "c2_4", word: "窘態", pinyin: "jiǒng tài", type: "read",
+          id: "c2_4", word: "窘態", pinyin: "jiǒng tài", type: "read", en: "embarrassed / awkward look",
           meaning: "十分尷尬、手足無措、不好意思的樣子。",
           sentences: [
             "男孩的親切問候，把我從剛才的____中解脫出來。",
@@ -215,7 +215,7 @@
           ]
         },
         {
-          id: "c2_5", word: "解脫", pinyin: "jiě tuō", type: "read",
+          id: "c2_5", word: "解脫", pinyin: "jiě tuō", type: "read", en: "to free oneself from / be relieved",
           meaning: "從困擾、尷尬或束縛中擺脫出來。",
           sentences: [
             "大家聊起天來，讓初到異鄉的我從緊張中____出來。",
@@ -223,7 +223,7 @@
           ]
         },
         {
-          id: "c2_6", word: "徽章", pinyin: "huī zhāng", type: "read",
+          id: "c2_6", word: "徽章", pinyin: "huī zhāng", type: "read", en: "badge / emblem",
           meaning: "佩帶在胸前、表示身分或紀念意義的小標誌。",
           sentences: [
             "捐款後，義工為每位市民扣上一枚紀念____。",
@@ -231,7 +231,7 @@
           ]
         },
         {
-          id: "c2_7", word: "井然", pinyin: "jǐng rán", type: "read",
+          id: "c2_7", word: "井然", pinyin: "jǐng rán", type: "read", en: "orderly / neat (秩序井然: in good order)",
           meaning: "整齊有條理的樣子（常作「秩序井然」）。",
           sentences: [
             "前來捐款的人雖然很多，但現場秩序____。",
@@ -239,7 +239,7 @@
           ]
         },
         {
-          id: "c2_8", word: "犧牲", pinyin: "xī shēng", type: "read",
+          id: "c2_8", word: "犧牲", pinyin: "xī shēng", type: "read", en: "sacrifice / to sacrifice",
           meaning: "為了正義或他人利益而獻出生命或放棄利益。",
           sentences: [
             "正是先輩們的流血____，換來了我們今日的幸福生活。",
@@ -247,7 +247,7 @@
           ]
         },
         {
-          id: "c2_9", word: "夥伴", pinyin: "huǒ bàn", type: "write",
+          id: "c2_9", word: "夥伴", pinyin: "huǒ bàn", type: "write", en: "partner / companion",
           meaning: "一起生活、學習或工作的同伴、朋友。",
           sentences: [
             "同學們互相幫忙，是學習路上的好____。",
@@ -255,7 +255,7 @@
           ]
         },
         {
-          id: "c2_10", word: "彬彬有禮", pinyin: "bīn bīn yǒu lǐ", type: "write",
+          id: "c2_10", word: "彬彬有禮", pinyin: "bīn bīn yǒu lǐ", type: "write", en: "polite and gentle / courteous",
           meaning: "形容人舉止文雅、態度非常有禮貌。",
           sentences: [
             "另一個小男孩____地向我發問，態度十分誠懇。",
@@ -263,7 +263,7 @@
           ]
         },
         {
-          id: "c2_11", word: "眾目睽睽", pinyin: "zhòng mù kuí kuí", type: "write",
+          id: "c2_11", word: "眾目睽睽", pinyin: "zhòng mù kuí kuí", type: "write", en: "in full view of everyone / under all eyes",
           meaning: "在大家睜大眼睛共同注視之下。",
           sentences: [
             "在____之下讓人擦皮鞋，令我感到非常不好意思。",
@@ -271,7 +271,7 @@
           ]
         },
         {
-          id: "c2_12", word: "狼狽", pinyin: "láng bèi", type: "write",
+          id: "c2_12", word: "狼狽", pinyin: "láng bèi", type: "write", en: "awkward / in a sorry plight / embarrassed",
           meaning: "形容處境困窘、尷尬或顯得十分慌亂。",
           sentences: [
             "突然下起大雨，沒帶傘的行人顯得十分____。",
@@ -279,7 +279,7 @@
           ]
         },
         {
-          id: "c2_13", word: "形形色色", pinyin: "xíng xíng sè sè", type: "write",
+          id: "c2_13", word: "形形色色", pinyin: "xíng xíng sè sè", type: "write", en: "all kinds of / a wide variety of",
           meaning: "種類繁多、各式各樣。",
           sentences: [
             "街上來來往往的行人____，每個人都停下來投下善款。",
@@ -287,7 +287,7 @@
           ]
         },
         {
-          id: "c2_14", word: "鞠躬", pinyin: "jū gōng", type: "write",
+          id: "c2_14", word: "鞠躬", pinyin: "jū gōng", type: "write", en: "to bow (in greeting or thanks)",
           meaning: "彎腰行禮，表示敬意或感謝。",
           sentences: [
             "老軍人不停向每一位捐款的市民____道謝。",
@@ -295,7 +295,7 @@
           ]
         },
         {
-          id: "c2_15", word: "救濟", pinyin: "jiù jì", type: "write",
+          id: "c2_15", word: "救濟", pinyin: "jiù jì", type: "write", en: "to relieve / give aid to the needy",
           meaning: "用金錢或物資幫助生活困難或受災的人。",
           sentences: [
             "籌得的善款會用來____殘障軍人和烈士遺孀。",
@@ -303,7 +303,7 @@
           ]
         },
         {
-          id: "c2_16", word: "殘障", pinyin: "cán zhàng", type: "write",
+          id: "c2_16", word: "殘障", pinyin: "cán zhàng", type: "write", en: "disabled / physically impaired",
           meaning: "身體某部分機能受損或有障礙。",
           sentences: [
             "社會各界都十分關心並積極幫助____人士。",
@@ -311,7 +311,7 @@
           ]
         },
         {
-          id: "c2_17", word: "踴躍", pinyin: "yǒng yuè", type: "write",
+          id: "c2_17", word: "踴躍", pinyin: "yǒng yuè", type: "write", en: "enthusiastically / eagerly",
           meaning: "情緒熱烈、爭先恐後地積極參與。",
           sentences: [
             "這項慈善活動得到全校師生的____支持。",
@@ -319,7 +319,7 @@
           ]
         },
         {
-          id: "c2_18", word: "微不足道", pinyin: "wēi bù zú dào", type: "write",
+          id: "c2_18", word: "微不足道", pinyin: "wēi bù zú dào", type: "write", en: "trivial / insignificant / tiny",
           meaning: "非常微小，不值得一提。",
           sentences: [
             "我把這點____的零錢放進捐款箱，希望能盡一點心意。",
@@ -334,7 +334,7 @@
       title: "《要挑最大的》",
       words: [
         {
-          id: "c3_1", word: "慕名", pinyin: "mù míng", type: "read",
+          id: "c3_1", word: "慕名", pinyin: "mù míng", type: "read", en: "to come out of admiration for someone's fame",
           meaning: "仰慕某人的好名聲而前來拜訪或學習。",
           sentences: [
             "許多學生____而來，向哲學家蘇格拉底請教做學問的方法。",
@@ -342,7 +342,7 @@
           ]
         },
         {
-          id: "c3_2", word: "麥穗", pinyin: "mài suì", type: "read",
+          id: "c3_2", word: "麥穗", pinyin: "mài suì", type: "read", en: "ear of wheat",
           meaning: "小麥莖頂端結滿穀粒的部分。",
           sentences: [
             "小麥成熟了，田裏到處都是金黃飽滿的____。",
@@ -350,7 +350,7 @@
           ]
         },
         {
-          id: "c3_3", word: "不忿", pinyin: "bú fèn", type: "read",
+          id: "c3_3", word: "不忿", pinyin: "bú fèn", type: "read", en: "indignant / unwilling to accept / resentful",
           meaning: "心裏感到不服氣、不甘心。",
           sentences: [
             "幾個學生空手走出麥田，心裏覺得有點____。",
@@ -358,7 +358,7 @@
           ]
         },
         {
-          id: "c3_4", word: "宛如", pinyin: "wǎn rú", type: "read",
+          id: "c3_4", word: "宛如", pinyin: "wǎn rú", type: "read", en: "just like / as if",
           meaning: "好像、彷彿。",
           sentences: [
             "金黃色的麥田在陽光下閃閃發光，____一片金色的海洋。",
@@ -366,7 +366,7 @@
           ]
         },
         {
-          id: "c3_5", word: "躊躇", pinyin: "chóu chú", type: "read",
+          id: "c3_5", word: "躊躇", pinyin: "chóu chú", type: "read", en: "hesitant / undecided",
           meaning: "猶豫不決、拿不定主意的樣子。",
           sentences: [
             "他們在麥田裏左看右看，總是____不定，不敢摘下去。",
@@ -374,7 +374,7 @@
           ]
         },
         {
-          id: "c3_6", word: "金燦燦", pinyin: "jīn càn càn", type: "write",
+          id: "c3_6", word: "金燦燦", pinyin: "jīn càn càn", type: "write", en: "bright golden / gleaming gold",
           meaning: "形容金黃色而且非常光亮耀眼。",
           sentences: [
             "秋天到了，田野裏長滿了____的稻穀和麥子。",
@@ -382,7 +382,7 @@
           ]
         },
         {
-          id: "c3_7", word: "捨棄", pinyin: "shě qì", type: "write",
+          id: "c3_7", word: "捨棄", pinyin: "shě qì", type: "write", en: "to give up / abandon",
           meaning: "放棄、拋棄不再保留。",
           sentences: [
             "老師規定只能摘一次，不許摘了又____再選。",
@@ -390,7 +390,7 @@
           ]
         },
         {
-          id: "c3_8", word: "沉甸甸", pinyin: "chén diàn diàn", type: "write",
+          id: "c3_8", word: "沉甸甸", pinyin: "chén diàn diàn", type: "write", en: "heavy / weighty (with fullness)",
           meaning: "形容東西很重、很有分量。",
           sentences: [
             "麥穗長得十分飽滿，____地垂下頭來。",
@@ -398,7 +398,7 @@
           ]
         },
         {
-          id: "c3_9", word: "規矩", pinyin: "guī ju", type: "write",
+          id: "c3_9", word: "規矩", pinyin: "guī ju", type: "write", en: "rule / regulation",
           meaning: "大家必須共同遵守的規則或標準。",
           sentences: [
             "有些學生摘了又丟棄，結果犯了老師定下的____。",
@@ -406,7 +406,7 @@
           ]
         },
         {
-          id: "c3_10", word: "盡頭", pinyin: "jìn tóu", type: "write",
+          id: "c3_10", word: "盡頭", pinyin: "jìn tóu", type: "write", en: "the very end (of a path or time)",
           meaning: "路程或時間的最後終點。",
           sentences: [
             "大家一邊挑一邊走，不知不覺已經走到麥田的____。",
@@ -414,7 +414,7 @@
           ]
         },
         {
-          id: "c3_11", word: "不約而同", pinyin: "bù yuē ér tóng", type: "write",
+          id: "c3_11", word: "不約而同", pinyin: "bù yuē ér tóng", type: "write", en: "with one accord / doing the same thing without prior agreement",
           meaning: "沒有事先商量，卻做出相同的舉動或說出相同的話。",
           sentences: [
             "聽到老師的聲音，學生們____地停下腳步抬起頭。",
@@ -422,7 +422,7 @@
           ]
         },
         {
-          id: "c3_12", word: "錯過", pinyin: "cuò guò", type: "write",
+          id: "c3_12", word: "錯過", pinyin: "cuò guò", type: "write", en: "to miss (an opportunity or bus)",
           meaning: "因為猶豫或延誤而失去眼前的好機會。",
           sentences: [
             "如果一直等待更好的，往往會____眼前真正合適的東西。",
@@ -430,7 +430,7 @@
           ]
         },
         {
-          id: "c3_13", word: "語重心長", pinyin: "yǔ zhòng xīn cháng", type: "write",
+          id: "c3_13", word: "語重心長", pinyin: "yǔ zhòng xīn cháng", type: "write", en: "earnest and meaningful (advice)",
           meaning: "話語誠懇深切，包含着深厚的關心與教導。",
           sentences: [
             "蘇格拉底____地對學生說出這個做人的道理。",
@@ -438,7 +438,7 @@
           ]
         },
         {
-          id: "c3_14", word: "恍然大悟", pinyin: "huǎng rán dà wù", type: "write",
+          id: "c3_14", word: "恍然大悟", pinyin: "huǎng rán dà wù", type: "write", en: "to suddenly realize / have a sudden realization",
           meaning: "一下子突然明白過來。",
           sentences: [
             "聽完老師的解釋，大家才____，明白原來是這樣。",
@@ -446,7 +446,7 @@
           ]
         },
         {
-          id: "c3_15", word: "漫長", pinyin: "màn cháng", type: "write",
+          id: "c3_15", word: "漫長", pinyin: "màn cháng", type: "write", en: "very long (time or journey)",
           meaning: "形容時間或路途非常長久。",
           sentences: [
             "在____的人生旅途中，我們要學會珍惜當下。",
@@ -454,7 +454,7 @@
           ]
         },
         {
-          id: "c3_16", word: "唯一", pinyin: "wéi yī", type: "write",
+          id: "c3_16", word: "唯一", pinyin: "wéi yī", type: "write", en: "only / sole / unique",
           meaning: "只有一個、獨一無二。",
           sentences: [
             "機會有時只有一次，要把握這____的決定。",
@@ -462,7 +462,7 @@
           ]
         },
         {
-          id: "c3_17", word: "良機", pinyin: "liáng jī", type: "write",
+          id: "c3_17", word: "良機", pinyin: "liáng jī", type: "write", en: "golden opportunity / good chance",
           meaning: "難得的好時機、好機會。",
           sentences: [
             "做事太過猶豫，很容易白白錯失成功的____。",
@@ -477,7 +477,7 @@
       title: "《啟示的啟示》",
       words: [
         {
-          id: "c4_1", word: "啟示", pinyin: "qǐ shì", type: "read",
+          id: "c4_1", word: "啟示", pinyin: "qǐ shì", type: "read", en: "inspiration / enlightenment / insight",
           meaning: "從觀察或經歷中得到的啟發與領悟。",
           sentences: [
             "觀察同一隻蟲子，兩個人卻得到了完全不同的____。",
@@ -485,7 +485,7 @@
           ]
         },
         {
-          id: "c4_2", word: "執着", pinyin: "zhí zhuó", type: "read",
+          id: "c4_2", word: "執着", pinyin: "zhí zhuó", type: "read", en: "persistent / stubbornly dedicated",
           meaning: "對某件事非常堅持，不肯輕易改變或放棄。",
           sentences: [
             "第一個人十分佩服蟲子面對困難時那份____的勁頭。",
@@ -493,7 +493,7 @@
           ]
         },
         {
-          id: "c4_3", word: "退縮", pinyin: "tuì suō", type: "read",
+          id: "c4_3", word: "退縮", pinyin: "tuì suō", type: "read", en: "to shrink back / flinch / retreat",
           meaning: "因為害怕或遇到困難而往後退、不敢前進。",
           sentences: [
             "遇到挫折時，我們應該勇敢面對，不能輕易____。",
@@ -501,7 +501,7 @@
           ]
         },
         {
-          id: "c4_4", word: "蠻幹", pinyin: "mán gàn", type: "read",
+          id: "c4_4", word: "蠻幹", pinyin: "mán gàn", type: "read", en: "to act recklessly without thinking",
           meaning: "不講道理、不思考方法，只靠蠻力胡亂去做。",
           sentences: [
             "做事一再失敗時，要懂得變通，不能只是悶着頭____。",
@@ -509,7 +509,7 @@
           ]
         },
         {
-          id: "c4_5", word: "迥然", pinyin: "jiǒng rán", type: "read",
+          id: "c4_5", word: "迥然", pinyin: "jiǒng rán", type: "read", en: "vastly different (迥然不同: poles apart)",
           meaning: "形容差別非常大（常作「迥然不同」）。",
           sentences: [
             "兩人看同一件事，得出的結論卻____不同。",
@@ -517,7 +517,7 @@
           ]
         },
         {
-          id: "c4_6", word: "感歎", pinyin: "gǎn tàn", type: "write",
+          id: "c4_6", word: "感歎", pinyin: "gǎn tàn", type: "write", en: "to sigh with emotion / marvel at",
           meaning: "心裏有所觸動而發出歎息或讚歎。",
           sentences: [
             "看到小蟲子一次又一次跌倒又爬起，他忍不住發出____。",
@@ -525,7 +525,7 @@
           ]
         },
         {
-          id: "c4_7", word: "屈服", pinyin: "qū fú", type: "write",
+          id: "c4_7", word: "屈服", pinyin: "qū fú", type: "write", en: "to yield / give in / surrender",
           meaning: "向壓力、困難或強敵低頭認輸。",
           sentences: [
             "即使遇到再大的阻礙，意志堅定的人也不會輕易____。",
@@ -533,7 +533,7 @@
           ]
         },
         {
-          id: "c4_8", word: "百折不回", pinyin: "bǎi zhé bù huí", type: "write",
+          id: "c4_8", word: "百折不回", pinyin: "bǎi zhé bù huí", type: "write", en: "unyielding / never turning back despite setbacks",
           meaning: "不管經歷多少挫折也不會退縮回頭。",
           sentences: [
             "小蟲子那種____的精神，激勵了他繼續堅持夢想。",
@@ -541,7 +541,7 @@
           ]
         },
         {
-          id: "c4_9", word: "自暴自棄", pinyin: "zì bào zì qì", type: "write",
+          id: "c4_9", word: "自暴自棄", pinyin: "zì bào zì qì", type: "write", en: "to give up on oneself / lose all hope",
           meaning: "自己看輕自己，甘心落後，不肯努力上進。",
           sentences: [
             "遇到失敗千萬不要____，應該找出原因再試一次。",
@@ -549,7 +549,7 @@
           ]
         },
         {
-          id: "c4_10", word: "歎氣", pinyin: "tàn qì", type: "write",
+          id: "c4_10", word: "歎氣", pinyin: "tàn qì", type: "write", en: "to sigh",
           meaning: "因失望、煩惱或無奈而呼出長氣。",
           sentences: [
             "第二個人看着盲目爬行的蟲子，禁不住搖頭____。",
@@ -557,7 +557,7 @@
           ]
         },
         {
-          id: "c4_11", word: "盲目", pinyin: "máng mù", type: "write",
+          id: "c4_11", word: "盲目", pinyin: "máng mù", type: "write", en: "blindly / without thinking clearly",
           meaning: "沒有看清目標或情況，只憑衝動行事。",
           sentences: [
             "如果沒有方向地____努力，往往會白費力氣。",
@@ -565,7 +565,7 @@
           ]
         },
         {
-          id: "c4_12", word: "稍微", pinyin: "shāo wēi", type: "write",
+          id: "c4_12", word: "稍微", pinyin: "shāo wēi", type: "write", en: "slightly / a little bit",
           meaning: "表示程度不深、數量不多，有一點兒。",
           sentences: [
             "蟲子只要____改變一下方向，就能輕鬆爬上牆頭。",
@@ -573,7 +573,7 @@
           ]
         },
         {
-          id: "c4_13", word: "改變", pinyin: "gǎi biàn", type: "write",
+          id: "c4_13", word: "改變", pinyin: "gǎi biàn", type: "write", en: "to change / alter",
           meaning: "使事物變得和原來不一樣。",
           sentences: [
             "發現方法不對時，就要勇敢____做法，重新出發。",
@@ -581,7 +581,7 @@
           ]
         },
         {
-          id: "c4_14", word: "反省", pinyin: "fǎn xǐng", type: "write",
+          id: "c4_14", word: "反省", pinyin: "fǎn xǐng", type: "write", en: "to reflect on oneself / self-examine",
           meaning: "回想自己的言行，檢查有沒有做錯或可以改進的地方。",
           sentences: [
             "我們每天都要懂得____自己，才能不斷進步。",
@@ -589,7 +589,7 @@
           ]
         },
         {
-          id: "c4_15", word: "可悲", pinyin: "kě bēi", type: "write",
+          id: "c4_15", word: "可悲", pinyin: "kě bēi", type: "write", en: "pitiful / sad / lamentable",
           meaning: "令人感到悲哀、歎息或同情。",
           sentences: [
             "明知做錯卻不願思考改進，這才是最____的事。",
@@ -597,7 +597,7 @@
           ]
         },
         {
-          id: "c4_16", word: "觀點", pinyin: "guān diǎn", type: "write",
+          id: "c4_16", word: "觀點", pinyin: "guān diǎn", type: "write", en: "point of view / perspective",
           meaning: "觀察事物時所持的立場和看法。",
           sentences: [
             "不同立場的人對同一件事情，往往會有不同的____。",
@@ -612,7 +612,7 @@
       title: "《神奇的光》",
       words: [
         {
-          id: "c5_1", word: "匯集", pinyin: "huì jí", type: "read",
+          id: "c5_1", word: "匯集", pinyin: "huì jí", type: "read", en: "to gather together / converge",
           meaning: "把分散的東西聚集到同一個地方。",
           sentences: [
             "用凸透鏡把激光____到一點上，溫度可達到百萬度。",
@@ -620,7 +620,7 @@
           ]
         },
         {
-          id: "c5_2", word: "洞眼兒", pinyin: "dòng yǎnr", type: "read",
+          id: "c5_2", word: "洞眼兒", pinyin: "dòng yǎnr", type: "read", en: "tiny hole / small opening",
           meaning: "細小的洞孔、小窟窿。",
           sentences: [
             "用激光刀在堅硬的鑽石上鑽一個____，簡直易如反掌。",
@@ -628,7 +628,7 @@
           ]
         },
         {
-          id: "c5_3", word: "導向", pinyin: "dǎo xiàng", type: "read",
+          id: "c5_3", word: "導向", pinyin: "dǎo xiàng", type: "read", en: "to guide / direct the way",
           meaning: "引導方向、指示正確的路線。",
           sentences: [
             "修建鐵路和公路時，可以用激光來____，修得又準又直。",
@@ -636,7 +636,7 @@
           ]
         },
         {
-          id: "c5_4", word: "招徠", pinyin: "zhāo lái", type: "read",
+          id: "c5_4", word: "招徠", pinyin: "zhāo lái", type: "read", en: "to attract (customers or visitors)",
           meaning: "用各種方法把顧客或人吸引過來。",
           sentences: [
             "商場利用五彩繽紛的激光燈飾來____更多顧客。",
@@ -644,7 +644,7 @@
           ]
         },
         {
-          id: "c5_5", word: "啟迪", pinyin: "qǐ dí", type: "read",
+          id: "c5_5", word: "啟迪", pinyin: "qǐ dí", type: "read", en: "to inspire / enlighten",
           meaning: "啟發開導，使人產生新想法或明白道理。",
           sentences: [
             "科學家的奇妙構想，往往能____我們去探索未知世界。",
@@ -652,7 +652,7 @@
           ]
         },
         {
-          id: "c5_6", word: "銳利", pinyin: "ruì lì", type: "write",
+          id: "c5_6", word: "銳利", pinyin: "ruì lì", type: "write", en: "sharp / keen",
           meaning: "刀鋒非常尖銳鋒利；也形容眼光敏銳。",
           sentences: [
             "激光能量高度集中，因此成為世界上最____的刀。",
@@ -660,7 +660,7 @@
           ]
         },
         {
-          id: "c5_7", word: "激光", pinyin: "jī guāng", type: "write",
+          id: "c5_7", word: "激光", pinyin: "jī guāng", type: "write", en: "laser",
           meaning: "一種方向高度集中、亮度極強的人造光（又稱雷射）。",
           sentences: [
             "與太陽和電燈不同，____的光線不會向四面八方散開。",
@@ -668,7 +668,7 @@
           ]
         },
         {
-          id: "c5_8", word: "切割", pinyin: "qiē gē", type: "write",
+          id: "c5_8", word: "切割", pinyin: "qiē gē", type: "write", en: "to cut / slice",
           meaning: "用刀具或高能量光束把物體切開。",
           sentences: [
             "這種神奇的光不但可以____鋼板，還可以切開鑽石。",
@@ -676,7 +676,7 @@
           ]
         },
         {
-          id: "c5_9", word: "易如反掌", pinyin: "yì rú fǎn zhǎng", type: "write",
+          id: "c5_9", word: "易如反掌", pinyin: "yì rú fǎn zhǎng", type: "write", en: "as easy as turning over one's hand / a piece of cake",
           meaning: "像翻轉手掌一樣容易，形容事情非常簡單輕鬆。",
           sentences: [
             "普通刀具很難加工鑽石，但對激光來說卻是____。",
@@ -684,7 +684,7 @@
           ]
         },
         {
-          id: "c5_10", word: "感染", pinyin: "gǎn rǎn", type: "write",
+          id: "c5_10", word: "感染", pinyin: "gǎn rǎn", type: "write", en: "infection / to infect (or influence emotionally)",
           meaning: "細菌進入身體引起發炎；也指情緒受別人影響。",
           sentences: [
             "醫生用激光刀做手術，能減少流血並防止傷口____。",
@@ -692,7 +692,7 @@
           ]
         },
         {
-          id: "c5_11", word: "修建", pinyin: "xiū jiàn", type: "write",
+          id: "c5_11", word: "修建", pinyin: "xiū jiàn", type: "write", en: "to build / construct",
           meaning: "建造、修築房屋、道路或橋樑等工程。",
           sentences: [
             "工程師在____大型橋樑時，常利用激光來畫出筆直的線。",
@@ -700,7 +700,7 @@
           ]
         },
         {
-          id: "c5_12", word: "促進", pinyin: "cù jìn", type: "write",
+          id: "c5_12", word: "促進", pinyin: "cù jìn", type: "write", en: "to promote / speed up progress",
           meaning: "推動事物加快向前發展。",
           sentences: [
             "新科技的發明大大____了醫學和工業的進步。",
@@ -708,7 +708,7 @@
           ]
         },
         {
-          id: "c5_13", word: "開拓", pinyin: "kāi tuò", type: "write",
+          id: "c5_13", word: "開拓", pinyin: "kāi tuò", type: "write", en: "to open up / pioneer / expand",
           meaning: "開闢、擴展新的範圍或領域。",
           sentences: [
             "科學家不斷努力，為人類____出更多嶄新的科技。",
@@ -716,7 +716,7 @@
           ]
         },
         {
-          id: "c5_14", word: "領域", pinyin: "lǐng yù", type: "write",
+          id: "c5_14", word: "領域", pinyin: "lǐng yù", type: "write", en: "field / domain / area",
           meaning: "學術思想或社會活動的範圍。",
           sentences: [
             "激光技術目前已廣泛應用於醫療、通訊等多個____。",
@@ -724,7 +724,7 @@
           ]
         },
         {
-          id: "c5_15", word: "構想", pinyin: "gòu xiǎng", type: "write",
+          id: "c5_15", word: "構想", pinyin: "gòu xiǎng", type: "write", en: "idea / conception / plan",
           meaning: "在腦海中設計、設想出來的計劃或主意。",
           sentences: [
             "科學家大膽的____，往往成為未來偉大發明的起點。",
@@ -732,7 +732,7 @@
           ]
         },
         {
-          id: "c5_16", word: "無窮無盡", pinyin: "wú qióng wú jìn", type: "write",
+          id: "c5_16", word: "無窮無盡", pinyin: "wú qióng wú jìn", type: "write", en: "endless / inexhaustible",
           meaning: "沒有止境、用也用不完。",
           sentences: [
             "科學世界的奧秘____，正等待着我們去發掘。",
@@ -740,7 +740,7 @@
           ]
         },
         {
-          id: "c5_17", word: "能源", pinyin: "néng yuán", type: "write",
+          id: "c5_17", word: "能源", pinyin: "néng yuán", type: "write", en: "energy / power source",
           meaning: "能夠產生電力、熱力等動力的資源（如太陽能、石油）。",
           sentences: [
             "人類正積極尋找潔淨又環保的新型____。",
@@ -1265,6 +1265,13 @@
       wordRow.appendChild(createSpeakBtn(wordObj.word, "🗣️ 讀生詞", wordBig));
       card.appendChild(wordRow);
 
+      if (wordObj.en) {
+        const enBadge = document.createElement("div");
+        enBadge.className = "vocab-en-badge";
+        enBadge.textContent = `🇬🇧 English: ${wordObj.en}`;
+        card.appendChild(enBadge);
+      }
+
       const mBox = document.createElement("div");
       mBox.className = "vocab-detail-box";
       const mHead = document.createElement("div");
@@ -1377,7 +1384,7 @@
             markMastered(item, "meaning");
             statusEl.textContent = "⭐ 已過關";
             statusEl.className = "status-badge mastered";
-            showFeedback(true, `🎉 答啱啦！「${wordObj.word}」的意思就是「${wordObj.meaning}」`);
+            showFeedback(true, `🎉 答啱啦！「${wordObj.word}」（${wordObj.en}）的意思就是「${wordObj.meaning}」`);
           } else {
             recordMistake(wordObj.id);
             playTone("wrong");
@@ -1429,7 +1436,7 @@
             markMastered(item, "meaning");
             statusEl.textContent = "⭐ 已過關";
             statusEl.className = "status-badge mastered";
-            showFeedback(true, `🎉 好眼力！「${wordObj.word}」例句：${item.sentence.replace("____", wordObj.word)}`);
+            showFeedback(true, `🎉 好眼力！「${wordObj.word}」（${wordObj.en}）例句：${item.sentence.replace("____", wordObj.word)}`);
           } else {
             recordMistake(wordObj.id);
             playTone("wrong");
@@ -1486,7 +1493,7 @@
             markMastered(item, "cloze");
             statusEl.textContent = "⭐ 已過關";
             statusEl.className = "status-badge mastered";
-            showFeedback(true, `🎉 完美配合！「${wordObj.word}」意思是：${wordObj.meaning}`);
+            showFeedback(true, `🎉 完美配合！「${wordObj.word}」（${wordObj.en}）意思是：${wordObj.meaning}`);
           } else {
             recordMistake(wordObj.id);
             playTone("wrong");
