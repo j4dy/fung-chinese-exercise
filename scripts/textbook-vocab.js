@@ -838,6 +838,186 @@
           wrongUsage: { sentence: "這張普通木頭椅子不需要電池，也能自己發出強大的____照亮房間。", reason: "「能源」是產生電力或動力的資源，普通木椅不會自己發電發光。" }
         }
       ]
+    },
+    {
+      id: "ch6",
+      shortTitle: "6. 宇航服",
+      title: "《宇航服》",
+      words: [
+        // 認讀 (9)
+        {
+          id: "c6_1", word: "航天", icon: "🚀", pinyin: "háng tiān", type: "read", en: "spaceflight / aerospace",
+          meaning: "人類在地球大氣層以外的太空進行飛行和探索活動。",
+          sentences: [
+            "隨著____科技不斷進步，宇航員可以在太空中生活和工作。",
+            "爸爸帶我參觀____展覽館，讓我看到真正的火箭模型。"
+          ],
+          wrongUsage: { sentence: "我每天早上背着書包走路去學校____，只要十分鐘就到了。", reason: "「航天」指在太空進行飛行與探索，走路上學不是航天。" }
+        },
+        {
+          id: "c6_2", word: "艙", icon: "🛸", pinyin: "cāng", type: "read", en: "cabin / capsule (of a spacecraft, ship, or plane)",
+          meaning: "船隻、飛機或太空船內部隔開用來載人或裝貨的空間。",
+          sentences: [
+            "宇航員在太空____內生活時，不需要穿笨重的艙外宇航服。",
+            "飛機起飛前，空姐提醒乘客留在機____座位上扣好安全帶。"
+          ],
+          wrongUsage: { sentence: "媽媽從雪櫃裏拿出一顆甜美的____切開給大家吃。", reason: "「艙」是船、飛機或太空船內的空間，不是水果。" }
+        },
+        {
+          id: "c6_3", word: "質地", icon: "🧶", pinyin: "zhì dì", type: "read", en: "texture / material quality",
+          meaning: "布料、紙張或物體材料本身細密、軟硬或粗糙的性質。",
+          sentences: [
+            "這件宇航服的內層採用柔軟舒適的____製成。",
+            "這條棉質毛巾____非常柔軟，擦臉很舒服。"
+          ],
+          wrongUsage: { sentence: "老師在黑板上寫了一道數學____，叫大家計算答案。", reason: "「質地」指材料本身的性質，不是數學題目。" }
+        },
+        {
+          id: "c6_4", word: "纖維", icon: "🧵", pinyin: "xiān wéi", type: "read", en: "fiber",
+          meaning: "植物、動物或人工合成的細絲狀物質，可用來織布。",
+          sentences: [
+            "宇航服的保暖層由羊毛或超細合成____製成。",
+            "多吃蔬菜和水果能補充膳食____，有助腸胃健康。"
+          ],
+          wrongUsage: { sentence: "我們一家人週末去電影院看了一場精彩的____。", reason: "「纖維」是細絲狀物質，不是電影。" }
+        },
+        {
+          id: "c6_5", word: "隔絕", icon: "🚧", pinyin: "gé jué", type: "read", en: "to isolate / cut off completely",
+          meaning: "把兩邊阻隔開來，使彼此完全不相通。",
+          sentences: [
+            "宇航服使人體與危險的外界太空環境完全____。",
+            "這間錄音室裝了隔音板，可以把外面的噪音____。"
+          ],
+          wrongUsage: { sentence: "下課時同學們在操場上開心地互相____，玩成一片。", reason: "「隔絕」指阻隔開不相通，大家一起玩應該是「交流」或「聚在一起」。" }
+        },
+        {
+          id: "c6_6", word: "氣壓", icon: "🎈", pinyin: "qì yā", type: "read", en: "air pressure / atmospheric pressure",
+          meaning: "空氣對物體表面所產生的壓力。",
+          sentences: [
+            "在沒有____的真空環境下，血液的沸點會降低。",
+            "飛機起飛升高時，____變化有時會讓耳朵覺得有點脹。"
+          ],
+          wrongUsage: { sentence: "妹妹把這本故事書的____背得滾瓜爛熟。", reason: "「氣壓」是空氣產生的壓力，書本的內容不能說成氣壓。" }
+        },
+        {
+          id: "c6_7", word: "沸騰", icon: "♨️", pinyin: "fèi téng", type: "read", en: "to boil / bubble vigorously",
+          meaning: "液體受熱或氣壓極低時內部產生大量氣泡並翻滾。",
+          sentences: [
+            "沒有氣密限制層保護，人體常溫下血液也會____起來。",
+            "水壺裏的水燒開了，開始劇烈地____並冒出白煙。"
+          ],
+          wrongUsage: { sentence: "冰塊放在零下二十度的冷凍庫裏，很快就____起來了。", reason: "「沸騰」指液體翻滾冒泡（通常高溫或極低壓），在冷凍庫裏會結冰而非沸騰。" }
+        },
+        {
+          id: "c6_8", word: "阻礙", icon: "🧱", pinyin: "zǔ ài", type: "read", en: "to hinder / obstruct / obstacle",
+          meaning: "擋住道路或使事情不能順利進行。",
+          sentences: [
+            "為了防止漏氣和不____宇航員活動，這一層選用強度較高的織物。",
+            "路上的倒塌樹枝____了交通，工人正忙著清理。"
+          ],
+          wrongUsage: { sentence: "有了這條寬闊的新高速公路，車輛行駛更加順暢，真是大大____了交通。", reason: "「阻礙」是擋住使不順利，令交通順暢應該用「促進」或「便利」。" }
+        },
+        {
+          id: "c6_9", word: "切合", icon: "🧩", pinyin: "qiè hé", type: "read", en: "to fit closely / suit well",
+          meaning: "十分符合、貼合實際需要。",
+          sentences: [
+            "科學家務求造出更安全、更____人類在太空活動需要的宇航服。",
+            "這篇文章的例子非常____主題，寫得很有說服力。"
+          ],
+          wrongUsage: { sentence: "他的回答跟老師問的問題完全無關，真是十分____題意。", reason: "「切合」指十分符合，完全無關就應該說「偏離」題意。" }
+        },
+        // 書寫與運用 (10)
+        {
+          id: "c6_10", word: "防護", icon: "🦺", pinyin: "fáng hù", type: "write", en: "protection / to protect against danger",
+          meaning: "防備並保護人或物品不受傷害。",
+          sentences: [
+            "宇航服是保護宇航員在太空安全的重要____裝備。",
+            "進入建築工地時，工人必須戴上安全帽做好____措施。"
+          ],
+          wrongUsage: { sentence: "小貓餓了，走到碗邊大口大口地____晚餐。", reason: "「防護」是防備保護，吃飯應該用「享用」或「吃」。" }
+        },
+        {
+          id: "c6_11", word: "裝備", icon: "🎒", pinyin: "zhuāng bèi", type: "write", en: "equipment / gear",
+          meaning: "進行某項活動或工作所需的衣物、器械和器材。",
+          sentences: [
+            "宇航服不僅是一套衣服，更是精密的高科技____。",
+            "登山前要檢查好行山杖、水壺和電筒等戶外____。"
+          ],
+          wrongUsage: { sentence: "今天的天氣非常____，陽光普照，微風輕輕吹拂。", reason: "「裝備」指所需的衣物或器材，不能用來形容天氣。" }
+        },
+        {
+          id: "c6_12", word: "結構", icon: "🏛️", pinyin: "jié gòu", type: "write", en: "structure / construction",
+          meaning: "事物各個部分互相配合、組成整體的方式。",
+          sentences: [
+            "艙內宇航服一共有五層，____設計得十分精密。",
+            "這座跨海大橋的____非常堅固，能抵禦強風。"
+          ],
+          wrongUsage: { sentence: "她唱了一首動聽的歌，歌聲十分____，大家都拍手。", reason: "「結構」指各部分組成的構造，形容歌聲應用「甜美」或「動聽」。" }
+        },
+        {
+          id: "c6_13", word: "貼身", icon: "👕", pinyin: "tiē shēn", type: "write", en: "close-fitting / worn next to the skin",
+          meaning: "緊貼着身體穿著；也指時刻跟在身邊。",
+          sentences: [
+            "宇航服的第一層是____穿着的舒適內衣層。",
+            "冬天穿一件柔軟的____保暖內衣，就不容易著涼。"
+          ],
+          wrongUsage: { sentence: "這張寬大的餐桌可以坐下十個人，真是非常____。", reason: "「貼身」指緊貼身體穿著，餐桌寬大不能用貼身形容。" }
+        },
+        {
+          id: "c6_14", word: "優質", icon: "💎", pinyin: "yōu zhì", type: "write", en: "high-quality / superior",
+          meaning: "品質優良、上等的。",
+          sentences: [
+            "宇航服必須使用____的耐熱和抗壓材料製造。",
+            "這家書店提供很多____的兒童讀物，深受家長歡迎。"
+          ],
+          wrongUsage: { sentence: "這顆蘋果又爛又酸，還長了蟲子，真是____的水果。", reason: "「優質」指品質優良，又爛又酸的水果應該是「劣質」。" }
+        },
+        {
+          id: "c6_15", word: "微細", icon: "🔬", pinyin: "wēi xì", type: "write", en: "tiny / minute / very fine",
+          meaning: "極其細小、精微。",
+          sentences: [
+            "通風散熱層通過衣服上的____管道，把熱能和水分排出。",
+            "用放大鏡仔細觀察，才能看見葉片上____的脈絡。"
+          ],
+          wrongUsage: { sentence: "這頭成年大象體型____，比十輛小汽車加起來還要大。", reason: "「微細」指極其細小，龐大的大象應該用「龐大」或「巨大」。" }
+        },
+        {
+          id: "c6_16", word: "危害", icon: "☠️", pinyin: "wēi hài", type: "write", en: "to harm / endanger / hazard",
+          meaning: "使受到損害或威脅安全。",
+          sentences: [
+            "太空中有強烈的輻射，會嚴重____宇航員的健康。",
+            "隨意把垃圾倒進大海，會____海洋生物的生存。"
+          ],
+          wrongUsage: { sentence: "多吃新鮮蔬果和每天做運動，會大大____我們的身體健康。", reason: "「危害」是損害或威脅，做運動吃蔬果應該是「有益」或「促進」健康。" }
+        },
+        {
+          id: "c6_17", word: "額外", icon: "➕", pinyin: "é wài", type: "write", en: "extra / additional",
+          meaning: "超出原本規定或數量之外的。",
+          sentences: [
+            "太空中氣壓極低，需要氣密限制層提供____的壓力保護。",
+            "老師表揚了主動幫忙收拾課室的同學，還給他們____加了分。"
+          ],
+          wrongUsage: { sentence: "這個箱子裏空空如也，什麼東西也沒有，裝滿了____的玩具。", reason: "「額外」指超出原本之外的，空箱子不可能裝滿玩具。" }
+        },
+        {
+          id: "c6_18", word: "危機四伏", icon: "🚨", pinyin: "wēi jí sì fú", type: "write", en: "full of hidden dangers / fraught with peril",
+          meaning: "到處都潛伏着危險，處境非常險惡。",
+          sentences: [
+            "外太空沒有空氣且溫差極大，是一個____的環境。",
+            "暴風雨夜裏走在沒有路燈的險峻山路上，真是____。"
+          ],
+          wrongUsage: { sentence: "週末我們一家人在安全的社區公園草地上曬太陽野餐，真是____。", reason: "「危機四伏」指到處潛伏危險，在安全公園曬太陽野餐應用「悠閒」或「寫意」。" }
+        },
+        {
+          id: "c6_19", word: "研究", icon: "🧬", pinyin: "yán jiū", type: "write", en: "research / to study carefully",
+          meaning: "深入鑽研、探討事物的原理或改進方法。",
+          sentences: [
+            "科學家仍在不斷____，改良宇航服的製作物料和技術。",
+            "生物學家正在____蝴蝶翅膀上的花紋是如何形成的。"
+          ],
+          wrongUsage: { sentence: "他把書本丟在一旁，什麼都不想看，每天只顧著____電視動畫。", reason: "「研究」是深入鑽研探討，隨便看電視應用「觀看」或「欣賞」。" }
+        }
+      ]
     }
   ];
 
@@ -1914,8 +2094,8 @@
     e.currentTarget.classList.toggle("active", state.challengeAllChapters);
     e.currentTarget.setAttribute("aria-pressed", String(state.challengeAllChapters));
     e.currentTarget.textContent = state.challengeAllChapters
-      ? "🌐 範圍：五課 86 詞大混戰（點按只限本課）"
-      : "🌐 範圍：只限本課（點按切換五課混戰）";
+      ? "🌐 範圍：六課 105 詞大混戰（點按只限本課）"
+      : "🌐 範圍：只限本課（點按切換六課混戰）";
     state.index = 0;
     buildDeck();
     renderStage();
