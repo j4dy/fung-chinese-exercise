@@ -1738,8 +1738,6 @@
             });
 
             wrap.appendChild(chip);
-            wrap.appendChild(createSpeakBtn(w.word, "🗣️ 粵", chip));
-            wrap.appendChild(createMandarinSpeakBtn(w.word, "🗣️ 普", chip));
             poolEl.appendChild(wrap);
           });
         }
@@ -2027,12 +2025,6 @@
       pLabel.className = "passage-title";
       pLabel.innerHTML = `<span class="quiz-direction-badge">看詞選義</span> 選出這個生詞的正確解釋：`;
       pHead.appendChild(pLabel);
-      const wSpeakGroup = document.createElement("div");
-      wSpeakGroup.style.display = "flex";
-      wSpeakGroup.style.gap = "0.4rem";
-      wSpeakGroup.appendChild(createSpeakBtn(wordObj.word, "🗣️ 粵語", promptBox));
-      wSpeakGroup.appendChild(createMandarinSpeakBtn(wordObj.word, "🗣️ 普通話", promptBox));
-      pHead.appendChild(wSpeakGroup);
       promptBox.appendChild(pHead);
 
       const pWord = document.createElement("div");
@@ -2136,12 +2128,6 @@
       pLabel.className = "passage-title";
       pLabel.innerHTML = `<span class="quiz-direction-badge">圖示配對</span> 選出最能代表這個生詞的圖示：`;
       pHead.appendChild(pLabel);
-      const wSpeakGroup = document.createElement("div");
-      wSpeakGroup.style.display = "flex";
-      wSpeakGroup.style.gap = "0.4rem";
-      wSpeakGroup.appendChild(createSpeakBtn(wordObj.word, "🗣️ 粵語", promptBox));
-      wSpeakGroup.appendChild(createMandarinSpeakBtn(wordObj.word, "🗣️ 普通話", promptBox));
-      pHead.appendChild(wSpeakGroup);
       promptBox.appendChild(pHead);
 
       const pWord = document.createElement("div");
@@ -2264,12 +2250,6 @@
       pLabel.className = "passage-title";
       pLabel.innerHTML = `<span class="quiz-direction-badge">圖示配對</span> 選出最能代表這個生詞的圖示：`;
       pHead.appendChild(pLabel);
-      const wSpeakGroup = document.createElement("div");
-      wSpeakGroup.style.display = "flex";
-      wSpeakGroup.style.gap = "0.4rem";
-      wSpeakGroup.appendChild(createSpeakBtn(wordObj.word, "🗣️ 粵語", promptBox));
-      wSpeakGroup.appendChild(createMandarinSpeakBtn(wordObj.word, "🗣️ 普通話", promptBox));
-      pHead.appendChild(wSpeakGroup);
       promptBox.appendChild(pHead);
 
       const pWord = document.createElement("div");
