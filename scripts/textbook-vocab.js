@@ -1718,7 +1718,7 @@
             chip.className = `drag-word-chip${selectedWordId === w.id ? " selected-chip" : ""}`;
             chip.draggable = true;
             chip.setAttribute("aria-pressed", String(selectedWordId === w.id));
-            chip.textContent = `${w.word}（${w.pinyin}）`;
+            chip.textContent = w.word;
 
             chip.addEventListener("dragstart", (e) => {
               selectedWordId = w.id;
@@ -2037,7 +2037,7 @@
 
       const pWord = document.createElement("div");
       pWord.className = "prompt-word";
-      pWord.textContent = `${wordObj.word}（粵 ${wordObj.pinyin}｜普 ${wordObj.mandarinPinyin || ""}）`;
+      pWord.textContent = wordObj.word;
       promptBox.appendChild(pWord);
       stage.appendChild(promptBox);
 
@@ -2146,7 +2146,7 @@
 
       const pWord = document.createElement("div");
       pWord.className = "prompt-word";
-      pWord.textContent = `${wordObj.word}（粵 ${wordObj.pinyin}｜普 ${wordObj.mandarinPinyin || ""}）`;
+      pWord.textContent = wordObj.word;
       promptBox.appendChild(pWord);
       stage.appendChild(promptBox);
 
@@ -2274,7 +2274,7 @@
 
       const pWord = document.createElement("div");
       pWord.className = "prompt-word";
-      pWord.textContent = `${wordObj.word}（粵 ${wordObj.pinyin}｜普 ${wordObj.mandarinPinyin || ""}）`;
+      pWord.textContent = wordObj.word;
       promptBox.appendChild(pWord);
       stage.appendChild(promptBox);
 
