@@ -721,6 +721,27 @@
     }
   }
 
+  function createSpeakBtn(textToSpeak, shortLabel) {
+    const sBtn = document.createElement("button");
+    sBtn.type = "button";
+    sBtn.className = "speak-chip-btn";
+    sBtn.textContent = shortLabel || "🗣️ 讀";
+    sBtn.setAttribute("aria-label", `粵語朗讀：${textToSpeak}`);
+    sBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      speakText(textToSpeak);
+    });
+    return sBtn;
+  }
+
+  function wrapChoiceRow(mainBtn, textToSpeak) {
+    const row = document.createElement("div");
+    row.className = "choice-row";
+    row.appendChild(mainBtn);
+    row.appendChild(createSpeakBtn(textToSpeak));
+    return row;
+  }
+
   function renderEvidenceStage(stage, item, statusEl) {
     let step1Done = false;
     let step2Done = false;
@@ -728,15 +749,30 @@
 
     const qBox = document.createElement("div");
     qBox.className = "question-box";
-    qBox.innerHTML = `<h3>${item.questionHtml}</h3><p class="hint-text" id="ev-hint">第一步：請直接在下面短文中，點出能回答問題的「證據句子」！</p>`;
+    const qHead = document.createElement("div");
+    qHead.className = "inline-read-head";
+    const qH3 = document.createElement("h3");
+    qH3.innerHTML = item.questionHtml;
+    qHead.appendChild(qH3);
+    qHead.appendChild(createSpeakBtn(item.questionPlain));
+    qBox.appendChild(qHead);
+    const qHint = document.createElement("p");
+    qHint.className = "hint-text";
+    qHint.id = "ev-hint";
+    qHint.textContent = "第一步：請直接在下面短文中，點出能回答問題的「證據句子」！";
+    qBox.appendChild(qHint);
     stage.appendChild(qBox);
 
     const pBox = document.createElement("div");
     pBox.className = "passage-box";
+    const titleHead = document.createElement("div");
+    titleHead.className = "inline-read-head";
     const titleEl = document.createElement("p");
     titleEl.className = "passage-title";
     titleEl.textContent = `《${item.title}》`;
-    pBox.appendChild(titleEl);
+    titleHead.appendChild(titleEl);
+    titleHead.appendChild(createSpeakBtn(item.title));
+    pBox.appendChild(titleHead);
 
     const step2Box = document.createElement("div");
     step2Box.className = "question-box";
@@ -788,7 +824,7 @@
                 showFeedback(false, "💡 差少少！再對照一下上面綠色highlight的證據句喔。");
               }
             });
-            optsGrid.appendChild(optBtn);
+            optsGrid.appendChild(wrapChoiceRow(optBtn, opt.text));
           });
         } else {
           state.streak = 0;
@@ -799,7 +835,7 @@
           showFeedback(false, "🔎 這句還沒有直接回答問題喔，再睇清楚黃色關鍵字試試！");
         }
       });
-      pBox.appendChild(btn);
+      pBox.appendChild(wrapChoiceRow(btn, sent));
     });
 
     stage.appendChild(pBox);
@@ -810,15 +846,39 @@
     let solved = false;
     const pBox = document.createElement("div");
     pBox.className = "passage-box";
-    pBox.innerHTML = `${item.before}<span id="pr-slot" class="pronoun-pill">${item.target}</span>${item.after}`;
+    const pHead = document.createElement("div");
+    pHead.className = "inline-read-head";
+    const pTitle = document.createElement("p");
+    pTitle.className = "passage-title";
+    pTitle.textContent = "閱讀短文";
+    pHead.appendChild(pTitle);
+    const readTools = document.createElement("div");
+    readTools.style.display = "flex";
+    readTools.style.gap = "0.4rem";
+    readTools.appendChild(createSpeakBtn(item.target, `🗣️ 讀「${item.target}」`));
+    readTools.appendChild(createSpeakBtn(`${item.before}${item.target}${item.after}`, "🗣️ 讀整段"));
+    pHead.appendChild(readTools);
+    pBox.appendChild(pHead);
+
+    const pBody = document.createElement("div");
+    pBody.innerHTML = `${item.before}<span id="pr-slot" class="pronoun-pill">${item.target}</span>${item.after}`;
+    pBox.appendChild(pBody);
     stage.appendChild(pBox);
 
     const qBox = document.createElement("div");
     qBox.className = "question-box";
-    qBox.innerHTML = `<h3>${item.question}</h3><div class="options-grid" id="pr-opts"></div>`;
+    const qHead = document.createElement("div");
+    qHead.className = "inline-read-head";
+    const qH3 = document.createElement("h3");
+    qH3.textContent = item.question;
+    qHead.appendChild(qH3);
+    qHead.appendChild(createSpeakBtn(item.question));
+    qBox.appendChild(qHead);
+    const optsGrid = document.createElement("div");
+    optsGrid.className = "options-grid";
+    qBox.appendChild(optsGrid);
     stage.appendChild(qBox);
 
-    const optsGrid = qBox.querySelector("#pr-opts");
     shuffleOptions(item.options, item.correct).forEach((opt) => {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -845,27 +905,61 @@
           showFeedback(false, `🤔 把「${opt.text}」代入去讀一次，好像唔太合理喔，再揀過！`);
         }
       });
-      optsGrid.appendChild(btn);
+      optsGrid.appendChild(wrapChoiceRow(btn, opt.text));
     });
   }
 
   function renderLogicStage(stage, item, statusEl) {
     let solved = false;
+    const clean = (s) => s.replace(/（\s*）/g, "……");
+
     const bridgeWrap = document.createElement("div");
     bridgeWrap.className = "bridge-wrap";
-    bridgeWrap.innerHTML = `
-      <div class="bridge-island">${item.left}</div>
-      <div class="bridge-slot" id="lg-bridge">❓ 選關聯詞</div>
-      <div class="bridge-island">${item.right}</div>
-    `;
+
+    const leftIsland = document.createElement("div");
+    leftIsland.className = "bridge-island";
+    const leftHead = document.createElement("div");
+    leftHead.className = "inline-read-head";
+    const leftText = document.createElement("span");
+    leftText.textContent = item.left;
+    leftHead.appendChild(leftText);
+    leftHead.appendChild(createSpeakBtn(clean(item.left)));
+    leftIsland.appendChild(leftHead);
+
+    const bridgeSlot = document.createElement("div");
+    bridgeSlot.className = "bridge-slot";
+    bridgeSlot.id = "lg-bridge";
+    bridgeSlot.textContent = "❓ 選關聯詞";
+
+    const rightIsland = document.createElement("div");
+    rightIsland.className = "bridge-island";
+    const rightHead = document.createElement("div");
+    rightHead.className = "inline-read-head";
+    const rightText = document.createElement("span");
+    rightText.textContent = item.right;
+    rightHead.appendChild(rightText);
+    rightHead.appendChild(createSpeakBtn(clean(item.right)));
+    rightIsland.appendChild(rightHead);
+
+    bridgeWrap.appendChild(leftIsland);
+    bridgeWrap.appendChild(bridgeSlot);
+    bridgeWrap.appendChild(rightIsland);
     stage.appendChild(bridgeWrap);
 
     const qBox = document.createElement("div");
     qBox.className = "question-box";
-    qBox.innerHTML = `<h3>哪一組關聯詞能合理連接這兩半句？</h3><div class="options-grid" id="lg-opts"></div>`;
+    const qHead = document.createElement("div");
+    qHead.className = "inline-read-head";
+    const qH3 = document.createElement("h3");
+    qH3.textContent = "哪一組關聯詞能合理連接這兩半句？";
+    qHead.appendChild(qH3);
+    qHead.appendChild(createSpeakBtn("哪一組關聯詞能合理連接這兩半句？"));
+    qBox.appendChild(qHead);
+    const optsGrid = document.createElement("div");
+    optsGrid.className = "options-grid";
+    qBox.appendChild(optsGrid);
     stage.appendChild(qBox);
 
-    const optsGrid = qBox.querySelector("#lg-opts");
     shuffleOptions(item.options, item.correct).forEach((opt) => {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -890,7 +984,7 @@
           showFeedback(false, `🤔 用「${opt.text}」連接左右兩邊好像唔順喔，再想想是因果、轉折還是條件？`);
         }
       });
-      optsGrid.appendChild(btn);
+      optsGrid.appendChild(wrapChoiceRow(btn, opt.text.replace(/……/g, "，")));
     });
   }
 
@@ -901,13 +995,19 @@
       const qBox = document.createElement("div");
       qBox.className = "question-box";
       qBox.innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+        <div class="inline-read-head">
           <h3>請按正確順序，依次點選下列句子（1 ➜ 2 ➜ 3 ➜ 4）：</h3>
-          <button type="button" id="sm-reset-btn" class="secondary-btn" style="min-height:40px;">🔄 重排</button>
+          <div style="display:flex;gap:0.4rem;">
+            <button type="button" id="sm-read-q-btn" class="speak-chip-btn">🗣️ 讀題</button>
+            <button type="button" id="sm-reset-btn" class="secondary-btn" style="min-height:44px;">🔄 重排</button>
+          </div>
         </div>
         <div class="seq-list" id="sm-seq-list"></div>
       `;
       stage.appendChild(qBox);
+      qBox.querySelector("#sm-read-q-btn").addEventListener("click", () => {
+        speakText("請按正確順序，依次點選下列句子。");
+      });
 
       const shuffled = item.sentencesInOrder.map((text, origIdx) => ({ text, origIdx }));
       for (let i = shuffled.length - 1; i > 0; i--) {
@@ -962,7 +1062,7 @@
               }
             }
           });
-          listEl.appendChild(btn);
+          listEl.appendChild(wrapChoiceRow(btn, entry.text));
         });
       }
 
@@ -978,15 +1078,33 @@
     } else {
       const pBox = document.createElement("div");
       pBox.className = "passage-box";
-      pBox.textContent = item.passage;
+      const pHead = document.createElement("div");
+      pHead.className = "inline-read-head";
+      const pTitle = document.createElement("p");
+      pTitle.className = "passage-title";
+      pTitle.textContent = "閱讀短文";
+      pHead.appendChild(pTitle);
+      pHead.appendChild(createSpeakBtn(item.passage, "🗣️ 讀短文"));
+      pBox.appendChild(pHead);
+      const pBody = document.createElement("div");
+      pBody.textContent = item.passage;
+      pBox.appendChild(pBody);
       stage.appendChild(pBox);
 
       const qBox = document.createElement("div");
       qBox.className = "question-box";
-      qBox.innerHTML = `<h3>${item.question}</h3><div class="options-grid" id="sm-opts"></div>`;
+      const qHead = document.createElement("div");
+      qHead.className = "inline-read-head";
+      const qH3 = document.createElement("h3");
+      qH3.textContent = item.question;
+      qHead.appendChild(qH3);
+      qHead.appendChild(createSpeakBtn(item.question));
+      qBox.appendChild(qHead);
+      const optsGrid = document.createElement("div");
+      optsGrid.className = "options-grid";
+      qBox.appendChild(optsGrid);
       stage.appendChild(qBox);
 
-      const optsGrid = qBox.querySelector("#sm-opts");
       shuffleOptions(item.options, item.correct).forEach((opt) => {
         const btn = document.createElement("button");
         btn.type = "button";
@@ -1010,7 +1128,7 @@
             showFeedback(false, "💡 這個選項太片面或不是作者想講的重點喔，再讀一次短文試試！");
           }
         });
-        optsGrid.appendChild(btn);
+        optsGrid.appendChild(wrapChoiceRow(btn, opt.text));
       });
     }
   }

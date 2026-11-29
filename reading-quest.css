@@ -707,3 +707,48 @@ button:disabled {
   color: #1e3a8a;
   box-shadow: 0 2px 10px rgba(59, 130, 246, 0.22);
 }
+
+/* Per-Choice & Per-Word Read-Along Buttons */
+.choice-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0.45rem;
+}
+
+.choice-row > .option-btn,
+.choice-row > .sentence-line,
+.choice-row > .seq-btn {
+  flex: 1;
+}
+
+.inline-read-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+}
+
+.inline-read-head h3,
+.inline-read-head p {
+  margin: 0;
+}
+
+.speak-chip-btn {
+  flex-shrink: 0;
+  min-height: 44px;
+  min-width: 64px;
+  padding: 0.35rem 0.65rem;
+  border-radius: 12px;
+  background: #eff6ff;
+  border: 2px solid #93c5fd;
+  color: #1d4ed8;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.speak-chip-btn:hover:not(:disabled) {
+  background: #dbeafe;
+  border-color: #3b82f6;
+}
