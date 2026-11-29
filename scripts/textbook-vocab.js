@@ -1031,7 +1031,7 @@
     filter: "all",
     challengeAllChapters: false,
     index: 0,
-    autoRead: true,
+    autoRead: false,
     streak: 0,
     // Existing save keys preserved 100%:
     masteredMeaning: [],
