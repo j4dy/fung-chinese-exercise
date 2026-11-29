@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>課文生詞大冒險：我愛學語文（澳門版）</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-12WX6N0ECN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-12WX6N0ECN');
+  </script>
+  <link rel="stylesheet" href="reading-quest.css">
+  <link rel="stylesheet" href="textbook-vocab.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <nav class="site-menu" aria-label="遊戲總選單">
+    <ul class="site-menu-list">
+      <li><a href="index.html" class="site-menu-link"><span aria-hidden="true">🐉</span><span>成語小勇士（30題）</span></a></li>
+      <li><a href="reading-quest.html" class="site-menu-link"><span aria-hidden="true">🕵️</span><span>小六閱讀神探（閱讀理解）</span></a></li>
+      <li><a href="textbook-vocab.html" class="site-menu-link active" aria-current="page"><span aria-hidden="true">📚</span><span>課文生詞大冒險（5課86詞）</span></a></li>
+    </ul>
+  </nav>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">📚</span>
+        <div>
+          <h1>課文生詞大冒險：《我愛學語文》澳門版</h1>
+          <p class="subtitle">五課精選「認讀」與「書寫與運用」生詞・粵語伴讀・零打字過關（共 86 詞）</p>
+        </div>
+      </div>
+
+      <div class="header-stats">
+        <div class="progress-pill" aria-label="生詞過關進度">
+          <span aria-hidden="true">⭐</span>
+          <span>已掌握：<strong id="tv-mastered-count">0</strong> / 86</span>
+          <div class="mini-bar" aria-hidden="true">
+            <div class="mini-bar-fill" id="tv-mastered-bar"></div>
+          </div>
+        </div>
+        <div class="streak-pill" aria-label="連勝紀錄">
+          <span aria-hidden="true">🔥</span>
+          <span>連勝：<strong id="tv-streak">0</strong></span>
+        </div>
+        <button type="button" id="tv-sound-toggle" class="icon-btn" aria-pressed="true">
+          <span id="tv-sound-icon" aria-hidden="true">🔊</span>
+          <span class="btn-label">音效開</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="chapter-nav" id="tv-chapter-nav" aria-label="課文章節選擇"></nav>
+
+    <nav class="mode-nav" aria-label="生詞訓練模式">
+      <button type="button" class="mode-tab active" data-mode="cards" aria-pressed="true">
+        <span aria-hidden="true">📖</span> 1. 生詞溫習卡
+      </button>
+      <button type="button" class="mode-tab" data-mode="meaning" aria-pressed="false">
+        <span aria-hidden="true">🎯</span> 2. 詞義雙向配對 <span class="tab-count" id="count-meaning">0/18</span>
+      </button>
+      <button type="button" class="mode-tab" data-mode="cloze" aria-pressed="false">
+        <span aria-hidden="true">✏️</span> 3. 百變句子填空 <span class="tab-count" id="count-cloze">0/18</span>
+      </button>
+      <button type="button" class="mode-tab" data-mode="challenge" aria-pressed="false">
+        <span aria-hidden="true">🎲</span> 4. 隨機10題大挑戰
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="app-main" tabindex="-1">
+    <div class="panel-toolbar">
+      <div>
+        <h2 id="tv-mode-heading">📖 第一關：生詞溫習卡</h2>
+        <p class="hint-text" id="tv-mode-desc">點按「🗣️ 讀」聽粵語發音，分清「認讀」同「書寫與運用」生詞！</p>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" id="tv-auto-read-btn" class="ghost-btn" aria-pressed="true">🎧 自動粵語伴讀：開</button>
+        <button type="button" id="tv-speak-btn" class="ghost-btn">🗣️ 重聽粵語伴讀</button>
+        <button type="button" id="tv-stop-speak-btn" class="secondary-btn" hidden>⏹️ 停止朗讀</button>
+        <button type="button" id="tv-next-todo-btn" class="secondary-btn">⚡ 跳去未過關</button>
+      </div>
+    </div>
+
+    <div class="filter-bar" id="tv-filter-bar" role="group" aria-label="生詞類型篩選">
+      <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">全部生詞</button>
+      <button type="button" class="filter-chip" data-filter="read" aria-pressed="false">👁️ 認讀</button>
+      <button type="button" class="filter-chip" data-filter="write" aria-pressed="false">✍️ 書寫與運用</button>
+      <button type="button" class="filter-chip scope-chip" id="tv-scope-btn" hidden aria-pressed="false">🌐 範圍：只限本課（點按切換五課混戰）</button>
+      <button type="button" class="filter-chip reroll-chip" id="tv-reroll-btn" hidden>🔄 換一組新題目</button>
+    </div>
+
+    <div class="level-strip" id="tv-level-strip" role="region" aria-label="生詞題號列表"></div>
+
+    <article class="quest-card" id="tv-quest-card">
+      <div class="quest-top">
+        <div class="quest-meta">
+          <span class="genre-tag" id="tv-chapter-tag">《諾貝爾——炸藥之父》</span>
+          <span class="vocab-type-tag" id="tv-type-tag">✍️ 書寫與運用</span>
+          <span class="number-tag" id="tv-num">#1 / 18</span>
+          <span class="status-badge" id="tv-status">待挑戰</span>
+        </div>
+      </div>
+
+      <div id="tv-stage"></div>
+
+      <div id="tv-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
+
+      <div class="quest-nav-actions">
+        <button type="button" id="tv-prev-btn" class="secondary-btn">⬅️ 上一個</button>
+        <button type="button" id="tv-next-btn" class="primary-btn">下一個 ➡️</button>
+      </div>
+    </article>
+  </main>
+
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <script src="scripts/textbook-vocab.js"></script>
+</body>
+</html>
