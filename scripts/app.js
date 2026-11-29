@@ -5,6 +5,7 @@ const IDIOMS = [
     idiom: "難以忘懷",
     blankIndex: 1,
     distractors: ["已", "己", "尾"],
+    distractorsByIndex: [["攤","癱","歎"],["已","己","尾"],["妄","亡","忙"],["壞","還","環"]],
     island: "情感與品格島",
     meaning: "不容易忘記。",
     example: "煙花雖然一瞬即逝，但其短暫美，總教人難以忘懷。",
@@ -26,6 +27,7 @@ const IDIOMS = [
     idiom: "眾目睽睽",
     blankIndex: 2,
     distractors: ["規", "葵", "窺"],
+    distractorsByIndex: [["重","種","中"],["木","幕","暮"],["規","葵","窺"],["規","葵","窺"]],
     island: "態度與行為島",
     meaning: "大家的眼睛都睜得大大地注視着。（睽，粵音「規」）",
     example: "他竟在眾目睽睽之下犯下了盜竊罪。",
@@ -47,6 +49,7 @@ const IDIOMS = [
     idiom: "秩序井然",
     blankIndex: 2,
     distractors: ["進", "靜", "正"],
+    distractorsByIndex: [["質","直","值"],["敘","緒","須"],["進","靜","正"],["燃","染","延"]],
     island: "態度與行為島",
     meaning: "形容有次序，條理分明的樣子。",
     example: "警察正在巡邏，街道上秩序井然。",
@@ -68,6 +71,7 @@ const IDIOMS = [
     idiom: "叱吒風雲",
     blankIndex: 1,
     distractors: ["炸", "詫", "沙"],
+    distractorsByIndex: [["斥","赤","尺"],["炸","詫","沙"],["封","蜂","瘋"],["勻","魂","園"]],
     island: "歷史與智慧島",
     meaning: "大聲怒喝，連風雲都為之變色。形容威風凜凜，足以左右世局。（叱吒，粵音「戚炸」）",
     example: "元朝的成吉思汗曾經在中國歷史上叱吒風雲，威震歐亞。",
@@ -89,6 +93,7 @@ const IDIOMS = [
     idiom: "知足常樂",
     blankIndex: 2,
     distractors: ["長", "場", "嘗"],
+    distractorsByIndex: [["之","支","枝"],["族","捉","走"],["長","場","嘗"],["落","洛","絡"]],
     island: "情感與品格島",
     meaning: "知道滿足，就總是快樂。",
     example: "一個快樂的人首先得有知足的修養，就是古訓所謂知足常樂。",
@@ -110,6 +115,7 @@ const IDIOMS = [
     idiom: "力爭上游",
     blankIndex: 1,
     distractors: ["增", "曾", "真"],
+    distractorsByIndex: [["立","歷","勵"],["增","曾","真"],["尚","向","下"],["遊","由","油"]],
     island: "奮鬥與堅持島",
     meaning: "努力爭取領先的位置。",
     example: "那位單車選手不畏艱辛、力爭上游的精神，值得我們學習。",
@@ -131,6 +137,7 @@ const IDIOMS = [
     idiom: "持之以恆",
     blankIndex: 3,
     distractors: ["行", "宣", "衡"],
+    distractorsByIndex: [["遲","池","馳"],["知","支","只"],["已","己","尾"],["行","宣","衡"]],
     island: "奮鬥與堅持島",
     meaning: "有恆心的堅持到底。",
     example: "他每天堅持閱讀一小時，持之以恆下來，寫作能力有了驚人的進步。",
@@ -152,6 +159,7 @@ const IDIOMS = [
     idiom: "手足之情",
     blankIndex: 1,
     distractors: ["捉", "族", "走"],
+    distractorsByIndex: [["守","首","受"],["捉","族","走"],["知","支","子"],["晴","清","請"]],
     island: "情感與品格島",
     meaning: "比喻兄弟的感情很好。",
     example: "為了手足之情，他不願意與哥哥發生爭執。",
@@ -173,6 +181,7 @@ const IDIOMS = [
     idiom: "久別重逢",
     blankIndex: 3,
     distractors: ["縫", "蜂", "風"],
+    distractorsByIndex: [["九","酒","救"],["憋","撇","滅"],["從","蟲","仲"],["縫","蜂","風"]],
     island: "情感與品格島",
     meaning: "指朋友或親人在長久分別之後再次見面。",
     example: "他是我的好朋友，我和他久別重逢，甚為高興。",
@@ -194,6 +203,7 @@ const IDIOMS = [
     idiom: "同甘共苦",
     blankIndex: 1,
     distractors: ["金", "今", "甜"],
+    distractorsByIndex: [["童","銅","通"],["金","今","甜"],["供","貢","公"],["古","故","枯"]],
     island: "情感與品格島",
     meaning: "一同嘗甜的，也一同吃苦的。比喻有福一起享，有困難一起承擔。（甘：甜）",
     example: "回憶以前的學習日子，和同學們共度風雨，同甘共苦，是多麼的快樂。",
@@ -215,6 +225,7 @@ const IDIOMS = [
     idiom: "語重心長",
     blankIndex: 2,
     distractors: ["深", "新", "身"],
+    distractorsByIndex: [["雨","羽","與"],["眾","種","仲"],["深","新","身"],["常","場","張"]],
     island: "態度與行為島",
     meaning: "言辭誠懇，情意深長。",
     example: "爺爺語重心長地勸勉我要珍惜時間，努力學習。",
@@ -236,6 +247,7 @@ const IDIOMS = [
     idiom: "茅塞頓開",
     blankIndex: 0,
     distractors: ["矛", "毛", "苗"],
+    distractorsByIndex: [["矛","毛","苗"],["賽","晒","寒"],["盾","鈍","敦"],["關","間","看"]],
     island: "奮鬥與堅持島",
     meaning: "被茅草阻塞的山路，豁然開通了。比喻閉塞的心思，頓時豁然了悟。",
     example: "經過老師的一番解說，我當場茅塞頓開。",
@@ -257,6 +269,7 @@ const IDIOMS = [
     idiom: "自暴自棄",
     blankIndex: 1,
     distractors: ["爆", "抱", "報"],
+    distractorsByIndex: [["字","至","致"],["爆","抱","報"],["字","至","致"],["氣","汽","器"]],
     island: "態度與行為島",
     meaning: "自己甘心落後，不求上進。",
     example: "你不能一遇到挫折就自暴自棄。",
@@ -278,6 +291,7 @@ const IDIOMS = [
     idiom: "截然不同",
     blankIndex: 0,
     distractors: ["節", "接", "結"],
+    distractorsByIndex: [["節","接","結"],["燃","染","延"],["步","部","布"],["童","銅","通"]],
     island: "思考與差異島",
     meaning: "形容彼此差異非常顯著。",
     example: "她出國回來之後，整個人與以往截然不同，變得非常開朗。",
@@ -299,6 +313,7 @@ const IDIOMS = [
     idiom: "迥然不同",
     blankIndex: 0,
     distractors: ["迴", "洞", "向"],
+    distractorsByIndex: [["迴","洞","向"],["燃","染","延"],["步","部","布"],["童","銅","通"]],
     island: "思考與差異島",
     meaning: "完全不同，相差很遠。（迥：gwing2）",
     example: "那對孿生姊妹外形相似，但個性和興趣卻迥然不同。",
@@ -320,6 +335,7 @@ const IDIOMS = [
     idiom: "墨守成規",
     blankIndex: 0,
     distractors: ["默", "黑", "沒"],
+    distractorsByIndex: [["默","黑","沒"],["手","首","受"],["城","誠","承"],["歸","龜","窺"]],
     island: "思考與差異島",
     meaning: "比喻思想保守，固守舊有的規矩而不肯改變。",
     example: "從事藝術工作者，切忌墨守成規，要有自己的創意。",
@@ -341,6 +357,7 @@ const IDIOMS = [
     idiom: "故步自封",
     blankIndex: 3,
     distractors: ["風", "峰", "瘋"],
+    distractorsByIndex: [["固","顧","古"],["部","布","不"],["字","至","致"],["風","峰","瘋"]],
     island: "思考與差異島",
     meaning: "比喻安於現狀，不求進步。故步：走老步子；封：限制住。（「故」也作固）",
     example: "做學問不能故步自封，否則將難以有所精進。",
@@ -362,6 +379,7 @@ const IDIOMS = [
     idiom: "苦盡甘來",
     blankIndex: 1,
     distractors: ["進", "近", "靜"],
+    distractorsByIndex: [["古","故","枯"],["進","近","靜"],["金","今","甜"],["萊","賴","去"]],
     island: "奮鬥與堅持島",
     meaning: "艱難困苦的境遇已經結束，轉而逐步進入佳境。",
     example: "因為他不斷地努力，現在才能苦盡甘來，享受成功的果實。",
@@ -383,6 +401,7 @@ const IDIOMS = [
     idiom: "得不償失",
     blankIndex: 2,
     distractors: ["常", "嘗", "賞"],
+    distractorsByIndex: [["德","的","特"],["步","部","布"],["常","嘗","賞"],["室","濕","實"]],
     island: "思考與差異島",
     meaning: "得到的東西都補償不了失去的東西。",
     example: "不少人為了減肥而服藥，結果卻令健康受損，真是得不償失。",
@@ -404,6 +423,7 @@ const IDIOMS = [
     idiom: "感人肺腑",
     blankIndex: 3,
     distractors: ["府", "腐", "付"],
+    distractorsByIndex: [["敢","趕","減"],["仁","忍","入"],["費","廢","沸"],["府","腐","付"]],
     island: "情感與品格島",
     meaning: "形容人的內心被深深地感動。",
     example: "這部感人肺腑的電影令不少觀眾感動落淚。",
@@ -425,6 +445,7 @@ const IDIOMS = [
     idiom: "亡羊補牢",
     blankIndex: 3,
     distractors: ["勞", "老", "籠"],
+    distractorsByIndex: [["忘","忙","盲"],["洋","陽","揚"],["捕","哺","布"],["勞","老","籠"]],
     island: "奮鬥與堅持島",
     meaning: "丟失了羊，就趕快修補羊圈，還不算晚。比喻犯錯後及時更正，還能補救。",
     example: "以前努力不夠，現在亡羊補牢還來得及，千萬不可自暴自棄。",
@@ -446,6 +467,7 @@ const IDIOMS = [
     idiom: "老馬識途",
     blankIndex: 3,
     distractors: ["圖", "徒", "土"],
+    distractorsByIndex: [["勞","牢","考"],["碼","螞","嗎"],["適","飾","式"],["圖","徒","土"]],
     island: "歷史與智慧島",
     meaning: "比喻富有經驗、熟悉情況，能起引導作用的人。",
     example: "想要攀登這座山峰，少了老馬識途的人帶路，是很容易迷路的。",
@@ -467,6 +489,7 @@ const IDIOMS = [
     idiom: "可圈可點",
     blankIndex: 1,
     distractors: ["圓", "園", "全"],
+    distractorsByIndex: [["河","何","哥"],["圓","園","全"],["河","何","哥"],["典","店","電"]],
     island: "奮鬥與堅持島",
     meaning: "形容表現突出，值得嘉許、肯定。",
     example: "他在田徑場上不斷刷新自己的紀錄，表現得可圈可點。",
@@ -488,6 +511,7 @@ const IDIOMS = [
     idiom: "井底之蛙",
     blankIndex: 3,
     distractors: ["娃", "哇", "蝸"],
+    distractorsByIndex: [["進","靜","景"],["低","抵","地"],["知","支","只"],["娃","哇","蝸"]],
     island: "思考與差異島",
     meaning: "比喻見識淺薄的人。",
     example: "像他這種井底之蛙，還自以為是，真是可悲！",
@@ -509,6 +533,7 @@ const IDIOMS = [
     idiom: "狐假虎威",
     blankIndex: 1,
     distractors: ["價", "加", "家"],
+    distractorsByIndex: [["胡","湖","孤"],["價","加","家"],["虛","處","苦"],["微","危","圍"]],
     island: "歷史與智慧島",
     meaning: "比喻藉著有權者的威勢欺壓他人、作威作福。（假：借的意思）",
     example: "他仗着自己的大哥是經理，在公司裏狐假虎威，欺壓同事。",
@@ -530,6 +555,7 @@ const IDIOMS = [
     idiom: "按部就班",
     blankIndex: 1,
     distractors: ["步", "布", "不"],
+    distractorsByIndex: [["案","暗","岸"],["步","布","不"],["舊","救","究"],["般","搬","頒"]],
     island: "態度與行為島",
     meaning: "按照一定的步驟、順序進行。也指按老規矩辦事，缺乏創新精神。",
     example: "其實學非所用又何況，只要按部就班打好根基，即使起步晚，依舊能走出一片天。",
@@ -551,6 +577,7 @@ const IDIOMS = [
     idiom: "不識時務",
     blankIndex: 3,
     distractors: ["物", "誤", "霧"],
+    distractorsByIndex: [["步","部","布"],["適","飾","式"],["實","石","十"],["物","誤","霧"]],
     island: "歷史與智慧島",
     meaning: "不認識當前的形勢和時代的潮流。有時也指不知趣。",
     example: "大家正在開會討論重要事情，他卻還在開玩笑，真是太不識時務了。",
@@ -572,6 +599,7 @@ const IDIOMS = [
     idiom: "助紂為虐",
     blankIndex: 1,
     distractors: ["討", "耐", "時"],
+    distractorsByIndex: [["住","注","柱"],["討","耐","時"],["違","圍","維"],["掠","略","劇"]],
     island: "歷史與智慧島",
     meaning: "比喻幫助壞人幹壞事。（紂：紂王，商朝末年的暴君；虐：暴行）",
     example: "明知道同學在欺負弱小，你還替他把風，這豈不是助紂為虐嗎？",
@@ -593,6 +621,7 @@ const IDIOMS = [
     idiom: "咄咄逼人",
     blankIndex: 0,
     distractors: ["拙", "出", "屈"],
+    distractorsByIndex: [["拙","出","屈"],["拙","出","屈"],["壁","避","必"],["仁","忍","入"]],
     island: "態度與行為島",
     meaning: "形容盛氣凌人，使人難堪。（咄：deot1）",
     example: "他說話的語氣總是咄咄逼人，令身邊的朋友感到很壓力。",
@@ -614,6 +643,7 @@ const IDIOMS = [
     idiom: "鹿死誰手",
     blankIndex: 0,
     distractors: ["路", "綠", "錄"],
+    distractorsByIndex: [["路","綠","錄"],["史","使","始"],["水","睡","垂"],["守","首","受"]],
     island: "歷史與智慧島",
     meaning: "本意是以追逐野鹿比喻誰能奪得天下。後多用於競爭比賽，誰能獲勝。",
     example: "兩隊籃球隊實力相當，不到最後一秒，還不知道鹿死誰手。",
@@ -928,6 +958,19 @@ function renderStep2Spot(item) {
   });
 }
 
+function getFallbackDistractors(chars, targetChar) {
+  const excluded = new Set([...chars, targetChar]);
+  const pool = [];
+  IDIOMS.forEach((entry) => {
+    [...entry.idiom].forEach((ch) => {
+      if (!excluded.has(ch) && !pool.includes(ch)) {
+        pool.push(ch);
+      }
+    });
+  });
+  return shuffle(pool).slice(0, 3);
+}
+
 function renderStep1(item, alreadyMastered) {
   const slotsEl = document.getElementById("char-slots");
   const step1Box = document.getElementById("step1-fill");
@@ -938,17 +981,18 @@ function renderStep1(item, alreadyMastered) {
   const pill2 = document.getElementById("step-pill-2");
 
   const chars = [...item.idiom];
-  const targetChar = chars[item.blankIndex];
+  const blankIndex = Math.floor(Math.random() * chars.length);
+  const targetChar = chars[blankIndex];
 
   const renderSlots = (filled) => {
     slotsEl.innerHTML = "";
     chars.forEach((ch, idx) => {
       const slot = document.createElement("span");
-      if (idx === item.blankIndex && !filled) {
+      if (idx === blankIndex && !filled) {
         slot.className = "char-slot blank";
         slot.textContent = "？";
         slot.setAttribute("aria-label", "缺少的字");
-      } else if (idx === item.blankIndex && filled) {
+      } else if (idx === blankIndex && filled) {
         slot.className = "char-slot filled";
         slot.textContent = ch;
       } else {
@@ -980,7 +1024,13 @@ function renderStep1(item, alreadyMastered) {
   step2Box.hidden = true;
   step1Feedback.hidden = true;
 
-  const options = shuffle([targetChar, ...item.distractors]);
+  const rawDistractors =
+    Array.isArray(item.distractorsByIndex) && Array.isArray(item.distractorsByIndex[blankIndex])
+      ? item.distractorsByIndex[blankIndex]
+      : blankIndex === item.blankIndex
+        ? item.distractors
+        : getFallbackDistractors(chars, targetChar);
+  const options = shuffle([targetChar, ...rawDistractors]);
   choicesEl.innerHTML = "";
   options.forEach((ch) => {
     const btn = document.createElement("button");
