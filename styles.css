@@ -552,6 +552,89 @@ textarea {
   color: var(--red);
 }
 
+/* Step 2: Spot the Wrong Sentence */
+.step2-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.step2-box[hidden] {
+  display: none;
+}
+
+.step2-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.step2-head h4 {
+  margin: 0;
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+.sentence-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.sentence-choice-btn {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.95rem 1.1rem;
+  background: #fff;
+  border: 2px solid #d1d5db;
+  border-radius: 14px;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.55;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.sentence-choice-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: #fffaf5;
+}
+
+.sentence-choice-btn .choice-tag {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: var(--ink);
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  font-size: 0.95rem;
+}
+
+.sentence-choice-btn.picked-wrong-choice {
+  background: var(--amber-soft);
+  border-color: #f59e0b;
+  color: #78350f;
+}
+
+.sentence-choice-btn.found-error {
+  background: var(--green-soft);
+  border-color: var(--green);
+  color: #14532d;
+}
+
+.sentence-choice-btn.found-error .choice-tag {
+  background: var(--green);
+  color: #fff;
+}
+
 .idiom-title {
   margin: 0 0 0.35rem;
   font-size: clamp(2rem, 5vw, 2.75rem);

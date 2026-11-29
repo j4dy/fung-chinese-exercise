@@ -36,7 +36,7 @@
 
     <nav class="mode-nav" aria-label="遊戲模式">
       <button type="button" class="mode-tab active" data-mode="sentence" aria-pressed="true">
-        <span aria-hidden="true">✍️</span> 造句大挑戰
+        <span aria-hidden="true">🕵️</span> 成語小偵探
       </button>
       <button type="button" class="mode-tab" data-mode="quiz" aria-pressed="false">
         <span aria-hidden="true">🎯</span> 情境配對賽
@@ -51,12 +51,12 @@
   </header>
 
   <main id="main-content" class="app-main">
-    <!-- Mode 1: Sentence Making Challenge -->
+    <!-- Mode 1: 2-Step Idiom Detective (Fill letter + Spot wrong sentence) -->
     <section id="mode-sentence" class="mode-panel active" aria-labelledby="sentence-heading">
       <div class="panel-toolbar">
         <div>
-          <h2 id="sentence-heading">✍️ 造句大挑戰</h2>
-          <p class="hint-text">選出一個成語，用自己的話寫出一句通順的句子！</p>
+          <h2 id="sentence-heading">🕵️ 成語小偵探：補字＋找錯句</h2>
+          <p class="hint-text">不用打字！先選對缺少的字，再找出哪一句話把成語用錯了！</p>
         </div>
         <div class="filter-group">
           <label for="island-select">選擇冒險島：</label>
@@ -92,7 +92,7 @@
           <div class="step-tracker" aria-label="練習步驟">
             <span class="step-pill active" id="step-pill-1">1️⃣ 第一關：選字填空</span>
             <span class="step-arrow" aria-hidden="true">➜</span>
-            <span class="step-pill" id="step-pill-2">2️⃣ 第二關：造句挑戰</span>
+            <span class="step-pill" id="step-pill-2">2️⃣ 第二關：找出用錯的句子</span>
           </div>
           <div class="char-slots" id="char-slots" aria-label="成語字格"></div>
           <p class="idiom-meaning" id="current-meaning">不容易忘記。</p>
@@ -109,40 +109,25 @@
         <section id="step1-fill" class="step1-box" aria-labelledby="step1-heading">
           <div class="step1-head">
             <h4 id="step1-heading">🧩 第一關：請選出正確的字，補全這個成語！</h4>
-            <button type="button" id="skip-step1-btn" class="ghost-btn">直接去造句 ⤵️</button>
+            <button type="button" id="skip-step1-btn" class="ghost-btn">直接去選錯句 ⤵️</button>
           </div>
           <div class="letter-choices" id="letter-choices" role="group" aria-label="候選字"></div>
           <div id="step1-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
         </section>
 
-        <!-- Step 2: Sentence making -->
-        <form id="sentence-form" class="sentence-form" novalidate hidden>
-          <div class="form-field">
-            <label for="sentence-input">請用「<strong id="label-idiom">難以忘懷</strong>」造一個句子：<span class="req" aria-hidden="true">*</span></label>
-            <div class="starter-chips" id="starter-chips" aria-label="句式靈感（點擊可填入開頭）"></div>
-            <textarea
-              id="sentence-input"
-              name="sentence"
-              rows="3"
-              placeholder="例如：去年暑假去旅行的美好時光，令我至今難以忘懷。"
-              aria-describedby="sentence-help sentence-feedback"
-              enterkeyhint="done"
-              required
-            ></textarea>
-            <div class="input-meta">
-              <span id="sentence-help" class="hint-text">小提醒：句子要包含「<span id="help-idiom">難以忘懷</span>」，寫出完整意思（至少 8 個字），並加上標點符號（。！？）。</span>
-              <span class="char-counter" id="char-counter">0 字</span>
-            </div>
+        <!-- Step 2: Spot the WRONG sentence (Multiple Choice) -->
+        <section id="step2-spot" class="step2-box" aria-labelledby="step2-heading" hidden>
+          <div class="step2-head">
+            <h4 id="step2-heading">🔍 第二關：下面哪一句話把「<strong id="label-idiom">難以忘懷</strong>」用<strong>錯</strong>了？請點出來！</h4>
+            <button type="button" id="speak-sentences-btn" class="ghost-btn" title="朗讀三個句子">🗣️ 朗讀句子</button>
           </div>
-
+          <div class="sentence-choices" id="sentence-choices" role="group" aria-label="句子選項"></div>
+          <div id="sentence-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
           <div class="form-actions">
             <button type="button" id="prev-idiom-btn" class="secondary-btn">⬅️ 上一題</button>
-            <button type="submit" id="check-sentence-btn" class="primary-btn">✨ 檢查造句</button>
-            <button type="button" id="next-idiom-btn" class="secondary-btn">下一題 ➡️</button>
+            <button type="button" id="next-idiom-btn" class="primary-btn">下一題 ➡️</button>
           </div>
-        </form>
-
-        <div id="sentence-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
+        </section>
       </article>
     </section>
 

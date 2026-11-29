@@ -9,7 +9,12 @@ const IDIOMS = [
     meaning: "不容易忘記。",
     example: "煙花雖然一瞬即逝，但其短暫美，總教人難以忘懷。",
     tip: "通常用來形容美好、感動或印象深刻的事情，例如旅行、表演或別人的幫忙。",
-    starters: ["這次旅行的快樂回憶，令我", "媽媽為我準備的生日驚喜，真是"],
+    goodSentences: [
+      "去年暑假和家人去旅行的快樂時光，至今仍令我難以忘懷。",
+      "老師在畢業典禮上送給我們的祝福，教人難以忘懷。"
+    ],
+    wrongSentence: "這支普通的鉛筆我昨天剛買，今天就忘記放在哪裏了，真是難以忘懷。",
+    wrongReason: "「難以忘懷」是不容易忘記的意思，既然「今天就忘記了」，就不能用難以忘懷喔！",
     quizPrompt: "去年在山頂看日出的美麗景色，至今仍令我（　　　　）。"
   },
   {
@@ -22,7 +27,12 @@ const IDIOMS = [
     meaning: "大家的眼睛都睜得大大地注視着。（睽，粵音「規」）",
     example: "他竟在眾目睽睽之下犯下了盜竊罪。",
     tip: "常用「在眾目睽睽之下……」，形容在很多人看著的時候發生某件事。",
-    starters: ["在眾目睽睽之下，", "大家都在看著他，他在眾目睽睽下"],
+    goodSentences: [
+      "他在眾目睽睽之下上台領獎，臉上露出自信的笑容。",
+      "小偷竟然敢在眾目睽睽之下偷東西，真是太大膽了！"
+    ],
+    wrongSentence: "深夜裏只有他一個人在房間睡覺，四周靜悄悄的，真是眾目睽睽。",
+    wrongReason: "「眾目睽睽」是指很多人的眼睛都在注視著，一個人睡覺沒有人看，不能用這個成語！",
     quizPrompt: "小偷竟然敢在（　　　　）之下偷東西，真是太大膽了！"
   },
   {
@@ -35,7 +45,12 @@ const IDIOMS = [
     meaning: "形容有次序，條理分明的樣子。",
     example: "警察正在巡邏，街道上秩序井然。",
     tip: "用來形容排隊、圖書館、課室或活動現場很有規矩、不混亂。",
-    starters: ["同學們排隊上校車時，顯得", "經過班長整理後，課室裏"],
+    goodSentences: [
+      "火警演習時，全校同學排隊下樓，現場秩序井然。",
+      "圖書館裏的書本擺放得十分整齊，閱讀區也秩序井然。"
+    ],
+    wrongSentence: "下課鐘聲一響，同學們在走廊上推來撞去、亂成一團，真是秩序井然。",
+    wrongReason: "「秩序井然」是指很有條理和次序，推來撞去、亂成一團正好相反！",
     quizPrompt: "火警演習時，全校同學聽從老師指示排隊下樓，現場（　　　　）。"
   },
   {
@@ -48,7 +63,12 @@ const IDIOMS = [
     meaning: "大聲怒喝，連風雲都為之變色。形容威風凜凜，足以左右世局。（叱吒，粵音「戚炸」）",
     example: "元朝的成吉思汗曾經在中國歷史上叱吒風雲，威震歐亞。",
     tip: "多用來形容歷史人物、大將軍或很有影響力的風雲人物。",
-    starters: ["這位將軍在歷史上曾經", "他是一位在體壇上"],
+    goodSentences: [
+      "這位大將軍在古代戰場上叱吒風雲，立下不少戰功。",
+      "他曾經在國際體壇上叱吒風雲，贏得多面金牌。"
+    ],
+    wrongSentence: "小貓安靜地蜷縮在沙發上打瞌睡，看起來真是叱吒風雲。",
+    wrongReason: "「叱吒風雲」形容威風凜凜、足以左右大局，用來形容睡覺的小貓不適合喔！",
     quizPrompt: "這名運動員曾經在國際賽場上（　　　　），贏得多面金牌。"
   },
   {
@@ -61,7 +81,12 @@ const IDIOMS = [
     meaning: "知道滿足，就總是快樂。",
     example: "一個快樂的人首先得有知足的修養，就是古訓所謂知足常樂。",
     tip: "用來表達不貪心、珍惜現在擁有的東西就能感到開心。",
-    starters: ["爺爺常教導我們要懂得", "只要學會珍惜身邊的一切，就能"],
+    goodSentences: [
+      "雖然他的生活不富裕，但他懂得知足常樂，每天都很開心。",
+      "爺爺常教導我們要學會感恩和知足常樂。"
+    ],
+    wrongSentence: "他已經有了十個玩具車，卻還是天天哭鬧著要買更多，真是知足常樂。",
+    wrongReason: "「知足常樂」是懂得滿足才會快樂，一直貪心要更多就不是知足了！",
     quizPrompt: "雖然他的生活不富裕，但他懂得（　　　　），每天都過得很開心。"
   },
   {
@@ -74,7 +99,12 @@ const IDIOMS = [
     meaning: "努力爭取領先的位置。",
     example: "那位單車選手不畏艱辛、力爭上游的精神，值得我們學習。",
     tip: "用來讚美人在學習、比賽或工作中不斷努力求進步。",
-    starters: ["面對困難時，我們更應該", "他這種不服輸、"],
+    goodSentences: [
+      "為了在游泳比賽中取得好成績，他每天努力練習、力爭上游。",
+      "面對學習上的困難，我們更應該力爭上游，不輕易放棄。"
+    ],
+    wrongSentence: "他每天回家只顧著躺著看電視，功課從來不肯用功，真是力爭上游。",
+    wrongReason: "「力爭上游」是努力爭取進步和領先，偷懶不用功不能說是力爭上游喔！",
     quizPrompt: "為了在游泳比賽中取得好成績，他每天努力練習，（　　　　）。"
   },
   {
@@ -87,7 +117,12 @@ const IDIOMS = [
     meaning: "有恆心的堅持到底。",
     example: "他每天堅持閱讀一小時，持之以恆下來，寫作能力有了驚人的進步。",
     tip: "用來形容每天都做同一件好事（例如練琴、運動、閱讀）不放棄。",
-    starters: ["只要每天練字並", "學英文最重要的是"],
+    goodSentences: [
+      "小華每天早上都練習跳繩，只要持之以恆，體能一定會變好。",
+      "學英文最重要的是每天多讀多聽，並且持之以恆。"
+    ],
+    wrongSentence: "他學彈鋼琴只練了兩天就嫌累放棄了，真是持之以恆。",
+    wrongReason: "「持之以恆」是有恆心地堅持到底，練了兩天就放棄正好相反！",
     quizPrompt: "小華每天早上都練習跳繩，只要（　　　　），體能一定會變好。"
   },
   {
@@ -100,7 +135,12 @@ const IDIOMS = [
     meaning: "比喻兄弟的感情很好。",
     example: "為了手足之情，他不願意與哥哥發生爭執。",
     tip: "用來形容兄弟姊妹之間互相照顧、彼此疼愛的深厚感情。",
-    starters: ["他們兩兄弟的", "為了珍惜這份"],
+    goodSentences: [
+      "哥哥把最後一塊蛋糕讓給弟弟吃，展現了深厚的手足之情。",
+      "他們兩兄弟從小互相照顧，手足之情令人羨慕。"
+    ],
+    wrongSentence: "小強和鄰居的小狗感情很好，他們之間有著深厚的手足之情。",
+    wrongReason: "「手足之情」專指兄弟姊妹之間的親情，不能用來形容人和小狗喔！",
     quizPrompt: "哥哥把最後一塊蛋糕讓給弟弟吃，展現了深厚的（　　　　）。"
   },
   {
@@ -113,7 +153,12 @@ const IDIOMS = [
     meaning: "指朋友或親人在長久分別之後再次見面。",
     example: "他是我的好朋友，我和他久別重逢，甚為高興。",
     tip: "形容很久沒有見面的好朋友或親人終於再見面時的心情。",
-    starters: ["我和移民多年的表姐", "他們兩位老同學"],
+    goodSentences: [
+      "我和小學同學分開五年後再次遇見，久別重逢，大家都非常開心。",
+      "移民多年的表姐終於回來探望我們，家人久別重逢，十分感動。"
+    ],
+    wrongSentence: "我們昨天才剛一起吃過晚飯，今天早上又在校門口見面，真是久別重逢。",
+    wrongReason: "「久別重逢」是指長久分別之後才再次見面，昨天剛見過就不算久別了！",
     quizPrompt: "我和小學同學分開五年後再次在街上遇見，（　　　　），大家都非常開心。"
   },
   {
@@ -126,7 +171,12 @@ const IDIOMS = [
     meaning: "一同嘗甜的，也一同吃苦的。比喻有福一起享，有困難一起承擔。（甘：甜）",
     example: "回憶以前的學習日子，和同學們共度風雨，同甘共苦，是多麼的快樂。",
     tip: "用來形容好朋友、家人或隊友無論順境或逆境都一起面對。",
-    starters: ["這對好朋友多年來", "無論遇到什麼困難，我們隊友都會"],
+    goodSentences: [
+      "他們是一起長大的好朋友，無論遇到順境還是逆境都同甘共苦。",
+      "這支籃球隊的隊員們一起訓練、一起比賽，真正做到了同甘共苦。"
+    ],
+    wrongSentence: "他有好玩的遊戲機總是自己偷玩，遇到打掃卻馬上溜走，真是同甘共苦。",
+    wrongReason: "「同甘共苦」是有福同享、有難同當，自私獨佔又逃避責任就不是同甘共苦啦！",
     quizPrompt: "他們是一起長大的好朋友，無論遇到順境還是逆境都（　　　　）。"
   },
   {
@@ -139,7 +189,12 @@ const IDIOMS = [
     meaning: "言辭誠懇，情意深長。",
     example: "爺爺語重心長地勸勉我要珍惜時間，努力學習。",
     tip: "常用「語重心長地說 / 勸告」，形容長輩或老師真誠地教導晚輩。",
-    starters: ["老師語重心長地對我說：", "媽媽語重心長地提醒我，"],
+    goodSentences: [
+      "班主任語重心長地教導我們，做人一定要誠實守信。",
+      "爸爸語重心長地提醒我，要懂得珍惜身邊的朋友。"
+    ],
+    wrongSentence: "小弟弟生氣地大喊大叫，把玩具摔在地上，真是語重心長。",
+    wrongReason: "「語重心長」是言辭誠懇、情意深長地勸勉別人，大喊大叫摔玩具並不誠懇！",
     quizPrompt: "班主任（　　　　）地教導我們，做人一定要誠實守信。"
   },
   {
@@ -152,7 +207,12 @@ const IDIOMS = [
     meaning: "被茅草阻塞的山路，豁然開通了。比喻閉塞的心思，頓時豁然了悟。",
     example: "經過老師的一番解說，我當場茅塞頓開。",
     tip: "用來形容本來想不通的數學題或道理，聽完解釋後突然完全明白！",
-    starters: ["聽完哥哥的講解後，我頓時", "這句話令我"],
+    goodSentences: [
+      "這道數學題我想了半天也不會，經老師指點一下，我立刻茅塞頓開。",
+      "讀完這本故事書的結局，我才對主角的決定茅塞頓開。"
+    ],
+    wrongSentence: "老師講解了三遍，我還是完全聽不懂這題怎麼算，真是茅塞頓開。",
+    wrongReason: "「茅塞頓開」是指突然想通、明白了，如果完全聽不懂就不是茅塞頓開喔！",
     quizPrompt: "這道數學題我想了半天也不會，經老師指點一下，我立刻（　　　　）。"
   },
   {
@@ -165,7 +225,12 @@ const IDIOMS = [
     meaning: "自己甘心落後，不求上進。",
     example: "你不能一遇到挫折就自暴自棄。",
     tip: "常用「千萬不要自暴自棄」，勸人遇到失敗時不要放棄自己。",
-    starters: ["即使這次考試失利，我們也不可", "遇到挫折時應該振作，千萬不要"],
+    goodSentences: [
+      "一次比賽輸了並不可怕，最怕的是從此自暴自棄，不再練習。",
+      "媽媽鼓勵我說，即使這次考得不理想，也絕不能自暴自棄。"
+    ],
+    wrongSentence: "他雖然跌倒受了傷，但依然每天努力做復健，真是自暴自棄。",
+    wrongReason: "「自暴自棄」是放棄自己、不求上進，努力做復健應該用「堅持不懈」或「自強不息」！",
     quizPrompt: "一次比賽輸了並不可怕，最怕的是從此（　　　　），不再練習。"
   },
   {
@@ -178,7 +243,12 @@ const IDIOMS = [
     meaning: "形容彼此差異非常顯著。",
     example: "她出國回來之後，整個人與以往截然不同，變得非常開朗。",
     tip: "用來比較兩件事物、兩個人的性格或前後的改變非常明顯不同。",
-    starters: ["夏天的天氣和冬天", "他今年的表現與去年"],
+    goodSentences: [
+      "這家餐廳裝修後，給人的感覺跟以前截然不同，變得十分明亮。",
+      "南極的冰雪世界和熱帶雨林的景色截然不同。"
+    ],
+    wrongSentence: "這兩張影印出來的紙一模一樣，連一點點差別都沒有，真是截然不同。",
+    wrongReason: "「截然不同」是指差別非常明顯，一模一樣就完全不能用截然不同囉！",
     quizPrompt: "這家餐廳裝修後，給人的感覺跟以前（　　　　），變得十分明亮。"
   },
   {
@@ -191,7 +261,12 @@ const IDIOMS = [
     meaning: "完全不同，相差很遠。（迥：gwing2）",
     example: "那對孿生姊妹外形相似，但個性和興趣卻迥然不同。",
     tip: "和「截然不同」意思相近，常比較兩個人或兩個地方的風格完全不一樣。",
-    starters: ["城市和鄉村的生活方式", "兩位畫家的畫風"],
+    goodSentences: [
+      "雖然他們是雙胞胎兄弟，但性格卻迥然不同，一個好動，一個文靜。",
+      "城市和鄉村的生活節奏迥然不同，各有各的樂趣。"
+    ],
+    wrongSentence: "這兩支新買的藍色原子筆顏色、形狀和品牌都完全相同，真是迥然不同。",
+    wrongReason: "「迥然不同」是完全不同、相差很遠，兩支完全相同的筆不能用迥然不同！",
     quizPrompt: "雖然他們是雙胞胎兄弟，但性格卻（　　　　），一個好動，一個文靜。"
   },
   {
@@ -204,7 +279,12 @@ const IDIOMS = [
     meaning: "比喻思想保守，固守舊有的規矩而不肯改變。",
     example: "從事藝術工作者，切忌墨守成規，要有自己的創意。",
     tip: "用來提醒人不要只按舊方法做事，要懂得創新和變通。",
-    starters: ["時代不斷進步，我們不能總是", "寫作文要多發揮想像力，切忌"],
+    goodSentences: [
+      "科學家必須勇於嘗試新方法，如果只懂墨守成規，就難有新發明。",
+      "寫作文時我們要多發揮想像力，切忌墨守成規。"
+    ],
+    wrongSentence: "這位設計師每天都想出各種充滿創意的新點子，真是墨守成規。",
+    wrongReason: "「墨守成規」是指固守舊規矩、不肯改變，充滿創意就不是墨守成規了！",
     quizPrompt: "科學家必須勇於嘗試新方法，如果只懂（　　　　），就難有新發明。"
   },
   {
@@ -217,7 +297,12 @@ const IDIOMS = [
     meaning: "比喻安於現狀，不求進步。故步：走老步子；封：限制住。（「故」也作固）",
     example: "做學問不能故步自封，否則將難以有所精進。",
     tip: "形容滿足於現在的成績、不肯再學習新知識的態度（通常是勸戒）。",
-    starters: ["取得一點成績後絕不能", "我們要虛心學習，不可"],
+    goodSentences: [
+      "雖然你這次考了第一名，但千萬不要故步自封，仍要繼續努力。",
+      "如果我們安於現狀、故步自封，很快就會被別人超越。"
+    ],
+    wrongSentence: "他每天都虛心向同學請教新知識，不斷挑戰自己，真是故步自封。",
+    wrongReason: "「故步自封」是安於現狀、不求進步，不斷學習挑戰自己正好相反！",
     quizPrompt: "雖然你這次考了第一名，但千萬不要（　　　　），仍要繼續努力。"
   },
   {
@@ -230,7 +315,12 @@ const IDIOMS = [
     meaning: "艱難困苦的境遇已經結束，轉而逐步進入佳境。",
     example: "因為他不斷地努力，現在才能苦盡甘來，享受成功的果實。",
     tip: "形容經過長時間辛苦努力後，終於迎來成功或快樂的時刻。",
-    starters: ["經過多個月的刻苦訓練，他終於", "這家小店熬過了困難時期，總算"],
+    goodSentences: [
+      "姐姐熬夜溫習了幾個月，終於考上心儀的中學，真是苦盡甘來。",
+      "這家小店熬過了生意最困難的時期，現在總算苦盡甘來。"
+    ],
+    wrongSentence: "他以前生活非常快樂，最近卻遇到一連串倒霉的事，真是苦盡甘來。",
+    wrongReason: "「苦盡甘來」是辛苦結束後迎來好日子，從快樂變倒霉剛好相反喔！",
     quizPrompt: "姐姐熬夜溫習了幾個月，終於考上心儀的中學，真是（　　　　）。"
   },
   {
@@ -243,7 +333,12 @@ const IDIOMS = [
     meaning: "得到的東西都補償不了失去的東西。",
     example: "不少人為了減肥而服藥，結果卻令健康受損，真是得不償失。",
     tip: "用來形容為了小好處而付出太大的代價，結果反而吃虧。",
-    starters: ["為了玩遊戲而熬夜，影響了上課精神，真是", "如果為了省一點小錢而買了壞東西，反而"],
+    goodSentences: [
+      "為了趕時間而亂過馬路，一旦發生意外就得不償失了。",
+      "為了玩遊戲而熬夜，結果上課沒精神又考不好，真是得不償失。"
+    ],
+    wrongSentence: "他每天花十五分鐘整理書包，結果考試成績進步了很多，真是得不償失。",
+    wrongReason: "「得不償失」是失去的比得到的還要多（吃虧了），成績進步很多是件好事，不能用這個詞！",
     quizPrompt: "為了趕時間而亂過馬路，一旦發生意外就（　　　　）了。"
   },
   {
@@ -256,7 +351,12 @@ const IDIOMS = [
     meaning: "形容人的內心被深深地感動。",
     example: "這部感人肺腑的電影令不少觀眾感動落淚。",
     tip: "多用來形容故事、電影、演講或真實事蹟非常令人感動。",
-    starters: ["這本故事書的情節十分", "他在台上的分享"],
+    goodSentences: [
+      "這個關於導盲犬忠心護主的故事十分感人肺腑，令大家紅了眼眶。",
+      "她在台上分享媽媽照顧家人的點滴，講得感人肺腑。"
+    ],
+    wrongSentence: "這道數學計算題只有加減乘除，算起來真是感人肺腑。",
+    wrongReason: "「感人肺腑」是形容讓人內心深深感動的事物，普通數學計算題不會讓人感動落淚喔！",
     quizPrompt: "這個關於導盲犬忠心護主的故事十分（　　　　），令大家紅了眼眶。"
   },
   {
@@ -269,7 +369,12 @@ const IDIOMS = [
     meaning: "丟失了羊，就趕快修補羊圈，還不算晚。比喻犯錯後及時更正，還能補救。",
     example: "以前努力不夠，現在亡羊補牢還來得及，千萬不可自暴自棄。",
     tip: "用來鼓勵做錯事或遲了開始的人：只要現在立刻改正或補救，就還來得及！",
-    starters: ["發現寫錯字後立刻改正，現在", "雖然上次測驗不理想，但只要馬上複習，"],
+    goodSentences: [
+      "雖然之前落後了不少功課，但現在開始加緊追趕，亡羊補牢還未晚。",
+      "發現作業寫錯後立刻訂正，這就是亡羊補牢的好習慣。"
+    ],
+    wrongSentence: "他從來沒有犯過任何錯，每次考試都拿滿分，真是亡羊補牢。",
+    wrongReason: "「亡羊補牢」是指犯錯或損失後及時補救，沒有犯錯就不需要補救喔！",
     quizPrompt: "雖然之前落後了不少功課，但現在開始加緊追趕，（　　　　）還未晚。"
   },
   {
@@ -282,7 +387,12 @@ const IDIOMS = [
     meaning: "比喻富有經驗、熟悉情況，能起引導作用的人。",
     example: "想要攀登這座山峰，少了老馬識途的人帶路，是很容易迷路的。",
     tip: "形容很有經驗、熟悉路況或做法，能帶領大家的人。",
-    starters: ["這次去郊外遠足，幸好有", "李伯伯在這行工作多年，可說是"],
+    goodSentences: [
+      "這次去舊區尋訪美食，幸好有老馬識途的叔叔帶路，才不會迷路。",
+      "李老師教書三十多年，對處理各種學生問題可說是老馬識途。"
+    ],
+    wrongSentence: "他今天第一天來到這個陌生的城市，連東南西北都分不清，真是老馬識途。",
+    wrongReason: "「老馬識途」是比喻很有經驗、熟悉情況的人，剛到陌生地方迷糊不清不是老馬識途！",
     quizPrompt: "這次去舊區尋訪美食，幸好有（　　　　）的叔叔帶路，才不會迷路。"
   },
   {
@@ -295,7 +405,12 @@ const IDIOMS = [
     meaning: "形容表現突出，值得嘉許、肯定。",
     example: "他在田徑場上不斷刷新自己的紀錄，表現得可圈可點。",
     tip: "用來讚賞某人在比賽、演出、功課或文章上的表現非常出色。",
-    starters: ["我們學校合唱團在比賽中的表現", "這篇文章的用詞生動，寫得"],
+    goodSentences: [
+      "小美在鋼琴比賽中彈得流暢又動聽，表現十分可圈可點。",
+      "我們學校合唱團在決賽的演出精彩極了，成績可圈可點。"
+    ],
+    wrongSentence: "他寫作文的時候錯字連篇，句子也寫不通順，真是可圈可點。",
+    wrongReason: "「可圈可點」是用來讚美表現突出、值得肯定的，錯字連篇不能用可圈可點！",
     quizPrompt: "小美在鋼琴比賽中彈得流暢又動聽，表現十分（　　　　）。"
   },
   {
@@ -308,7 +423,12 @@ const IDIOMS = [
     meaning: "比喻見識淺薄的人。",
     example: "像他這種井底之蛙，還自以為是，真是可悲！",
     tip: "用來提醒自己要多看書、多看世界，不要像青蛙一樣只看見井口那麼小的天空。",
-    starters: ["我們要多閱讀、多觀察世界，才不會成為", "他沒見過外面的世界，就像一隻"],
+    goodSentences: [
+      "我們應該多出外見識和閱讀，否則就會變成見識淺薄的井底之蛙。",
+      "他沒見過外面的世界，還以為自己最厲害，就像一隻井底之蛙。"
+    ],
+    wrongSentence: "這位科學家博學多才，讀過成千上萬本書，真是個井底之蛙。",
+    wrongReason: "「井底之蛙」是比喻見識淺薄的人，博學多才正好相反喔！",
     quizPrompt: "我們應該多出外見識和閱讀，否則就會變成見識淺薄的（　　　　）。"
   },
   {
@@ -321,7 +441,12 @@ const IDIOMS = [
     meaning: "比喻藉著有權者的威勢欺壓他人、作威作福。（假：借的意思）",
     example: "他仗着自己的大哥是經理，在公司裏狐假虎威，欺壓同事。",
     tip: "用來形容自己沒有真本事，卻靠著別人的權勢來欺負他人。",
-    starters: ["他總是靠著爸爸的關係在同學面前", "做人要靠真本事，不可以"],
+    goodSentences: [
+      "他仗著表哥是籃球隊隊長，就在球場上狐假虎威，欺負低年級同學。",
+      "做人要靠真本事，不可以藉著別人的名氣狐假虎威。"
+    ],
+    wrongSentence: "他靠自己每天努力練習，終於成為全校跑得最快的選手，真是狐假虎威。",
+    wrongReason: "「狐假虎威」是借別人的威勢來欺負人（貶義詞），靠自己努力得第一名不能用喔！",
     quizPrompt: "那隻小狗每次有大狗在身邊就對別的動物大叫，真是（　　　　）。"
   },
   {
@@ -334,7 +459,12 @@ const IDIOMS = [
     meaning: "按照一定的步驟、順序進行。也指按老規矩辦事，缺乏創新精神。",
     example: "其實學非所用又何況，只要按部就班打好根基，即使起步晚，依舊能走出一片天。",
     tip: "常用來形容做事或學習一步一步、有條理地進行，不急躁。",
-    starters: ["溫習功課要", "做實驗時必須"],
+    goodSentences: [
+      "學習彈鋼琴不能心急，只要按部就班地練習，自然會愈彈愈好。",
+      "做科學實驗時必須按部就班，照著步驟進行才安全。"
+    ],
+    wrongSentence: "他做手工模型不看說明書，隨便亂黏一通，真是按部就班。",
+    wrongReason: "「按部就班」是按照一定的步驟順序來做，隨便亂黏一通完全沒有按步驟！",
     quizPrompt: "學習彈鋼琴不能心急，只要（　　　　）地練習，自然會愈彈愈好。"
   },
   {
@@ -347,7 +477,12 @@ const IDIOMS = [
     meaning: "不認識當前的形勢和時代的潮流。有時也指不知趣。",
     example: "大家正在開會討論重要事情，他卻還在開玩笑，真是太不識時務了。",
     tip: "形容看不清現場氣氛或時代趨勢，在不合適的時候做出不恰當的舉動。",
-    starters: ["大家都趕着完成報告，他卻在這時候吵鬧，真是", "如果不了解時代的變化而"],
+    goodSentences: [
+      "爸爸工作正忙得焦頭爛額，他卻偏偏這時吵著要買玩具，真是不識時務。",
+      "大家都在圖書館安靜溫習，他卻大聲唱歌，真是太不識時務了。"
+    ],
+    wrongSentence: "他很懂得看別人的臉色，總是在大家需要的時候幫忙，真是不識時務。",
+    wrongReason: "「不識時務」是指看不清形勢或不知趣，懂事又體貼別人剛好相反喔！",
     quizPrompt: "爸爸工作正忙得焦頭爛額，他卻偏偏這時吵著要買玩具，真是（　　　　）。"
   },
   {
@@ -360,7 +495,12 @@ const IDIOMS = [
     meaning: "比喻幫助壞人幹壞事。（紂：紂王，商朝末年的暴君；虐：暴行）",
     example: "明知道同學在欺負弱小，你還替他把風，這豈不是助紂為虐嗎？",
     tip: "用來批評幫忙壞人做壞事或欺負別人的行為。",
-    starters: ["我們應該伸張正義，絕不能", "明知對方在做壞事還幫忙，就是"],
+    goodSentences: [
+      "看到有人作弊還幫他隱瞞，這簡直是助紂為虐，非常不對！",
+      "我們應該伸張正義，絕不能助紂為虐，去幫壞人欺負弱小。"
+    ],
+    wrongSentence: "他和義工們一起幫獨居老人打掃屋子，真是助紂為虐。",
+    wrongReason: "「助紂為虐」是幫助壞人做壞事，幫老人打掃是做好事，絕對不能用助紂為虐！",
     quizPrompt: "看到有人作弊還幫他隱瞞，這簡直是（　　　　），非常不對！"
   },
   {
@@ -373,7 +513,12 @@ const IDIOMS = [
     meaning: "形容盛氣凌人，使人難堪。（咄：deot1）",
     example: "他說話的語氣總是咄咄逼人，令身邊的朋友感到很壓力。",
     tip: "形容說話或態度很兇、不講理，逼得別人很難受。",
-    starters: ["與人溝通要和氣，不要總是", "面對他那種"],
+    goodSentences: [
+      "他問問題的態度非常咄咄逼人，讓回答的同學感到十分緊張。",
+      "與人溝通要和氣有禮貌，不要總是咄咄逼人。"
+    ],
+    wrongSentence: "這位護士姐姐說話總是溫柔親切、面帶微笑，真是咄咄逼人。",
+    wrongReason: "「咄咄逼人」是盛氣凌人、態度很兇讓別人難堪，溫柔親切不能用咄咄逼人！",
     quizPrompt: "他問問題的態度非常（　　　　），讓回答的同學感到十分緊張。"
   },
   {
@@ -386,7 +531,12 @@ const IDIOMS = [
     meaning: "本意是以追逐野鹿比喻誰能奪得天下。後多用於競爭比賽，誰能獲勝。",
     example: "兩隊籃球隊實力相當，不到最後一秒，還不知道鹿死誰手。",
     tip: "形容比賽或競爭非常激烈，還不確定最後誰會贏。",
-    starters: ["這場足球決賽勢均力敵，究竟", "比賽還沒結束，最後"],
+    goodSentences: [
+      "甲乙兩隊的分數只差一分，這場決賽究竟鹿死誰手，還很難說！",
+      "兩位棋手實力不相伯仲，不到最後一步都不知道鹿死誰手。"
+    ],
+    wrongSentence: "他一個人獨自在家裏安靜地看故事書，真是鹿死誰手。",
+    wrongReason: "「鹿死誰手」是用來形容競爭或比賽誰能獲勝，一個人安靜看書沒有比賽喔！",
     quizPrompt: "甲乙兩隊的分數只差一分，這場決賽究竟（　　　　），還很難說！"
   }
 ];
@@ -407,7 +557,8 @@ const state = {
     streak: 0,
     answered: false
   },
-  dialogIdiomId: null
+  dialogIdiomId: null,
+  currentStep2Options: []
 };
 
 function loadProgress() {
@@ -427,8 +578,13 @@ function saveProgress() {
   }
 }
 
+function isMastered(itemId) {
+  const entry = state.progress[itemId];
+  return Boolean(entry && (entry.passed || entry.sentence));
+}
+
 function getMasteredCount() {
-  return IDIOMS.filter((item) => Boolean(state.progress[item.id]?.sentence)).length;
+  return IDIOMS.filter((item) => isMastered(item.id)).length;
 }
 
 // Gentle Web Audio sound effects
@@ -499,81 +655,13 @@ function escapeHtml(str) {
     .replaceAll('"', "&quot;");
 }
 
-// Smart Sentence Checker for 造句
-function evaluateSentence(rawInput, item) {
-  const text = rawInput.trim();
-  const issues = [];
-
-  if (!text) {
-    return {
-      ok: false,
-      level: "error",
-      title: "還沒寫句子喔！",
-      messages: [`請試著用「${item.idiom}」寫一句話，不知道怎麼開頭可以點上面的藍色靈感按鈕。`]
-    };
+function shuffle(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
   }
-
-  // Variant check (e.g. 恆/恒, 固/故)
-  const variants = {
-    "持之以恆": ["持之以恒"],
-    "故步自封": ["固步自封"]
-  };
-  const altList = variants[item.idiom] || [];
-  const hasExact = text.includes(item.idiom);
-  const matchedAlt = altList.find((v) => text.includes(v));
-
-  if (!hasExact && !matchedAlt) {
-    issues.push(`句子裡必須包含成語「${item.idiom}」四個字。`);
-  } else if (!hasExact && matchedAlt) {
-    issues.push(`你寫了「${matchedAlt}」，課本寫法是「${item.idiom}」，請改成「${item.idiom}」喔！`);
-  }
-
-  // Strip punctuation and spaces to count meaningful characters
-  const stripped = text.replace(/[\s，。！？、；：「」『』（）,.!?;:"'()]/g, "");
-  const withoutIdiom = stripped.replace(item.idiom, "");
-
-  if (stripped === item.idiom || withoutIdiom.length < 4) {
-    issues.push("不能只寫成語本身喔！請加上人物、事情或原因，讓句子完整（至少 8 個字）。");
-  } else if (stripped.length < 8) {
-    issues.push(`目前只有 ${stripped.length} 個字，再多寫幾個字說明情境會更棒（建議至少 8 個字）！`);
-  }
-
-  // Check if copied verbatim from worksheet example
-  const normInput = stripped;
-  const normExample = item.example.replace(/[\s，。！？、；：「」『』（）,.!?;:"'()]/g, "");
-  if (normInput === normExample) {
-    issues.push("這是課本的例子喔！請試著換個主角或事情，用自己的話造一句新的句子。");
-  }
-
-  // Check for repeated gibberish characters (4+ same char in a row)
-  if (/(.)\1{3,}/.test(withoutIdiom)) {
-    issues.push("句子裡好像有重複太多次的字，請寫出有意思的句子喔！");
-  }
-
-  // Check ending punctuation
-  const hasEndingPunct = /[。！？!?]$/.test(text);
-  if (!hasEndingPunct) {
-    issues.push("記得在句子最後加上標點符號（例如：。或 ！ 或 ？）喔！");
-  }
-
-  if (issues.length > 0) {
-    return {
-      ok: false,
-      level: issues.length === 1 && !hasEndingPunct && hasExact && stripped.length >= 8 ? "warn" : "error",
-      title: "差一點就過關囉！檢查一下：",
-      messages: issues
-    };
-  }
-
-  return {
-    ok: true,
-    level: "success",
-    title: `太棒了！「${item.idiom}」造句過關！⭐`,
-    messages: [
-      "你的句子有清楚的情境、字數充足，標點符號也正確！",
-      `對照課本例子：「${item.example}」—— 你的句子也很棒！`
-    ]
-  };
+  return copy;
 }
 
 // UI Elements
@@ -581,8 +669,6 @@ const masteredCountEl = document.getElementById("mastered-count");
 const masteredBarEl = document.getElementById("mastered-bar");
 const islandSelectEl = document.getElementById("island-select");
 const pillStripEl = document.getElementById("sentence-pill-strip");
-const sentenceInputEl = document.getElementById("sentence-input");
-const charCounterEl = document.getElementById("char-counter");
 const feedbackEl = document.getElementById("sentence-feedback");
 const exampleDrawerEl = document.getElementById("example-drawer");
 const toggleExampleBtn = document.getElementById("toggle-example-btn");
@@ -614,10 +700,10 @@ function renderPillStrip() {
   list.forEach((item) => {
     const btn = document.createElement("button");
     btn.type = "button";
-    const isMastered = Boolean(state.progress[item.id]?.sentence);
+    const mastered = isMastered(item.id);
     const isCurrent = IDIOMS[state.currentIndex].id === item.id;
-    btn.className = `idiom-pill${isMastered ? " mastered" : ""}${isCurrent ? " current" : ""}`;
-    btn.textContent = `${isMastered ? "⭐ " : ""}${item.id}. ${item.icon} ${item.idiom}`;
+    btn.className = `idiom-pill${mastered ? " mastered" : ""}${isCurrent ? " current" : ""}`;
+    btn.textContent = `${mastered ? "⭐ " : ""}${item.id}. ${item.icon} ${item.idiom}`;
     btn.addEventListener("click", () => {
       state.currentIndex = IDIOMS.findIndex((x) => x.id === item.id);
       renderCurrentChallenge();
@@ -626,10 +712,80 @@ function renderPillStrip() {
   });
 }
 
+function renderStep2Spot(item) {
+  const choicesEl = document.getElementById("sentence-choices");
+  choicesEl.innerHTML = "";
+  feedbackEl.hidden = true;
+
+  const mixed = shuffle([
+    { text: item.goodSentences[0], isWrong: false },
+    { text: item.goodSentences[1], isWrong: false },
+    { text: item.wrongSentence, isWrong: true }
+  ]);
+  state.currentStep2Options = mixed;
+
+  const labels = ["A", "B", "C"];
+  let solved = false;
+
+  mixed.forEach((opt, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "sentence-choice-btn";
+    btn.innerHTML = `
+      <span class="choice-tag">${labels[idx]}</span>
+      <span>${highlightIdiom(escapeHtml(opt.text), item.idiom)}</span>
+    `;
+    btn.addEventListener("click", () => {
+      if (solved) return;
+      if (opt.isWrong) {
+        solved = true;
+        btn.classList.add("found-error");
+        choicesEl.querySelectorAll("button").forEach((b) => {
+          b.disabled = true;
+        });
+
+        state.progress[item.id] = {
+          passed: true,
+          wrongSentence: item.wrongSentence,
+          updatedAt: Date.now()
+        };
+        saveProgress();
+        updateHeaderProgress();
+        renderPillStrip();
+
+        const badge = document.getElementById("current-status-badge");
+        badge.textContent = "⭐ 已過關";
+        badge.classList.add("done");
+        document.getElementById("step-pill-2").className = "step-pill done";
+
+        playTone("success");
+        launchConfetti();
+        feedbackEl.hidden = false;
+        feedbackEl.className = "feedback-box success";
+        feedbackEl.innerHTML = `
+          <p class="feedback-title">🎉 火眼金睛！你找出用錯「${escapeHtml(item.idiom)}」的句子了！⭐</p>
+          <p>${escapeHtml(item.wrongReason)}</p>
+        `;
+      } else {
+        btn.classList.add("picked-wrong-choice");
+        btn.disabled = true;
+        playTone("error");
+        feedbackEl.hidden = false;
+        feedbackEl.className = "feedback-box warn";
+        feedbackEl.innerHTML = `
+          <p class="feedback-title">這一句（${labels[idx]}）其實用對了喔！</p>
+          <p>「${escapeHtml(item.idiom)}」的意思是「${escapeHtml(item.meaning)}」。再看看另外的句子，哪一句不合理呢？</p>
+        `;
+      }
+    });
+    choicesEl.appendChild(btn);
+  });
+}
+
 function renderStep1(item, alreadyMastered) {
   const slotsEl = document.getElementById("char-slots");
   const step1Box = document.getElementById("step1-fill");
-  const step2Form = document.getElementById("sentence-form");
+  const step2Box = document.getElementById("step2-spot");
   const choicesEl = document.getElementById("letter-choices");
   const step1Feedback = document.getElementById("step1-feedback");
   const pill1 = document.getElementById("step-pill-1");
@@ -657,17 +813,17 @@ function renderStep1(item, alreadyMastered) {
     });
   };
 
-  const unlockStep2 = (focusInput) => {
+  const unlockStep2 = () => {
     renderSlots(true);
     pill1.className = "step-pill done";
-    pill2.className = "step-pill active";
+    pill2.className = alreadyMastered ? "step-pill done" : "step-pill active";
     step1Box.hidden = true;
-    step2Form.hidden = false;
-    if (focusInput) sentenceInputEl.focus();
+    step2Box.hidden = false;
+    renderStep2Spot(item);
   };
 
   if (alreadyMastered) {
-    unlockStep2(false);
+    unlockStep2();
     return;
   }
 
@@ -675,7 +831,7 @@ function renderStep1(item, alreadyMastered) {
   pill1.className = "step-pill active";
   pill2.className = "step-pill";
   step1Box.hidden = false;
-  step2Form.hidden = true;
+  step2Box.hidden = true;
   step1Feedback.hidden = true;
 
   const options = shuffle([targetChar, ...item.distractors]);
@@ -692,8 +848,8 @@ function renderStep1(item, alreadyMastered) {
         renderSlots(true);
         step1Feedback.hidden = false;
         step1Feedback.className = "feedback-box success";
-        step1Feedback.innerHTML = `<p class="feedback-title">🎉 答對了！「${escapeHtml(item.idiom)}」——現在進入第二關造句吧！</p>`;
-        setTimeout(() => unlockStep2(true), 650);
+        step1Feedback.innerHTML = `<p class="feedback-title">🎉 答對了！「${escapeHtml(item.idiom)}」——現在進入第二關找錯句！</p>`;
+        setTimeout(() => unlockStep2(), 600);
       } else {
         btn.classList.add("wrong");
         btn.disabled = true;
@@ -714,18 +870,18 @@ document.getElementById("skip-step1-btn").addEventListener("click", () => {
   document.getElementById("step-pill-1").className = "step-pill done";
   document.getElementById("step-pill-2").className = "step-pill active";
   document.getElementById("step1-fill").hidden = true;
-  document.getElementById("sentence-form").hidden = false;
-  sentenceInputEl.focus();
+  document.getElementById("step2-spot").hidden = false;
+  renderStep2Spot(item);
 });
 
 function renderCurrentChallenge() {
   const item = IDIOMS[state.currentIndex];
-  const saved = state.progress[item.id];
+  const mastered = isMastered(item.id);
 
   document.getElementById("current-island-tag").textContent = item.island;
   document.getElementById("current-number-tag").textContent = `#${item.id} / ${IDIOMS.length}`;
   const badge = document.getElementById("current-status-badge");
-  if (saved?.sentence) {
+  if (mastered) {
     badge.textContent = "⭐ 已過關";
     badge.classList.add("done");
   } else {
@@ -739,95 +895,14 @@ function renderCurrentChallenge() {
   document.getElementById("current-example").innerHTML = highlightIdiom(escapeHtml(item.example), item.idiom);
   document.getElementById("current-tip").textContent = item.tip;
   document.getElementById("label-idiom").textContent = item.idiom;
-  document.getElementById("help-idiom").textContent = item.idiom;
 
-  // Starter chips
-  const chipsEl = document.getElementById("starter-chips");
-  chipsEl.innerHTML = "";
-  item.starters.forEach((starter) => {
-    const chip = document.createElement("button");
-    chip.type = "button";
-    chip.className = "starter-chip";
-    chip.textContent = `💡 ${starter}……`;
-    chip.addEventListener("click", () => {
-      sentenceInputEl.value = `${starter}${item.idiom}`;
-      sentenceInputEl.focus();
-      updateCharCounter();
-      clearValidationError();
-    });
-    chipsEl.appendChild(chip);
-  });
-
-  sentenceInputEl.value = saved?.sentence || "";
-  sentenceInputEl.placeholder = `例如：${item.example}`;
-  updateCharCounter();
-  clearValidationError();
   feedbackEl.hidden = true;
   exampleDrawerEl.hidden = true;
   toggleExampleBtn.setAttribute("aria-expanded", "false");
 
-  renderStep1(item, Boolean(saved?.sentence));
+  renderStep1(item, mastered);
   renderPillStrip();
 }
-
-function updateCharCounter() {
-  const len = sentenceInputEl.value.trim().length;
-  charCounterEl.textContent = `${len} 字`;
-}
-
-function clearValidationError() {
-  sentenceInputEl.removeAttribute("aria-invalid");
-}
-
-function showFeedback(result) {
-  feedbackEl.hidden = false;
-  feedbackEl.className = `feedback-box ${result.level}`;
-  const listHtml = result.messages.map((m) => `<li>${escapeHtml(m)}</li>`).join("");
-  feedbackEl.innerHTML = `
-    <p class="feedback-title">${escapeHtml(result.title)}</p>
-    <ul class="feedback-list">${listHtml}</ul>
-  `;
-}
-
-// Form submission
-document.getElementById("sentence-form").addEventListener("submit", (e) => {
-  e.preventDefault();
-  const item = IDIOMS[state.currentIndex];
-  const result = evaluateSentence(sentenceInputEl.value, item);
-
-  if (!result.ok) {
-    sentenceInputEl.setAttribute("aria-invalid", "true");
-    sentenceInputEl.focus();
-    playTone("error");
-    showFeedback(result);
-    return;
-  }
-
-  clearValidationError();
-  state.progress[item.id] = {
-    sentence: sentenceInputEl.value.trim(),
-    updatedAt: Date.now()
-  };
-  saveProgress();
-  updateHeaderProgress();
-  renderCurrentChallenge();
-  showFeedback(result);
-  playTone("success");
-  launchConfetti();
-});
-
-sentenceInputEl.addEventListener("input", () => {
-  updateCharCounter();
-  clearValidationError();
-});
-
-sentenceInputEl.addEventListener("keydown", (e) => {
-  if (e.isComposing) return; // IME-safe for Chinese input!
-  if (e.key === "Enter" && !e.shiftKey) {
-    e.preventDefault();
-    document.getElementById("sentence-form").requestSubmit();
-  }
-});
 
 toggleExampleBtn.addEventListener("click", () => {
   const isHidden = exampleDrawerEl.hidden;
@@ -838,6 +913,12 @@ toggleExampleBtn.addEventListener("click", () => {
 document.getElementById("speak-idiom-btn").addEventListener("click", () => {
   const item = IDIOMS[state.currentIndex];
   speakText(`${item.idiom}。${item.meaning}`);
+});
+
+document.getElementById("speak-sentences-btn").addEventListener("click", () => {
+  const labels = ["A", "B", "C"];
+  const text = state.currentStep2Options.map((o, i) => `選項${labels[i]}：${o.text}`).join(" ");
+  speakText(text);
 });
 
 document.getElementById("prev-idiom-btn").addEventListener("click", () => {
@@ -857,15 +938,12 @@ document.getElementById("next-idiom-btn").addEventListener("click", () => {
 });
 
 document.getElementById("next-unmastered-btn").addEventListener("click", () => {
-  const nextTodo = IDIOMS.find((x, idx) => idx > state.currentIndex && !state.progress[x.id]?.sentence)
-    || IDIOMS.find((x) => !state.progress[x.id]?.sentence);
+  const nextTodo = IDIOMS.find((x, idx) => idx > state.currentIndex && !isMastered(x.id))
+    || IDIOMS.find((x) => !isMastered(x.id));
   if (!nextTodo) {
-    showFeedback({
-      ok: true,
-      level: "success",
-      title: "🎉 恭喜！全部 30 個成語都已經過關了！",
-      messages: ["你可以到「🏆 我的成績單」查看全部造句作品！"]
-    });
+    feedbackEl.hidden = false;
+    feedbackEl.className = "feedback-box success";
+    feedbackEl.innerHTML = `<p class="feedback-title">🎉 恭喜！全部 30 個成語都已經過關了！</p><p>你可以到「🏆 我的成績單」查看全部星星！</p>`;
     return;
   }
   state.selectedIsland = "all";
@@ -915,15 +993,6 @@ modeTabs.forEach((tab) => {
 });
 
 // Mode 2: Quiz
-function shuffle(arr) {
-  const copy = [...arr];
-  for (let i = copy.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [copy[i], copy[j]] = [copy[j], copy[i]];
-  }
-  return copy;
-}
-
 function initQuizRound() {
   state.quiz.order = shuffle(IDIOMS);
   state.quiz.pos = 0;
@@ -1002,7 +1071,7 @@ function renderEncyclopedia() {
   const grid = document.getElementById("enc-grid");
   const q = state.encQuery.trim();
   const list = IDIOMS.filter((item) => {
-    const mastered = Boolean(state.progress[item.id]?.sentence);
+    const mastered = isMastered(item.id);
     if (state.encFilter === "mastered" && !mastered) return false;
     if (state.encFilter === "todo" && mastered) return false;
     if (q && !item.idiom.includes(q) && !item.meaning.includes(q) && !item.island.includes(q)) return false;
@@ -1016,7 +1085,7 @@ function renderEncyclopedia() {
   }
 
   list.forEach((item) => {
-    const mastered = Boolean(state.progress[item.id]?.sentence);
+    const mastered = isMastered(item.id);
     const card = document.createElement("button");
     card.type = "button";
     card.className = `enc-card${mastered ? " mastered" : ""}`;
@@ -1062,10 +1131,9 @@ function openIdiomDialog(item) {
   document.getElementById("dialog-tip").textContent = item.tip;
 
   const savedWrap = document.getElementById("dialog-saved-wrap");
-  const saved = state.progress[item.id]?.sentence;
-  if (saved) {
+  if (isMastered(item.id)) {
     savedWrap.hidden = false;
-    document.getElementById("dialog-saved-sentence").textContent = saved;
+    document.getElementById("dialog-saved-sentence").textContent = `已識破錯句：「${item.wrongSentence}」`;
   } else {
     savedWrap.hidden = true;
   }
@@ -1087,7 +1155,6 @@ document.getElementById("dialog-practice-btn").addEventListener("click", () => {
     state.currentIndex = idx;
     switchMode("sentence");
     renderCurrentChallenge();
-    sentenceInputEl.focus();
   }
 });
 
@@ -1130,35 +1197,36 @@ function renderTrophy() {
   list.innerHTML = "";
 
   IDIOMS.forEach((item) => {
-    const saved = state.progress[item.id]?.sentence;
+    const mastered = isMastered(item.id);
     const cell = document.createElement("div");
-    cell.className = `sticker-cell${saved ? " earned" : ""}`;
-    cell.innerHTML = `<div>${saved ? "⭐" : item.icon} #${item.id}</div><div>${escapeHtml(item.idiom)}</div>`;
+    cell.className = `sticker-cell${mastered ? " earned" : ""}`;
+    cell.innerHTML = `<div>${mastered ? "⭐" : item.icon} #${item.id}</div><div>${escapeHtml(item.idiom)}</div>`;
     board.appendChild(cell);
 
-    if (saved) {
+    if (mastered) {
       const card = document.createElement("article");
       card.className = "saved-item";
       card.innerHTML = `
         <h3>⭐ ${item.id}. ${item.icon} ${escapeHtml(item.idiom)}</h3>
-        <p>${highlightIdiom(escapeHtml(saved), item.idiom)}</p>
+        <p><strong>正確例子：</strong>${highlightIdiom(escapeHtml(item.example), item.idiom)}</p>
+        <p class="hint-text">已識破錯句：${escapeHtml(item.wrongReason)}</p>
       `;
       list.appendChild(card);
     }
   });
 
   if (list.children.length === 0) {
-    list.innerHTML = `<p class="hint-text">還沒有過關的造句喔！快去「✍️ 造句大挑戰」收集第一顆星星吧！</p>`;
+    list.innerHTML = `<p class="hint-text">還沒有過關的成語喔！快去「🕵️ 成語小偵探」收集第一顆星星吧！</p>`;
   }
 }
 
 document.getElementById("copy-all-btn").addEventListener("click", async () => {
-  const lines = IDIOMS.filter((i) => state.progress[i.id]?.sentence)
-    .map((i) => `${i.id}. ${i.idiom}：${state.progress[i.id].sentence}`);
-  const text = lines.length ? lines.join("\n") : "目前還沒有造句紀錄喔！";
+  const lines = IDIOMS.filter((i) => isMastered(i.id))
+    .map((i) => `${i.id}. ${i.idiom}（已過關）— 例子：${i.example}`);
+  const text = lines.length ? lines.join("\n") : "目前還沒有過關紀錄喔！";
   try {
     await navigator.clipboard.writeText(text);
-    alert("已複製所有造句到剪貼簿！");
+    alert("已複製過關紀錄到剪貼簿！");
   } catch {
     alert(text);
   }
