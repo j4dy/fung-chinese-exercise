@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>成語小勇士：30個成語造句大冒險</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">🐉</span>
+        <div>
+          <h1>成語小勇士：造句大冒險</h1>
+          <p class="subtitle">第一段補充成語（共 30 題）</p>
+        </div>
+      </div>
+
+      <div class="header-stats">
+        <div class="progress-pill" aria-label="造句過關進度">
+          <span class="star-icon" aria-hidden="true">⭐</span>
+          <span>造句過關：<strong id="mastered-count">0</strong> / 30</span>
+          <div class="mini-bar" aria-hidden="true">
+            <div class="mini-bar-fill" id="mastered-bar"></div>
+          </div>
+        </div>
+        <button type="button" id="sound-toggle" class="icon-btn" aria-pressed="true" title="切換音效">
+          <span id="sound-icon" aria-hidden="true">🔊</span>
+          <span class="btn-label">音效開</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mode-nav" aria-label="遊戲模式">
+      <button type="button" class="mode-tab active" data-mode="sentence" aria-pressed="true">
+        <span aria-hidden="true">✍️</span> 造句大挑戰
+      </button>
+      <button type="button" class="mode-tab" data-mode="quiz" aria-pressed="false">
+        <span aria-hidden="true">🎯</span> 情境配對賽
+      </button>
+      <button type="button" class="mode-tab" data-mode="encyclopedia" aria-pressed="false">
+        <span aria-hidden="true">📖</span> 成語圖鑑 (30)
+      </button>
+      <button type="button" class="mode-tab" data-mode="trophy" aria-pressed="false">
+        <span aria-hidden="true">🏆</span> 我的成績單
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="app-main">
+    <!-- Mode 1: Sentence Making Challenge -->
+    <section id="mode-sentence" class="mode-panel active" aria-labelledby="sentence-heading">
+      <div class="panel-toolbar">
+        <div>
+          <h2 id="sentence-heading">✍️ 造句大挑戰</h2>
+          <p class="hint-text">選出一個成語，用自己的話寫出一句通順的句子！</p>
+        </div>
+        <div class="filter-group">
+          <label for="island-select">選擇冒險島：</label>
+          <select id="island-select" name="island">
+            <option value="all">全部 30 個成語</option>
+          </select>
+          <button type="button" id="next-unmastered-btn" class="secondary-btn">跳到下一題未過關</button>
+        </div>
+      </div>
+
+      <div class="idiom-pill-strip" id="sentence-pill-strip" role="region" aria-label="成語題目列表"></div>
+
+      <article class="challenge-card" id="challenge-card">
+        <div class="challenge-top">
+          <div class="challenge-meta">
+            <span class="island-tag" id="current-island-tag">情感與品格島</span>
+            <span class="number-tag" id="current-number-tag">#1 / 30</span>
+            <span class="status-badge" id="current-status-badge">待挑戰</span>
+          </div>
+          <div class="challenge-actions-top">
+            <button type="button" id="speak-idiom-btn" class="ghost-btn" title="朗讀成語與解釋">
+              <span aria-hidden="true">🗣️</span> 朗讀
+            </button>
+            <button type="button" id="toggle-example-btn" class="ghost-btn" aria-expanded="false" aria-controls="example-drawer">
+              <span aria-hidden="true">💡</span> 看例子與造句提示
+            </button>
+          </div>
+        </div>
+
+        <div class="idiom-hero">
+          <div class="idiom-icon-badge" id="current-idiom-icon" aria-hidden="true">🎆</div>
+          <h3 class="idiom-title visually-hidden" id="current-idiom">難以忘懷</h3>
+          <div class="step-tracker" aria-label="練習步驟">
+            <span class="step-pill active" id="step-pill-1">1️⃣ 第一關：選字填空</span>
+            <span class="step-arrow" aria-hidden="true">➜</span>
+            <span class="step-pill" id="step-pill-2">2️⃣ 第二關：造句挑戰</span>
+          </div>
+          <div class="char-slots" id="char-slots" aria-label="成語字格"></div>
+          <p class="idiom-meaning" id="current-meaning">不容易忘記。</p>
+        </div>
+
+        <div class="example-drawer" id="example-drawer" hidden>
+          <div class="drawer-box">
+            <p><strong>📘 課本例子：</strong><span id="current-example"></span></p>
+            <p><strong>🪄 造句小貼士：</strong><span id="current-tip"></span></p>
+          </div>
+        </div>
+
+        <!-- Step 1: Pick the missing character -->
+        <section id="step1-fill" class="step1-box" aria-labelledby="step1-heading">
+          <div class="step1-head">
+            <h4 id="step1-heading">🧩 第一關：請選出正確的字，補全這個成語！</h4>
+            <button type="button" id="skip-step1-btn" class="ghost-btn">直接去造句 ⤵️</button>
+          </div>
+          <div class="letter-choices" id="letter-choices" role="group" aria-label="候選字"></div>
+          <div id="step1-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
+        </section>
+
+        <!-- Step 2: Sentence making -->
+        <form id="sentence-form" class="sentence-form" novalidate hidden>
+          <div class="form-field">
+            <label for="sentence-input">請用「<strong id="label-idiom">難以忘懷</strong>」造一個句子：<span class="req" aria-hidden="true">*</span></label>
+            <div class="starter-chips" id="starter-chips" aria-label="句式靈感（點擊可填入開頭）"></div>
+            <textarea
+              id="sentence-input"
+              name="sentence"
+              rows="3"
+              placeholder="例如：去年暑假去旅行的美好時光，令我至今難以忘懷。"
+              aria-describedby="sentence-help sentence-feedback"
+              enterkeyhint="done"
+              required
+            ></textarea>
+            <div class="input-meta">
+              <span id="sentence-help" class="hint-text">小提醒：句子要包含「<span id="help-idiom">難以忘懷</span>」，寫出完整意思（至少 8 個字），並加上標點符號（。！？）。</span>
+              <span class="char-counter" id="char-counter">0 字</span>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="prev-idiom-btn" class="secondary-btn">⬅️ 上一題</button>
+            <button type="submit" id="check-sentence-btn" class="primary-btn">✨ 檢查造句</button>
+            <button type="button" id="next-idiom-btn" class="secondary-btn">下一題 ➡️</button>
+          </div>
+        </form>
+
+        <div id="sentence-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
+      </article>
+    </section>
+
+    <!-- Mode 2: Context Quiz -->
+    <section id="mode-quiz" class="mode-panel" aria-labelledby="quiz-heading" hidden>
+      <div class="panel-toolbar">
+        <div>
+          <h2 id="quiz-heading">🎯 情境配對賽</h2>
+          <p class="hint-text">讀一讀句子，選出最適合填入括號的成語！</p>
+        </div>
+        <div class="quiz-score-pill">
+          得分：<strong id="quiz-score">0</strong> ｜ 連勝：<strong id="quiz-streak">0</strong> 🔥
+        </div>
+      </div>
+
+      <article class="quiz-card">
+        <div class="quiz-question-meta">
+          <span id="quiz-progress">第 1 題</span>
+          <button type="button" id="quiz-new-round-btn" class="ghost-btn">🔄 重新出題</button>
+        </div>
+        <p class="quiz-prompt" id="quiz-prompt"></p>
+        <div class="quiz-options" id="quiz-options" role="group" aria-label="選擇成語"></div>
+        <div id="quiz-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
+        <div class="quiz-next-wrap">
+          <button type="button" id="quiz-next-btn" class="primary-btn" hidden>下一題 ➡️</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Mode 3: Encyclopedia -->
+    <section id="mode-encyclopedia" class="mode-panel" aria-labelledby="enc-heading" hidden>
+      <div class="panel-toolbar">
+        <div>
+          <h2 id="enc-heading">📖 成語圖鑑（全部 30 個）</h2>
+          <p class="hint-text">點擊任何一張成語卡，可以查看詳細解釋、例子和馬上練習造句。</p>
+        </div>
+        <search>
+          <form class="search-form" onsubmit="return false;">
+            <label for="enc-search" class="visually-hidden">搜尋成語或解釋</label>
+            <input type="search" id="enc-search" name="q" placeholder="搜尋成語或意思..." autocomplete="off">
+          </form>
+        </search>
+      </div>
+
+      <div class="filter-pills" role="group" aria-label="篩選狀態">
+        <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">全部 (30)</button>
+        <button type="button" class="filter-pill" data-filter="mastered" aria-pressed="false">已過關</button>
+        <button type="button" class="filter-pill" data-filter="todo" aria-pressed="false">未過關</button>
+      </div>
+
+      <div class="enc-grid" id="enc-grid"></div>
+    </section>
+
+    <!-- Mode 4: Trophy & Summary -->
+    <section id="mode-trophy" class="mode-panel" aria-labelledby="trophy-heading" hidden>
+      <div class="panel-toolbar">
+        <div>
+          <h2 id="trophy-heading">🏆 我的 30 成語造句成績單</h2>
+          <p class="hint-text">這裡記錄了你所有過關的成語和親手造的句子！</p>
+        </div>
+        <div class="trophy-actions">
+          <button type="button" id="copy-all-btn" class="secondary-btn">📋 複製全部造句</button>
+          <button type="button" id="reset-progress-btn" class="danger-ghost-btn" command="show-modal" commandfor="reset-dialog">🗑️ 清除進度</button>
+        </div>
+      </div>
+
+      <div class="sticker-board" id="sticker-board" aria-label="30個成語星星集點板"></div>
+
+      <div class="saved-sentences-list" id="saved-sentences-list"></div>
+    </section>
+  </main>
+
+  <!-- Native Dialog: Idiom Detail -->
+  <dialog id="idiom-dialog" closedby="any" aria-labelledby="dialog-idiom-title">
+    <div class="dialog-head">
+      <h1 id="dialog-idiom-title">成語詳情</h1>
+      <form method="dialog">
+        <button type="submit" class="close-dialog-btn" aria-label="關閉視窗">✕</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-island" id="dialog-island"></p>
+      <p class="dialog-meaning"><strong>解釋：</strong><span id="dialog-meaning"></span></p>
+      <p class="dialog-example"><strong>例子：</strong><span id="dialog-example"></span></p>
+      <p class="dialog-tip"><strong>造句小貼士：</strong><span id="dialog-tip"></span></p>
+      <div class="dialog-saved" id="dialog-saved-wrap" hidden>
+        <strong>⭐ 你的造句：</strong>
+        <p id="dialog-saved-sentence"></p>
+      </div>
+    </div>
+    <div class="dialog-foot">
+      <button type="button" id="dialog-speak-btn" class="secondary-btn">🗣️ 朗讀</button>
+      <button type="button" id="dialog-practice-btn" class="primary-btn" autofocus>✍️ 去造句練習</button>
+    </div>
+  </dialog>
+
+  <!-- Native Dialog: Confirm Reset -->
+  <dialog id="reset-dialog" aria-labelledby="reset-dialog-title">
+    <h1 id="reset-dialog-title">確定要清除所有造句進度嗎？</h1>
+    <p>清除後，30 個成語的星星和造句紀錄都會重設喔！</p>
+    <form method="dialog" class="dialog-foot">
+      <button type="submit" value="cancel" class="secondary-btn" autofocus>先不要</button>
+      <button type="submit" value="confirm" class="danger-btn">確定清除</button>
+    </form>
+  </dialog>
+
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
