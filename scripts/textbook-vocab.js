@@ -32,8 +32,8 @@
   const CHAPTERS = [
     {
       id: "ch1",
-      shortTitle: "1. 諾貝爾",
-      title: "《諾貝爾——炸藥之父》",
+      shortTitle: "第1課 諾貝爾",
+      title: "第1課《諾貝爾——炸藥之父》",
       words: [
         {
           id: "c1_1", word: "炸藥", icon: "💣", pinyin: "zhà yào", type: "read", en: "explosives / dynamite",
@@ -201,8 +201,8 @@
     },
     {
       id: "ch2",
-      shortTitle: "2. 捐誠",
-      title: "《捐誠》",
+      shortTitle: "第4課 捐誠",
+      title: "第4課《捐誠》",
       words: [
         {
           id: "c2_1", word: "募捐", icon: "🫶", pinyin: "mù juān", type: "read", en: "to raise funds / solicit donations",
@@ -370,8 +370,8 @@
     },
     {
       id: "ch3",
-      shortTitle: "3. 要挑最大的",
-      title: "《要挑最大的》",
+      shortTitle: "第7課 要挑最大的",
+      title: "第7課《要挑最大的》",
       words: [
         {
           id: "c3_1", word: "慕名", icon: "🌟", pinyin: "mù míng", type: "read", en: "to come out of admiration for someone's fame",
@@ -530,8 +530,8 @@
     },
     {
       id: "ch4",
-      shortTitle: "4. 啟示的啟示",
-      title: "《啟示的啟示》",
+      shortTitle: "第8課 啟示的啟示",
+      title: "第8課《啟示的啟示》",
       words: [
         {
           id: "c4_1", word: "啟示", icon: "🪄", pinyin: "qǐ shì", type: "read", en: "inspiration / enlightenment / insight",
@@ -681,8 +681,8 @@
     },
     {
       id: "ch5",
-      shortTitle: "5. 神奇的光",
-      title: "《神奇的光》",
+      shortTitle: "第10課 神奇的光",
+      title: "第10課《神奇的光》",
       words: [
         {
           id: "c5_1", word: "匯集", icon: "🌊", pinyin: "huì jí", type: "read", en: "to gather together / converge",
@@ -841,8 +841,8 @@
     },
     {
       id: "ch6",
-      shortTitle: "6. 宇航服",
-      title: "《宇航服》",
+      shortTitle: "第11課 宇航服",
+      title: "第11課《宇航服》",
       words: [
         // 認讀 (9)
         {
