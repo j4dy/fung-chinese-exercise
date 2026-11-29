@@ -280,3 +280,83 @@
   color: #3730a3;
   margin-right: 0.45rem;
 }
+
+/* True/False Usage Mini-Game below 例句 */
+.usage-judge-box {
+  background: #f5f3ff;
+  border: 2px solid #ddd6fe;
+  border-radius: 14px;
+  padding: 0.95rem 1rem;
+  margin-top: 0.75rem;
+}
+
+.usage-judge-box.reading-now {
+  background: #dbeafe;
+  border-color: #3b82f6;
+}
+
+.usage-judge-sentence {
+  font-size: 1.12rem;
+  line-height: 1.85;
+  background: #ffffff;
+  border: 1.5px solid #e9d5ff;
+  border-radius: 12px;
+  padding: 0.75rem 0.95rem;
+  margin: 0.45rem 0 0.75rem;
+}
+
+.usage-judge-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.65rem;
+}
+
+.tf-btn {
+  min-height: 48px;
+  padding: 0.65rem 1rem;
+  border-radius: 12px;
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.tf-btn:hover:not(:disabled) {
+  border-color: #7c3aed;
+  background: #faf5ff;
+}
+
+.tf-btn.is-correct {
+  background: var(--green-soft);
+  border-color: var(--green);
+  color: #14532d;
+}
+
+.tf-btn.is-wrong {
+  background: var(--red-soft);
+  border-color: var(--red);
+  color: #7f1d1d;
+}
+
+.usage-judge-feedback {
+  margin-top: 0.65rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.usage-judge-feedback.ok {
+  background: var(--green-soft);
+  border: 1.5px solid #86efac;
+  color: #14532d;
+}
+
+.usage-judge-feedback.err {
+  background: var(--red-soft);
+  border: 1.5px solid #fca5a5;
+  color: #7f1d1d;
+}

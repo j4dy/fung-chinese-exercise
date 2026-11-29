@@ -37,7 +37,8 @@
           sentences: [
             "諾貝爾成功研製出可以安全運送的固態____。",
             "建築工人開鑿山路時，有時需要使用____來炸開巨石。"
-          ]
+          ],
+          wrongUsage: { sentence: "媽媽把新鮮的____切好放進湯鍋裏，準備煮晚餐。", reason: "「炸藥」是會爆炸的危險物品，不能用來煮湯。" }
         },
         {
           id: "c1_2", word: "刨", pinyin: "páo", type: "read", en: "to dig / chip away (with a pickaxe)",
@@ -45,7 +46,8 @@
           sentences: [
             "過去工人要用十字鎬一下一下地____着堅硬的石塊。",
             "農夫拿起鋤頭，用力在田地上____出幾條淺溝。"
-          ]
+          ],
+          wrongUsage: { sentence: "他拿起鉛筆，在白紙上輕輕____了一幅美麗的風景畫。", reason: "「刨」是用工具挖掘或削去，畫畫應該用「畫」或「描」。" }
         },
         {
           id: "c1_3", word: "爆炸", pinyin: "bào zhà", type: "read", en: "explosion / to explode",
@@ -53,7 +55,8 @@
           sentences: [
             "液態硝化甘油在運送途中極容易發生____。",
             "氣球吹得太脹了，突然「砰」一聲____開來。"
-          ]
+          ],
+          wrongUsage: { sentence: "小花在花園裏安靜地____開了，散發出淡淡的清香。", reason: "花朵開放應該用「綻放」，「爆炸」指劇烈爆開。" }
         },
         {
           id: "c1_4", word: "瀰漫", pinyin: "mí màn", type: "read", en: "to fill the air / permeate (smoke, scent)",
@@ -61,7 +64,8 @@
           sentences: [
             "實驗室發生意外後，空氣中____着濃烈的煙味。",
             "清晨的山谷裏____着一層薄薄的白霧，十分迷人。"
-          ]
+          ],
+          wrongUsage: { sentence: "小明把書包____在課室的桌子上，然後出去排隊。", reason: "「瀰漫」用於煙霧或氣味充滿空間，不能用來指放書包。" }
         },
         {
           id: "c1_5", word: "扭曲", pinyin: "niǔ qū", type: "read", en: "to twist / distort",
@@ -69,7 +73,8 @@
           sentences: [
             "強大的衝擊力把鐵門都____得變了形。",
             "我們報道新聞時要實事求是，不可____事實。"
-          ]
+          ],
+          wrongUsage: { sentence: "老師稱讚他寫字工整，每一筆都十分____。", reason: "「扭曲」是指變形或歪曲，不能用來形容字寫得工整。" }
         },
         {
           id: "c1_6", word: "遺囑", pinyin: "yí zhǔ", type: "read", en: "will / testament",
@@ -77,7 +82,8 @@
           sentences: [
             "諾貝爾在____中表示要將財產設立獎項，獎勵有貢獻的人。",
             "那位老先生在生前立下____，把藏書全部捐給公共圖書館。"
-          ]
+          ],
+          wrongUsage: { sentence: "我們每天早上都要寫一份____交給班主任批改作業。", reason: "「遺囑」是人交代身後事的文件，交給老師的應該是「功課」或「日記」。" }
         },
         {
           id: "c1_7", word: "留神", pinyin: "liú shén", type: "write", en: "to pay close attention / be careful",
@@ -85,7 +91,8 @@
           sentences: [
             "做化學實驗時必須十分____，稍一不慎就會發生危險。",
             "過馬路時要____左右車輛，確保安全才可橫過。"
-          ]
+          ],
+          wrongUsage: { sentence: "他在考試時完全不____題目要求，結果全部答對拿滿分。", reason: "不「留神」容易出錯，拿滿分應該是「十分留神」才對。" }
         },
         {
           id: "c1_8", word: "置身", pinyin: "zhì shēn", type: "write", en: "to place oneself in (a situation)",
@@ -93,7 +100,8 @@
           sentences: [
             "科學家明知____於危險之中，依然堅持繼續研究。",
             "走進森林公園，聽着鳥叫蟲鳴，彷彿____於大自然懷抱。"
-          ]
+          ],
+          wrongUsage: { sentence: "媽媽把洗好的蘋果____在雪櫃裏冰鎮。", reason: "「置身」是指人把自己放在某個環境中，放蘋果應用「放」或「擺」。" }
         },
         {
           id: "c1_9", word: "威脅", pinyin: "wēi xié", type: "write", en: "threat / to threaten",
@@ -101,7 +109,8 @@
           sentences: [
             "不穩定的液態炸藥隨時會帶來死亡的____。",
             "過度砍伐樹木，會對野生動物的生存造成嚴重____。"
-          ]
+          ],
+          wrongUsage: { sentence: "同學們互相幫助、有說有笑，彼此之間充滿了____。", reason: "「威脅」是使人感到危險或逼迫，友愛氣氛應用「溫暖」或「友誼」。" }
         },
         {
           id: "c1_10", word: "研製", pinyin: "yán zhì", type: "write", en: "to research and manufacture / develop",
@@ -109,7 +118,8 @@
           sentences: [
             "諾貝爾的父親曾經參與____魚雷等軍事發明。",
             "醫學團隊花了好幾年時間，終於成功____出新疫苗。"
-          ]
+          ],
+          wrongUsage: { sentence: "弟弟在公園裏____了一棵大樹，爬到樹枝上玩耍。", reason: "「研製」是研究並製造新物品，不能用來指爬樹。" }
         },
         {
           id: "c1_11", word: "醉心", pinyin: "zuì xīn", type: "write", en: "to be absorbed in / passionate about",
@@ -117,7 +127,8 @@
           sentences: [
             "諾貝爾從少年時期就____於科學發明和創造。",
             "哥哥從小就____於天文學，每晚都喜歡用望遠鏡看星星。"
-          ]
+          ],
+          wrongUsage: { sentence: "他十分____這個壞消息，聽完後傷心得哭了起來。", reason: "「醉心」指深深喜愛並投入其中，聽到壞消息應用「傷心」或「難過」。" }
         },
         {
           id: "c1_12", word: "依賴", pinyin: "yī lài", type: "write", en: "to rely on / depend on",
@@ -125,7 +136,8 @@
           sentences: [
             "以前採礦工程只能____工人用人手慢慢開鑿。",
             "我們應該學會自己收拾書包，不要凡事都____父母。"
-          ]
+          ],
+          wrongUsage: { sentence: "他事事都自己動手完成，從不求助別人，真是太____父母了。", reason: "自己完成事情是「獨立」，不是「依賴」。" }
         },
         {
           id: "c1_13", word: "汗流浹背", pinyin: "hàn liú jiā bèi", type: "write", en: "drenched in sweat",
@@ -133,7 +145,8 @@
           sentences: [
             "工人在烈日下不停鑿石，個個累得____。",
             "弟弟在操場上跑了幾圈後，熱得____，連忙喝水休息。"
-          ]
+          ],
+          wrongUsage: { sentence: "冬天站在雪地裏吹冷風，他冷得____，不停發抖。", reason: "「汗流浹背」形容熱或辛苦得出汗，寒冷應用「瑟瑟發抖」。" }
         },
         {
           id: "c1_14", word: "震盪", pinyin: "zhèn dàng", type: "write", en: "vibration / shockwave",
@@ -141,7 +154,8 @@
           sentences: [
             "猛烈的____把實驗室附近的玻璃窗都震碎了。",
             "火車高速駛過時，月台地面傳來一陣輕微的____。"
-          ]
+          ],
+          wrongUsage: { sentence: "小貓安靜地睡在沙發上，呼吸均勻，發出一陣強烈的____。", reason: "「震盪」是劇烈搖動，小貓安靜睡覺不會產生震盪。" }
         },
         {
           id: "c1_15", word: "屢次", pinyin: "lǚ cì", type: "write", en: "repeatedly / time and again",
@@ -149,7 +163,8 @@
           sentences: [
             "雖然經歷了____失敗，但諾貝爾從沒有動搖決心。",
             "班長____提醒大家要保持課室安靜，同學們終於配合。"
-          ]
+          ],
+          wrongUsage: { sentence: "他只去過澳門一次，便說自己____到訪這座城市。", reason: "「屢次」指一次又一次、多次，只去一次不能用「屢次」。" }
         },
         {
           id: "c1_16", word: "百折不撓", pinyin: "bǎi zhé bù náo", type: "write", en: "indomitable / never giving up despite setbacks",
@@ -157,7 +172,8 @@
           sentences: [
             "憑着____的精神，他終於解決了安全炸藥的難題。",
             "運動員受傷後沒有放棄，以____的毅力重返賽場。"
-          ]
+          ],
+          wrongUsage: { sentence: "他一遇到小困難就立刻哭着放棄，真是____的精神。", reason: "遇困難就放棄是「半途而廢」，「百折不撓」指絕不屈服。" }
         },
         {
           id: "c1_17", word: "頒發", pinyin: "bān fā", type: "write", en: "to award / issue (a prize or certificate)",
@@ -165,7 +181,8 @@
           sentences: [
             "每年大會都會向傑出的科學家和作家____諾貝爾獎。",
             "校長在結業禮上為表現優異的同學____獎狀。"
-          ]
+          ],
+          wrongUsage: { sentence: "小明把自己的舊玩具____給垃圾桶，因為已經壞掉了。", reason: "「頒發」是指公開授予獎項或榮譽，丟玩具應用「丟棄」。" }
         },
         {
           id: "c1_18", word: "獎勵", pinyin: "jiǎng lì", type: "write", en: "reward / to reward",
@@ -173,7 +190,8 @@
           sentences: [
             "設立獎項的目的是____對人類有重大貢獻的人。",
             "老師送給每位完成閱讀計劃的同學一枚書籤作為____。"
-          ]
+          ],
+          wrongUsage: { sentence: "因為他經常遲到，老師決定罰他留堂作為____。", reason: "「獎勵」是鼓勵優秀表現，罰留堂是「懲罰」而非獎勵。" }
         }
       ]
     },
@@ -188,7 +206,8 @@
           sentences: [
             "兩個小男孩在街上為患小兒麻痹的夥伴____。",
             "學校每年都會舉辦賣旗____活動，幫助社區裏的長者。"
-          ]
+          ],
+          wrongUsage: { sentence: "小偷趁大家不注意時，在街上偷偷____別人的銀包。", reason: "「募捐」是為公益籌集善款，偷東西是「偷竊」。" }
         },
         {
           id: "c2_2", word: "忘懷", pinyin: "wàng huái", type: "read", en: "to forget (often 難以忘懷: unforgettable)",
@@ -196,7 +215,8 @@
           sentences: [
             "我在加拿大讀書時遇到的一件小事，至今令我難以____。",
             "那次跟全班同學一起去露營的快樂時光，真令人難以____。"
-          ]
+          ],
+          wrongUsage: { sentence: "這道數學題太簡單了，我做了三分鐘就已經____了。", reason: "「忘懷」是指忘記、不再放在心上，做完題目應用「完成」。" }
         },
         {
           id: "c2_3", word: "麻痹", pinyin: "má bì", type: "read", en: "paralysis / numb (小兒麻痹: polio)",
@@ -204,7 +224,8 @@
           sentences: [
             "那頂紙帽上寫着「為幫助患小兒____的夥伴募捐」。",
             "長時間保持同一個坐姿，我的雙腳開始感到有點____。"
-          ]
+          ],
+          wrongUsage: { sentence: "這部電腦運作得非常流暢，速度一點也沒有____。", reason: "「麻痹」指身體失去知覺或思想鬆懈，電腦速度應說「變慢」或「卡頓」。" }
         },
         {
           id: "c2_4", word: "窘態", pinyin: "jiǒng tài", type: "read", en: "embarrassed / awkward look",
@@ -212,7 +233,8 @@
           sentences: [
             "男孩的親切問候，把我從剛才的____中解脫出來。",
             "他上台演講時突然忘記台詞，臉紅耳赤的____引來大家善意的微笑。"
-          ]
+          ],
+          wrongUsage: { sentence: "他在台上表現得從容大方，贏得全場掌聲，露出了____。", reason: "「窘態」指尷尬、手足無措的樣子，從容大方不會露出窘態。" }
         },
         {
           id: "c2_5", word: "解脫", pinyin: "jiě tuō", type: "read", en: "to free oneself from / be relieved",
@@ -220,7 +242,8 @@
           sentences: [
             "大家聊起天來，讓初到異鄉的我從緊張中____出來。",
             "完成所有考試後，同學們都感到如釋重負，終於從壓力中____了。"
-          ]
+          ],
+          wrongUsage: { sentence: "媽媽把鞋帶緊緊____起來，免得跑步時鬆開。", reason: "「解脫」指從困擾或束縛中擺脫出來，綁鞋帶應用「繫緊」。" }
         },
         {
           id: "c2_6", word: "徽章", pinyin: "huī zhāng", type: "read", en: "badge / emblem",
@@ -228,7 +251,8 @@
           sentences: [
             "捐款後，義工為每位市民扣上一枚紀念____。",
             "每個童軍制服上都縫着代表不同技能的____。"
-          ]
+          ],
+          wrongUsage: { sentence: "爸爸今天買了一個香甜多汁的____回家當飯後水果。", reason: "「徽章」是佩帶在胸前的小標誌，不能拿來吃。" }
         },
         {
           id: "c2_7", word: "井然", pinyin: "jǐng rán", type: "read", en: "orderly / neat (秩序井然: in good order)",
@@ -236,7 +260,8 @@
           sentences: [
             "前來捐款的人雖然很多，但現場秩序____。",
             "圖書館的書架上擺滿了圖書，分類清晰，排列得____有序。"
-          ]
+          ],
+          wrongUsage: { sentence: "房間裏書本和玩具丟得滿地都是，看起來十分____。", reason: "「井然」指整齊有條理，亂七八糟應用「雜亂」。" }
         },
         {
           id: "c2_8", word: "犧牲", pinyin: "xī shēng", type: "read", en: "sacrifice / to sacrifice",
@@ -244,7 +269,8 @@
           sentences: [
             "正是先輩們的流血____，換來了我們今日的幸福生活。",
             "消防員不怕危險衝進火場救人，這種無私____的精神令人敬佩。"
-          ]
+          ],
+          wrongUsage: { sentence: "為了買到限量版玩具，他不惜____去排隊兩小時，真是偉大的____。", reason: "排隊買玩具只是個人消費，不屬於「犧牲」的崇高意義。" }
         },
         {
           id: "c2_9", word: "夥伴", pinyin: "huǒ bàn", type: "write", en: "partner / companion",
@@ -252,7 +278,8 @@
           sentences: [
             "同學們互相幫忙，是學習路上的好____。",
             "在這次科學比賽中，我和兩位____分工合作，順利完成作品。"
-          ]
+          ],
+          wrongUsage: { sentence: "這支鉛筆是我最喜歡的書寫____，每天都會帶上學。", reason: "「夥伴」通常指一起學習工作的同伴或朋友，鉛筆是「文具」或「工具」。" }
         },
         {
           id: "c2_10", word: "彬彬有禮", pinyin: "bīn bīn yǒu lǐ", type: "write", en: "polite and gentle / courteous",
@@ -260,7 +287,8 @@
           sentences: [
             "另一個小男孩____地向我發問，態度十分誠懇。",
             "弟弟每次見到鄰居長輩都會主動問好，大家都稱讚他____。"
-          ]
+          ],
+          wrongUsage: { sentence: "他每次跟同學說話都大喊大叫、十分粗魯，真是____。", reason: "大喊大叫、粗魯跟「彬彬有禮」（文雅有禮）完全相反。" }
         },
         {
           id: "c2_11", word: "眾目睽睽", pinyin: "zhòng mù kuí kuí", type: "write", en: "in full view of everyone / under all eyes",
@@ -268,7 +296,8 @@
           sentences: [
             "在____之下讓人擦皮鞋，令我感到非常不好意思。",
             "他在____之下從容地接過冠軍獎盃，一點也不怯場。"
-          ]
+          ],
+          wrongUsage: { sentence: "深夜裏一個人在空無一人的房間睡覺，感覺就像在____之下。", reason: "「眾目睽睽」指在許多人注視下，空無一人時不會用到。" }
         },
         {
           id: "c2_12", word: "狼狽", pinyin: "láng bèi", type: "write", en: "awkward / in a sorry plight / embarrassed",
@@ -276,7 +305,8 @@
           sentences: [
             "突然下起大雨，沒帶傘的行人顯得十分____。",
             "小狗剛洗完澡就跑進泥坑，弄得滿身泥巴，樣子十分____。"
-          ]
+          ],
+          wrongUsage: { sentence: "哥哥穿着整潔的西裝，頭髮梳理得一絲不苟，看起來十分____。", reason: "衣着整潔大方應用「精神」或「體面」，「狼狽」指慌亂或處境困窘。" }
         },
         {
           id: "c2_13", word: "形形色色", pinyin: "xíng xíng sè sè", type: "write", en: "all kinds of / a wide variety of",
@@ -284,7 +314,8 @@
           sentences: [
             "街上來來往往的行人____，每個人都停下來投下善款。",
             "書店裏擺滿了____的課外讀物，讓人看得眼花撩亂。"
-          ]
+          ],
+          wrongUsage: { sentence: "這張白紙上只有一個黑色的圓點，圖案真是____。", reason: "「形形色色」指種類繁多、各式各樣，只有一個圓點不能用它。" }
         },
         {
           id: "c2_14", word: "鞠躬", pinyin: "jū gōng", type: "write", en: "to bow (in greeting or thanks)",
@@ -292,7 +323,8 @@
           sentences: [
             "老軍人不停向每一位捐款的市民____道謝。",
             "演奏會結束後，小提琴手向台下觀眾深深____致謝。"
-          ]
+          ],
+          wrongUsage: { sentence: "他躺在草地上仰望藍天白雲，向天空深深____地睡着了。", reason: "「鞠躬」是彎腰行禮，不能用來形容躺着睡覺。" }
         },
         {
           id: "c2_15", word: "救濟", pinyin: "jiù jì", type: "write", en: "to relieve / give aid to the needy",
@@ -300,7 +332,8 @@
           sentences: [
             "籌得的善款會用來____殘障軍人和烈士遺孀。",
             "慈善機構迅速把食物和毛毯送到災區，____受災的居民。"
-          ]
+          ],
+          wrongUsage: { sentence: "我們去餐廳吃自助餐，每人付錢點自己喜歡的菜式來____自己。", reason: "「救濟」指用金錢物資幫助困難或受災的人，自己吃飯不用「救濟」。" }
         },
         {
           id: "c2_16", word: "殘障", pinyin: "cán zhàng", type: "write", en: "disabled / physically impaired",
@@ -308,7 +341,8 @@
           sentences: [
             "社會各界都十分關心並積極幫助____人士。",
             "商場裏設有無障礙斜坡和專用電梯，方便____人士出入。"
-          ]
+          ],
+          wrongUsage: { sentence: "這隻小鳥健康強壯，飛得又高又遠，是一隻____的小鳥。", reason: "「殘障」指身體機能受損，健康強壯的鳥不是殘障。" }
         },
         {
           id: "c2_17", word: "踴躍", pinyin: "yǒng yuè", type: "write", en: "enthusiastically / eagerly",
@@ -316,7 +350,8 @@
           sentences: [
             "這項慈善活動得到全校師生的____支持。",
             "老師一問誰願意幫忙派發傳單，同學們便____舉手報名。"
-          ]
+          ],
+          wrongUsage: { sentence: "他對這個遊戲毫無興趣，懶洋洋地坐在角落，表現得非常____。", reason: "「踴躍」指情緒熱烈、積極參與，懶洋洋沒有興趣剛好相反。" }
         },
         {
           id: "c2_18", word: "微不足道", pinyin: "wēi bù zú dào", type: "write", en: "trivial / insignificant / tiny",
@@ -324,7 +359,8 @@
           sentences: [
             "我把這點____的零錢放進捐款箱，希望能盡一點心意。",
             "他謙虛地說，自己做的只是____的小事，不必特別表揚。"
-          ]
+          ],
+          wrongUsage: { sentence: "這次救災捐款籌得上億元善款，幫了幾萬人，真是一筆____的數目。", reason: "「微不足道」指非常微小不值得一提，上億元是「龐大」而非微不足道。" }
         }
       ]
     },
@@ -339,7 +375,8 @@
           sentences: [
             "許多學生____而來，向哲學家蘇格拉底請教做學問的方法。",
             "這家老字號麵店遠近馳名，不少遊客都____前來品嚐。"
-          ]
+          ],
+          wrongUsage: { sentence: "這家餐廳食物難吃又服務差，連本地人都避開，大家自然____而來。", reason: "「慕名」是仰慕好名聲而來，評價差的餐廳不會讓人慕名。" }
         },
         {
           id: "c3_2", word: "麥穗", pinyin: "mài suì", type: "read", en: "ear of wheat",
@@ -347,7 +384,8 @@
           sentences: [
             "小麥成熟了，田裏到處都是金黃飽滿的____。",
             "微風吹過，田野裏成片的____像波浪一樣輕輕搖擺。"
-          ]
+          ],
+          wrongUsage: { sentence: "漁夫撒網出海，撈起了一大籃活蹦亂跳的____。", reason: "「麥穗」是農田裏的小麥穀粒，海裏撈起的應該是「魚蝦」。" }
         },
         {
           id: "c3_3", word: "不忿", pinyin: "bú fèn", type: "read", en: "indignant / unwilling to accept / resentful",
@@ -355,7 +393,8 @@
           sentences: [
             "幾個學生空手走出麥田，心裏覺得有點____。",
             "他因為比賽落敗而感到有點____，決定回去加緊練習。"
-          ]
+          ],
+          wrongUsage: { sentence: "小晴獲得了演講比賽冠軍，心裏感到非常____，開心得跳起來。", reason: "「不忿」指心裏不服氣、不甘心，得冠軍開心應用「興奮」或「欣喜」。" }
         },
         {
           id: "c3_4", word: "宛如", pinyin: "wǎn rú", type: "read", en: "just like / as if",
@@ -363,7 +402,8 @@
           sentences: [
             "金黃色的麥田在陽光下閃閃發光，____一片金色的海洋。",
             "平靜的湖面倒映着藍天白雲，____一面巨大明亮的鏡子。"
-          ]
+          ],
+          wrongUsage: { sentence: "這兩個字寫法完全一模一樣，根本____同一個字。", reason: "「宛如」是好像、彷彿（用於比喻），完全一樣應用「就是」。" }
         },
         {
           id: "c3_5", word: "躊躇", pinyin: "chóu chú", type: "read", en: "hesitant / undecided",
@@ -371,7 +411,8 @@
           sentences: [
             "他們在麥田裏左看右看，總是____不定，不敢摘下去。",
             "站在分岔路口，他____了很久，不知該往哪個方向走。"
-          ]
+          ],
+          wrongUsage: { sentence: "他一看到題目就立刻寫出答案，毫不猶豫，樣子十分____。", reason: "「躊躇」指猶豫不決，毫不猶豫恰恰是不躊躇。" }
         },
         {
           id: "c3_6", word: "金燦燦", pinyin: "jīn càn càn", type: "write", en: "bright golden / gleaming gold",
@@ -379,7 +420,8 @@
           sentences: [
             "秋天到了，田野裏長滿了____的稻穀和麥子。",
             "夕陽西下，把整片海面染得____的，非常壯觀。"
-          ]
+          ],
+          wrongUsage: { sentence: "夜晚的森林漆黑一片，伸手不見五指，到處都____的。", reason: "「金燦燦」形容金黃光亮，漆黑一片應用「黑漆漆」。" }
         },
         {
           id: "c3_7", word: "捨棄", pinyin: "shě qì", type: "write", en: "to give up / abandon",
@@ -387,7 +429,8 @@
           sentences: [
             "老師規定只能摘一次，不許摘了又____再選。",
             "為了減輕行裝，登山隊員只好____一些不必要的物品。"
-          ]
+          ],
+          wrongUsage: { sentence: "他非常珍惜這本舊相簿，決定永遠____在書架最顯眼的位置。", reason: "「捨棄」是放棄、拋棄，永遠保留應該用「珍藏」或「保存」。" }
         },
         {
           id: "c3_8", word: "沉甸甸", pinyin: "chén diàn diàn", type: "write", en: "heavy / weighty (with fullness)",
@@ -395,7 +438,8 @@
           sentences: [
             "麥穗長得十分飽滿，____地垂下頭來。",
             "果樹上掛滿了____的蘋果，把樹枝都壓彎了。"
-          ]
+          ],
+          wrongUsage: { sentence: "這根羽毛輕飄飄地隨風飛舞，拿在手上感覺____的。", reason: "「沉甸甸」形容很重，輕飄飄的羽毛不能用「沉甸甸」。" }
         },
         {
           id: "c3_9", word: "規矩", pinyin: "guī ju", type: "write", en: "rule / regulation",
@@ -403,7 +447,8 @@
           sentences: [
             "有些學生摘了又丟棄，結果犯了老師定下的____。",
             "無倫玩什麼遊戲，大家都必須遵守公平的____。"
-          ]
+          ],
+          wrongUsage: { sentence: "媽媽在廚房煮了一鍋香氣撲鼻的____，大家都搶着喝。", reason: "「規矩」是大家遵守的規則，不是拿來喝的食物。" }
         },
         {
           id: "c3_10", word: "盡頭", pinyin: "jìn tóu", type: "write", en: "the very end (of a path or time)",
@@ -411,7 +456,8 @@
           sentences: [
             "大家一邊挑一邊走，不知不覺已經走到麥田的____。",
             "沿着這條林蔭小路一直走，____就是一座美麗的涼亭。"
-          ]
+          ],
+          wrongUsage: { sentence: "我們剛從起點出發走了兩步，就說已經到達跑道的____。", reason: "「盡頭」指最後終點，剛出發兩步只是「起點」附近。" }
         },
         {
           id: "c3_11", word: "不約而同", pinyin: "bù yuē ér tóng", type: "write", en: "with one accord / doing the same thing without prior agreement",
@@ -419,7 +465,8 @@
           sentences: [
             "聽到老師的聲音，學生們____地停下腳步抬起頭。",
             "看到魔術師精彩的表演，全場觀眾____地鼓起掌來。"
-          ]
+          ],
+          wrongUsage: { sentence: "我們事先花了兩小時反覆商量，才____地決定去圖書館。", reason: "「不約而同」指沒有事先商量卻做出相同決定，商量過就不能用。" }
         },
         {
           id: "c3_12", word: "錯過", pinyin: "cuò guò", type: "write", en: "to miss (an opportunity or bus)",
@@ -427,7 +474,8 @@
           sentences: [
             "如果一直等待更好的，往往會____眼前真正合適的東西。",
             "他因為睡過頭，結果____了早上八點的校車。"
-          ]
+          ],
+          wrongUsage: { sentence: "他準時到達火車站，順利登上了列車，可惜____了這班火車。", reason: "順利登上列車就沒有「錯過」，「錯過」是指沒趕上或失去機會。" }
         },
         {
           id: "c3_13", word: "語重心長", pinyin: "yǔ zhòng xīn cháng", type: "write", en: "earnest and meaningful (advice)",
@@ -435,7 +483,8 @@
           sentences: [
             "蘇格拉底____地對學生說出這個做人的道理。",
             "畢業前夕，班主任____地叮囑我們要珍惜光陰，努力向學。"
-          ]
+          ],
+          wrongUsage: { sentence: "他隨口開了一個無聊的玩笑，逗得大家哈哈大笑，真是____。", reason: "「語重心長」指話語誠懇深切、包含教導，開無聊玩笑不能這樣用。" }
         },
         {
           id: "c3_14", word: "恍然大悟", pinyin: "huǎng rán dà wù", type: "write", en: "to suddenly realize / have a sudden realization",
@@ -443,7 +492,8 @@
           sentences: [
             "聽完老師的解釋，大家才____，明白原來是這樣。",
             "看了偵探指出的線索後，所有人立刻____，原來真相就在眼前。"
-          ]
+          ],
+          wrongUsage: { sentence: "老師講解了三遍，他還是完全聽不懂，只好____地搖搖頭。", reason: "「恍然大悟」指一下子明白過來，完全聽不懂應用「一頭霧水」。" }
         },
         {
           id: "c3_15", word: "漫長", pinyin: "màn cháng", type: "write", en: "very long (time or journey)",
@@ -451,7 +501,8 @@
           sentences: [
             "在____的人生旅途中，我們要學會珍惜當下。",
             "經過____的暑假後，同學們都很期待回到校園見面。"
-          ]
+          ],
+          wrongUsage: { sentence: "眨眼一秒鐘的時間非常____，話還沒說完就過去了。", reason: "「漫長」形容時間或路途很長久，一秒鐘應用「短暫」。" }
         },
         {
           id: "c3_16", word: "唯一", pinyin: "wéi yī", type: "write", en: "only / sole / unique",
@@ -459,7 +510,8 @@
           sentences: [
             "機會有時只有一次，要把握這____的決定。",
             "這張舊照片是我和祖父____的合照，我一直珍藏着。"
-          ]
+          ],
+          wrongUsage: { sentence: "商店貨架上擺着一百個相同的蘋果，每個都是____的。", reason: "「唯一」指只有一個，一百個相同蘋果不能說每個都是唯一。" }
         },
         {
           id: "c3_17", word: "良機", pinyin: "liáng jī", type: "write", en: "golden opportunity / good chance",
@@ -467,7 +519,8 @@
           sentences: [
             "做事太過猶豫，很容易白白錯失成功的____。",
             "這次交流團是練習英語會話的大好____，千萬不要錯過。"
-          ]
+          ],
+          wrongUsage: { sentence: "今天下暴雨取消了戶外野餐，真是我們去野餐的大好____。", reason: "「良機」指難得的好時機，取消野餐不是野餐的好時機。" }
         }
       ]
     },
@@ -482,7 +535,8 @@
           sentences: [
             "觀察同一隻蟲子，兩個人卻得到了完全不同的____。",
             "這本人物傳記給了我很大的____，讓我學會勇敢面對失敗。"
-          ]
+          ],
+          wrongUsage: { sentence: "爸爸在超市買了一瓶醬油和一包____，準備回家炒菜。", reason: "「啟示」是從觀察或經歷得到的領悟，不是超市買的調味料。" }
         },
         {
           id: "c4_2", word: "執着", pinyin: "zhí zhuó", type: "read", en: "persistent / stubbornly dedicated",
@@ -490,7 +544,8 @@
           sentences: [
             "第一個人十分佩服蟲子面對困難時那份____的勁頭。",
             "畫家對色彩細節非常____，每一筆都要反覆修改到滿意為止。"
-          ]
+          ],
+          wrongUsage: { sentence: "他做每件事都三分鐘熱度，很快便放棄，真是個____的人。", reason: "「執着」指非常堅持不輕易放棄，三分鐘熱度剛好相反。" }
         },
         {
           id: "c4_3", word: "退縮", pinyin: "tuì suō", type: "read", en: "to shrink back / flinch / retreat",
@@ -498,7 +553,8 @@
           sentences: [
             "遇到挫折時，我們應該勇敢面對，不能輕易____。",
             "攀石牆雖然很高，但小晴毫不____，一步一步往上爬。"
-          ]
+          ],
+          wrongUsage: { sentence: "面對困難時，他勇敢地大步向前衝，表現得十分____。", reason: "勇敢向前衝不是「退縮」（害怕而往後退）。" }
         },
         {
           id: "c4_4", word: "蠻幹", pinyin: "mán gàn", type: "read", en: "to act recklessly without thinking",
@@ -506,7 +562,8 @@
           sentences: [
             "做事一再失敗時，要懂得變通，不能只是悶着頭____。",
             "搬運重物要講求技巧和合作，單靠一個人____很容易受傷。"
-          ]
+          ],
+          wrongUsage: { sentence: "工程師先仔細畫好藍圖、計算數據再動工，真是太____了。", reason: "「蠻幹」指不思考方法只靠蠻力胡亂做，仔細計劃恰好相反。" }
         },
         {
           id: "c4_5", word: "迥然", pinyin: "jiǒng rán", type: "read", en: "vastly different (迥然不同: poles apart)",
@@ -514,7 +571,8 @@
           sentences: [
             "兩人看同一件事，得出的結論卻____不同。",
             "兄弟倆性格____不同，哥哥文靜愛看書，弟弟活潑愛運動。"
-          ]
+          ],
+          wrongUsage: { sentence: "這兩雙球鞋是同一個工廠生產的同一款，外觀____一樣。", reason: "「迥然」指差別非常大（常作迥然不同），不能說「迥然一樣」。" }
         },
         {
           id: "c4_6", word: "感歎", pinyin: "gǎn tàn", type: "write", en: "to sigh with emotion / marvel at",
@@ -522,7 +580,8 @@
           sentences: [
             "看到小蟲子一次又一次跌倒又爬起，他忍不住發出____。",
             "站在萬里長城上，遊客們都不禁____古人的建築智慧。"
-          ]
+          ],
+          wrongUsage: { sentence: "看到小貓睡得那麼香甜，他在日記本上寫滿了數學公式來____。", reason: "「感歎」是心有所感而發出歎息或讚歎，寫數學公式不是感歎。" }
         },
         {
           id: "c4_7", word: "屈服", pinyin: "qū fú", type: "write", en: "to yield / give in / surrender",
@@ -530,7 +589,8 @@
           sentences: [
             "即使遇到再大的阻礙，意志堅定的人也不會輕易____。",
             "面對暴風雨的考驗，小樹苗依然挺立，沒有向狂風____。"
-          ]
+          ],
+          wrongUsage: { sentence: "運動員堅持到底、絕不認輸，最終向對手____了，奪得金牌。", reason: "「屈服」是低頭認輸，奪得金牌沒有向對手屈服。" }
         },
         {
           id: "c4_8", word: "百折不回", pinyin: "bǎi zhé bù huí", type: "write", en: "unyielding / never turning back despite setbacks",
@@ -538,7 +598,8 @@
           sentences: [
             "小蟲子那種____的精神，激勵了他繼續堅持夢想。",
             "探險隊員以____的勇氣穿越沙漠，終於抵達目的地。"
-          ]
+          ],
+          wrongUsage: { sentence: "他一遇到下雨就立刻躲回家睡覺，展現出____的毅力。", reason: "「百折不回」指經歷挫折也不退縮，遇小事就躲回家不是百折不回。" }
         },
         {
           id: "c4_9", word: "自暴自棄", pinyin: "zì bào zì qì", type: "write", en: "to give up on oneself / lose all hope",
@@ -546,7 +607,8 @@
           sentences: [
             "遇到失敗千萬不要____，應該找出原因再試一次。",
             "一次測驗失利不算什麼，只要檢討錯誤，絕不能____。"
-          ]
+          ],
+          wrongUsage: { sentence: "小晴雖然考砸了一次，但她立刻檢討錯處加倍努力，真是____。", reason: "檢討錯處加倍努力是「發奮圖強」，不是「自暴自棄」（放棄自己）。" }
         },
         {
           id: "c4_10", word: "歎氣", pinyin: "tàn qì", type: "write", en: "to sigh",
@@ -554,7 +616,8 @@
           sentences: [
             "第二個人看着盲目爬行的蟲子，禁不住搖頭____。",
             "與其坐在書桌前不斷____，不如立刻開始複習第一課。"
-          ]
+          ],
+          wrongUsage: { sentence: "收到期待已久的生日禮物時，弟弟高興得哈哈____。", reason: "「歎氣」是因失望無奈而呼出長氣，高興時應用「大笑」。" }
         },
         {
           id: "c4_11", word: "盲目", pinyin: "máng mù", type: "write", en: "blindly / without thinking clearly",
@@ -562,7 +625,8 @@
           sentences: [
             "如果沒有方向地____努力，往往會白費力氣。",
             "買東西前要先考慮自己是否真的需要，不要____跟風。"
-          ]
+          ],
+          wrongUsage: { sentence: "他出發前查清楚地圖、天氣和路線，做得非常____。", reason: "「盲目」指沒看清情況就衝動行事，事先查清楚資料並不盲目。" }
         },
         {
           id: "c4_12", word: "稍微", pinyin: "shāo wēi", type: "write", en: "slightly / a little bit",
@@ -570,7 +634,8 @@
           sentences: [
             "蟲子只要____改變一下方向，就能輕鬆爬上牆頭。",
             "這道湯____加一點鹽，味道就會變得更加鮮甜。"
-          ]
+          ],
+          wrongUsage: { sentence: "這座山高達五千米，比旁邊的小土丘只是____高了一點點。", reason: "「稍微」指程度不深、一點點，五千米與小土丘相差極大。" }
         },
         {
           id: "c4_13", word: "改變", pinyin: "gǎi biàn", type: "write", en: "to change / alter",
@@ -578,7 +643,8 @@
           sentences: [
             "發現方法不對時，就要勇敢____做法，重新出發。",
             "每天早睡早起的習慣，大大____了他的精神狀態。"
-          ]
+          ],
+          wrongUsage: { sentence: "這條石頭已經一千年沒動過，形狀和位置完全____了。", reason: "「改變」是變得和原來不同，沒動過也沒有不同應說「保持不變」。" }
         },
         {
           id: "c4_14", word: "反省", pinyin: "fǎn xǐng", type: "write", en: "to reflect on oneself / self-examine",
@@ -586,7 +652,8 @@
           sentences: [
             "我們每天都要懂得____自己，才能不斷進步。",
             "發生爭執後，雙方都應該冷靜下來____自己的態度。"
-          ]
+          ],
+          wrongUsage: { sentence: "他犯錯後從不思考自己的責任，只會怪別人，每天都在____。", reason: "「反省」是回想自己的言行並檢查錯處，只怪別人不是反省。" }
         },
         {
           id: "c4_15", word: "可悲", pinyin: "kě bēi", type: "write", en: "pitiful / sad / lamentable",
@@ -594,7 +661,8 @@
           sentences: [
             "明知做錯卻不願思考改進，這才是最____的事。",
             "有能力幫助別人卻選擇冷漠旁觀，真是十分____。"
-          ]
+          ],
+          wrongUsage: { sentence: "全班同學一起開心地慶祝校慶，場面真是十分____。", reason: "「可悲」指令人悲哀同情，開心慶祝應用「熱鬧」或「歡樂」。" }
         },
         {
           id: "c4_16", word: "觀點", pinyin: "guān diǎn", type: "write", en: "point of view / perspective",
@@ -602,7 +670,8 @@
           sentences: [
             "不同立場的人對同一件事情，往往會有不同的____。",
             "討論會上，各位組員輪流發表自己的____，氣氛十分熱烈。"
-          ]
+          ],
+          wrongUsage: { sentence: "媽媽煮了一碗熱騰騰的____放在桌上，叫我趁熱吃。", reason: "「觀點」是觀察事物的立場和看法，不能拿來吃。" }
         }
       ]
     },
@@ -617,7 +686,8 @@
           sentences: [
             "用凸透鏡把激光____到一點上，溫度可達到百萬度。",
             "幾條小溪流在山腳下____成一條寬闊的大河。"
-          ]
+          ],
+          wrongUsage: { sentence: "他把一整袋彈珠用力撒向地上，讓彈珠____到房間的每個角落。", reason: "「匯集」是把分散的東西聚到一處，撒向各處應是「散落」。" }
         },
         {
           id: "c5_2", word: "洞眼兒", pinyin: "dòng yǎnr", type: "read", en: "tiny hole / small opening",
@@ -625,7 +695,8 @@
           sentences: [
             "用激光刀在堅硬的鑽石上鑽一個____，簡直易如反掌。",
             "這塊木板上被蟲子蛀出了幾個小____。"
-          ]
+          ],
+          wrongUsage: { sentence: "這座萬里長城雄偉壯觀，是由一個小小的____砌成的。", reason: "「洞眼兒」指細小的洞孔，長城是由「磚石」砌成的。" }
         },
         {
           id: "c5_3", word: "導向", pinyin: "dǎo xiàng", type: "read", en: "to guide / direct the way",
@@ -633,7 +704,8 @@
           sentences: [
             "修建鐵路和公路時，可以用激光來____，修得又準又直。",
             "地鐵站內設有清晰的指示牌，為乘客提供明確的____。"
-          ]
+          ],
+          wrongUsage: { sentence: "他在課室裏靜靜地看故事書，為書本提供明確的____。", reason: "「導向」是引導方向或路線，靜靜看書不需要對書本導向。" }
         },
         {
           id: "c5_4", word: "招徠", pinyin: "zhāo lái", type: "read", en: "to attract (customers or visitors)",
@@ -641,7 +713,8 @@
           sentences: [
             "商場利用五彩繽紛的激光燈飾來____更多顧客。",
             "夜市攤位掛起閃亮的招牌和燈籠，希望能____更多遊客。"
-          ]
+          ],
+          wrongUsage: { sentence: "老闆把店鋪招牌關掉、把大門鎖上，希望能____更多顧客。", reason: "「招徠」是吸引顧客上門，關燈鎖門無法招徠顧客。" }
         },
         {
           id: "c5_5", word: "啟迪", pinyin: "qǐ dí", type: "read", en: "to inspire / enlighten",
@@ -649,7 +722,8 @@
           sentences: [
             "科學家的奇妙構想，往往能____我們去探索未知世界。",
             "這場精彩的科普講座，對同學們的創意思維很有____。"
-          ]
+          ],
+          wrongUsage: { sentence: "這本空白的筆記本一個字也沒有，讀起來對我很有____。", reason: "「啟迪」是啟發開導，空白筆記本沒有內容可啟迪。" }
         },
         {
           id: "c5_6", word: "銳利", pinyin: "ruì lì", type: "write", en: "sharp / keen",
@@ -657,7 +731,8 @@
           sentences: [
             "激光能量高度集中，因此成為世界上最____的刀。",
             "老鷹擁有一雙____的眼睛，從高空也能發現草叢裏的小動物。"
-          ]
+          ],
+          wrongUsage: { sentence: "這塊海綿軟綿綿的，輕輕一按就扁了，摸起來十分____。", reason: "「銳利」指刀鋒尖銳或眼光敏銳，海綿是「柔軟」而非銳利。" }
         },
         {
           id: "c5_7", word: "激光", pinyin: "jī guāng", type: "write", en: "laser",
@@ -665,7 +740,8 @@
           sentences: [
             "與太陽和電燈不同，____的光線不會向四面八方散開。",
             "醫院現在常用____技術來替近視病人做矯視手術。"
-          ]
+          ],
+          wrongUsage: { sentence: "太陽每天早上從東方升起，照亮大地，這束天然的陽光就是____。", reason: "「激光」是方向高度集中的人造光，天然陽光不是激光。" }
         },
         {
           id: "c5_8", word: "切割", pinyin: "qiē gē", type: "write", en: "to cut / slice",
@@ -673,7 +749,8 @@
           sentences: [
             "這種神奇的光不但可以____鋼板，還可以切開鑽石。",
             "工廠裏的機械臂正精準地____金屬零件。"
-          ]
+          ],
+          wrongUsage: { sentence: "妹妹用膠水把兩張碎紙片緊緊____在一起。", reason: "「切割」是把物體切開，把紙片粘在一起應用「黏貼」。" }
         },
         {
           id: "c5_9", word: "易如反掌", pinyin: "yì rú fǎn zhǎng", type: "write", en: "as easy as turning over one's hand / a piece of cake",
@@ -681,7 +758,8 @@
           sentences: [
             "普通刀具很難加工鑽石，但對激光來說卻是____。",
             "只要每天認真溫習，應付這次小測驗簡直____。"
-          ]
+          ],
+          wrongUsage: { sentence: "要在一小時內背完一整本厚厚的詞典，簡直是____。", reason: "「易如反掌」形容非常容易，一小時背完整本詞典幾乎不可能。" }
         },
         {
           id: "c5_10", word: "感染", pinyin: "gǎn rǎn", type: "write", en: "infection / to infect (or influence emotionally)",
@@ -689,7 +767,8 @@
           sentences: [
             "醫生用激光刀做手術，能減少流血並防止傷口____。",
             "他樂觀開朗的笑聲，很快便____了身邊每一位同學。"
-          ]
+          ],
+          wrongUsage: { sentence: "這塊石頭乾乾淨淨地躺在河邊，被陽光照射得____了傷口。", reason: "「感染」用於細菌引起發炎或情緒受影響，石頭沒有傷口。" }
         },
         {
           id: "c5_11", word: "修建", pinyin: "xiū jiàn", type: "write", en: "to build / construct",
@@ -697,7 +776,8 @@
           sentences: [
             "工程師在____大型橋樑時，常利用激光來畫出筆直的線。",
             "政府今年在社區公園旁____了一條全新的單車徑。"
-          ]
+          ],
+          wrongUsage: { sentence: "工人們拿着大鐵鎚，把這座舊房子全部____成一片平地。", reason: "「修建」是建造修築，把房子拆平應用「拆除」。" }
         },
         {
           id: "c5_12", word: "促進", pinyin: "cù jìn", type: "write", en: "to promote / speed up progress",
@@ -705,7 +785,8 @@
           sentences: [
             "新科技的發明大大____了醫學和工業的進步。",
             "多參加課外小組活動，能____同學之間的友誼與合作。"
-          ]
+          ],
+          wrongUsage: { sentence: "每天玩電子遊戲到半夜不睡覺，大大____了他的健康和成績。", reason: "「促進」指推動事物向好發展，熬夜打機只會「損害」健康和成績。" }
         },
         {
           id: "c5_13", word: "開拓", pinyin: "kāi tuò", type: "write", en: "to open up / pioneer / expand",
@@ -713,7 +794,8 @@
           sentences: [
             "科學家不斷努力，為人類____出更多嶄新的科技。",
             "多讀不同類型的書籍，能夠____我們的視野和知識面。"
-          ]
+          ],
+          wrongUsage: { sentence: "他整天躲在家裏不願學習新事物，這樣就能____自己的眼界。", reason: "「開拓」指開闢擴展新領域，不學習只會「局限」眼界。" }
         },
         {
           id: "c5_14", word: "領域", pinyin: "lǐng yù", type: "write", en: "field / domain / area",
@@ -721,7 +803,8 @@
           sentences: [
             "激光技術目前已廣泛應用於醫療、通訊等多個____。",
             "她在音樂和繪畫這兩個藝術____都表現得非常出色。"
-          ]
+          ],
+          wrongUsage: { sentence: "媽媽在菜市場買了兩斤新鮮的____回家包餃子。", reason: "「領域」是學術或活動的範圍，不是可以買來包餃子的食材。" }
         },
         {
           id: "c5_15", word: "構想", pinyin: "gòu xiǎng", type: "write", en: "idea / conception / plan",
@@ -729,7 +812,8 @@
           sentences: [
             "科學家大膽的____，往往成為未來偉大發明的起點。",
             "小組成員一起討論環保海報的設計____，想出很多好點子。"
-          ]
+          ],
+          wrongUsage: { sentence: "他一口氣喝完了這瓶冰涼的____，覺得非常解渴。", reason: "「構想」是腦海中的計劃或主意，不是拿來喝的飲料。" }
         },
         {
           id: "c5_16", word: "無窮無盡", pinyin: "wú qióng wú jìn", type: "write", en: "endless / inexhaustible",
@@ -737,7 +821,8 @@
           sentences: [
             "科學世界的奧秘____，正等待着我們去發掘。",
             "太陽每天都發出____的光和熱，滋養着地球上的萬物。"
-          ]
+          ],
+          wrongUsage: { sentence: "這支筆只剩下一點點墨水，寫了兩個字就沒了，真是____。", reason: "「無窮無盡」指用也用不完，寫兩個字就沒墨水剛好相反。" }
         },
         {
           id: "c5_17", word: "能源", pinyin: "néng yuán", type: "write", en: "energy / power source",
@@ -745,7 +830,8 @@
           sentences: [
             "人類正積極尋找潔淨又環保的新型____。",
             "隨手關燈和節約用電，是我們每個人都能做到的保護____行動。"
-          ]
+          ],
+          wrongUsage: { sentence: "這張普通木頭椅子不需要電池，也能自己發出強大的____照亮房間。", reason: "「能源」是產生電力或動力的資源，普通木椅不會自己發電發光。" }
         }
       ]
     }
@@ -1323,6 +1409,109 @@
       sBox.appendChild(sHead);
       sBox.appendChild(sText);
       card.appendChild(sBox);
+
+      // True/False statement usage mini-game below 例句
+      const jBox = document.createElement("div");
+      jBox.className = "usage-judge-box";
+      let judgeForceRight = Math.random() < 0.5;
+
+      function populateJudgeBox() {
+        jBox.innerHTML = "";
+        const useRight = judgeForceRight || !wordObj.wrongUsage;
+        const altSentences = (wordObj.sentences || []).filter((s) => s !== item.sentence);
+        const rightPool = altSentences.length ? altSentences : wordObj.sentences || [];
+        const rawTpl = useRight
+          ? rightPool[Math.floor(Math.random() * rightPool.length)]
+          : wordObj.wrongUsage.sentence;
+        const fullJudgeSentence = rawTpl.replace(/____/g, wordObj.word);
+
+        const jHead = document.createElement("div");
+        jHead.className = "inline-read-head";
+        const jLabel = document.createElement("span");
+        jLabel.className = "vocab-detail-label";
+        jLabel.textContent = "⚖️ 用法對不對？（判斷練習）";
+        const jTopActions = document.createElement("div");
+        jTopActions.style.display = "flex";
+        jTopActions.style.gap = "0.4rem";
+
+        const jSwapBtn = document.createElement("button");
+        jSwapBtn.type = "button";
+        jSwapBtn.className = "speak-chip-btn";
+        jSwapBtn.textContent = "🔄 換一句";
+        jSwapBtn.addEventListener("click", () => {
+          playTone("tap");
+          judgeForceRight = !judgeForceRight;
+          populateJudgeBox();
+        });
+        jTopActions.appendChild(jSwapBtn);
+        jTopActions.appendChild(createSpeakBtn(fullJudgeSentence, "🗣️ 讀句子", jBox));
+        jHead.appendChild(jLabel);
+        jHead.appendChild(jTopActions);
+        jBox.appendChild(jHead);
+
+        const jSent = document.createElement("div");
+        jSent.className = "usage-judge-sentence";
+        const jParts = rawTpl.split("____");
+        jParts.forEach((part, idx) => {
+          jSent.append(part);
+          if (idx < jParts.length - 1) {
+            const hl = document.createElement("strong");
+            hl.style.color = "#7c3aed";
+            hl.textContent = wordObj.word;
+            jSent.append(hl);
+          }
+        });
+        jBox.appendChild(jSent);
+
+        const jActions = document.createElement("div");
+        jActions.className = "usage-judge-actions";
+        const jFeedback = document.createElement("div");
+        jFeedback.className = "usage-judge-feedback";
+        jFeedback.hidden = true;
+
+        let jSolved = false;
+        [
+          { label: "⭕ 用法正確", isRightChoice: true },
+          { label: "❌ 用法錯誤", isRightChoice: false }
+        ].forEach((choice) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tf-btn";
+          btn.textContent = choice.label;
+          btn.addEventListener("click", () => {
+            if (jSolved) return;
+            const correct = choice.isRightChoice === useRight;
+            if (correct) {
+              jSolved = true;
+              playTone("correct");
+              btn.classList.add("is-correct");
+              jFeedback.hidden = false;
+              jFeedback.className = "usage-judge-feedback ok";
+              jFeedback.textContent = useRight
+                ? `🎉 判斷正確！這句正確使用了「${wordObj.word}」（${wordObj.en}）。`
+                : `🎉 眼力好勁！這句用錯了！${wordObj.wrongUsage.reason}`;
+              markMastered(item, "cards");
+              statusEl.textContent = "✅ 已溫習";
+              statusEl.className = "status-badge mastered";
+            } else {
+              playTone("wrong");
+              btn.classList.add("is-wrong");
+              jFeedback.hidden = false;
+              jFeedback.className = "usage-judge-feedback err";
+              jFeedback.textContent = useRight
+                ? `💡 再睇真啲！其實這句「${wordObj.word}」（${wordObj.meaning}）用得啱喔！`
+                : `💡 唔啱喔！${wordObj.wrongUsage.reason}`;
+            }
+          });
+          jActions.appendChild(wrapChoiceRow(btn, choice.label));
+        });
+
+        jBox.appendChild(jActions);
+        jBox.appendChild(jFeedback);
+      }
+
+      populateJudgeBox();
+      card.appendChild(jBox);
 
       const actions = document.createElement("div");
       actions.className = "card-master-actions";
