@@ -163,6 +163,27 @@
   padding: 0.15rem 0.55rem;
 }
 
+.vocab-mandarin-pinyin {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #9a3412;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  padding: 0.15rem 0.55rem;
+}
+
+.speak-chip-btn.mandarin-btn {
+  background: #fff7ed;
+  border-color: #fdba74;
+  color: #c2410c;
+}
+
+.speak-chip-btn.mandarin-btn:hover:not(:disabled) {
+  background: #ffedd5;
+  border-color: #f97316;
+}
+
 .vocab-en-badge {
   display: inline-flex;
   align-items: center;
