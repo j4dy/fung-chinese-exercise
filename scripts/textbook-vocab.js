@@ -26,8 +26,8 @@
       desc: "睇下生詞意思，選出最能代表呢個詞語嘅圖示！"
     },
     dragmatch: {
-      heading: "🧲 第六關：圖詞拖放配對",
-      desc: "把上方生詞卡拖放到對應的圖示格仔（亦可以點一下生詞再點圖示格）！"
+      heading: "🧲 第六關：圖詞拖放配對（全課總複習）",
+      desc: "從全部 6 課（105 詞）隨機抽選 5 個生詞，拖放到對應的圖示格仔（亦可以點選放入）！"
     }
   };
 
@@ -1240,7 +1240,7 @@
 
   function getBasePool() {
     let pool =
-      (state.mode === "challenge" || state.mode === "dragmatch") && state.challengeAllChapters
+      state.mode === "dragmatch" || (state.mode === "challenge" && state.challengeAllChapters)
         ? ALL_WORDS
         : getCurrentChapter().words.map((w) => ({
             ...w,
@@ -1553,7 +1553,7 @@
     // Show/hide dynamic controls
     const scopeBtn = document.getElementById("tv-scope-btn");
     const rerollBtn = document.getElementById("tv-reroll-btn");
-    scopeBtn.hidden = state.mode !== "challenge" && state.mode !== "dragmatch";
+    scopeBtn.hidden = state.mode !== "challenge";
     rerollBtn.hidden = state.mode === "cards";
 
     if (!state.deck.length) buildDeck();
