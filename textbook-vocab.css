@@ -360,3 +360,55 @@
   border: 1.5px solid #fca5a5;
   color: #7f1d1d;
 }
+
+/* Flashcard Icon & Icon Matching Subgame */
+.vocab-word-icon {
+  font-size: 2.35rem;
+  line-height: 1;
+  background: #ffffff;
+  border: 2px solid #fde68a;
+  border-radius: 14px;
+  padding: 0.35rem 0.55rem;
+  display: inline-grid;
+  place-items: center;
+}
+
+.icon-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+}
+
+.icon-choice-btn {
+  min-height: 88px;
+  padding: 0.75rem 1rem;
+  border-radius: 16px;
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.icon-choice-btn:hover:not(:disabled) {
+  border-color: var(--teal);
+  background: #f0fdfa;
+}
+
+.icon-choice-btn.is-correct {
+  background: var(--green-soft);
+  border-color: var(--green);
+}
+
+.icon-choice-btn.is-wrong {
+  background: var(--red-soft);
+  border-color: var(--red);
+}
+
+.icon-choice-emoji {
+  font-size: 2.6rem;
+  line-height: 1;
+}
