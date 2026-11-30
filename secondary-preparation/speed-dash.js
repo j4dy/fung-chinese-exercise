@@ -26,7 +26,8 @@
     speedBarTimer: null,
     blitzTimer: null,
     blitzSecondsLeft: 60,
-    audioCtx: null
+    audioCtx: null,
+    traditionalChinese: false
   };
 
   // DOM
@@ -46,6 +47,7 @@
   const streakPill = document.getElementById('streak-pill');
   const hudTimerPill = document.getElementById('hud-timer-pill');
   const hudTimer = document.getElementById('hud-timer');
+  const zhToggleBtn = document.getElementById('zh-toggle-btn');
   const exitGameBtn = document.getElementById('exit-game-btn');
   const speedBarFill = document.getElementById('speed-bar-fill');
 
@@ -102,6 +104,13 @@
       bankCache[level] = { english: FALLBACK_ENGLISH, science: [], chinese: [] };
     }
     return bankCache[level];
+  }
+
+  function fmtZh(text) {
+    if (state.mode === 'chinese' && state.traditionalChinese && window.SPERS_ZH) {
+      return window.SPERS_ZH.toTraditional(text);
+    }
+    return text;
   }
 
   function speakMandarin(text) {
@@ -233,6 +242,11 @@
       chinese: '10-Round Chinese Dash'
     };
     hudTitle.textContent = titles[mode];
+    if (zhToggleBtn) {
+      zhToggleBtn.hidden = mode !== 'chinese';
+      zhToggleBtn.setAttribute('aria-pressed', String(state.traditionalChinese));
+      zhToggleBtn.textContent = state.traditionalChinese ? '简体中文' : '繁體中文';
+    }
     updateHud();
 
     startScreen.hidden = true;
@@ -295,9 +309,9 @@
     state.qStartTime = Date.now();
     const q = state.questions[state.idx];
 
-    hudTopic.textContent = q.topic;
+    hudTopic.textContent = fmtZh(q.topic);
     updateHud();
-    questionText.textContent = q.q;
+    questionText.textContent = fmtZh(q.q);
     const oldSpeak = document.getElementById('dash-speak-btn');
     if (oldSpeak) oldSpeak.remove();
     if (q.isChinese) {
@@ -305,7 +319,7 @@
       speakBtn.type = 'button';
       speakBtn.id = 'dash-speak-btn';
       speakBtn.className = 'speak-btn';
-      speakBtn.innerHTML = '<span aria-hidden="true">🔊</span> 朗读题目';
+      speakBtn.innerHTML = `<span aria-hidden="true">🔊</span> ${fmtZh('朗读题目')}`;
       speakBtn.addEventListener('click', () => speakMandarin(q.q.replace(/（\s*）/g, '什么')));
       questionText.insertAdjacentElement('afterend', speakBtn);
     }
@@ -318,7 +332,7 @@
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'ans-btn';
-      btn.innerHTML = `<span class="ans-letter">${letters[i]}</span><span>${opt}</span>`;
+      btn.innerHTML = `<span class="ans-letter">${letters[i]}</span><span>${fmtZh(opt)}</span>`;
       btn.addEventListener('click', () => handleAnswer(i, btn));
       answerGrid.appendChild(btn);
     });
@@ -374,7 +388,7 @@
       playTone('wrong');
       instantFeedback.hidden = false;
       instantFeedback.className = 'instant-feedback is-incorrect';
-      instantFeedback.textContent = `✕ Not quite — ${q.exp}`;
+      instantFeedback.textContent = `✕ Not quite — ${fmtZh(q.exp)}`;
     }
 
     updateHud();
@@ -427,7 +441,7 @@
       state.mistakes.forEach((m) => {
         const div = document.createElement('div');
         div.className = 'mistake-item';
-        div.innerHTML = `<div><strong>${m.q}</strong></div><div>You chose: ${m.yours} • Correct: <strong>${m.correct}</strong></div><div>${m.exp}</div>`;
+        div.innerHTML = `<div><strong>${fmtZh(m.q)}</strong></div><div>You chose: ${fmtZh(m.yours)} • Correct: <strong>${fmtZh(m.correct)}</strong></div><div>${fmtZh(m.exp)}</div>`;
         mistakeList.appendChild(div);
       });
     } else {
@@ -450,6 +464,26 @@
     soundIcon.textContent = state.soundOn ? '🔊' : '🔇';
     soundLabel.textContent = state.soundOn ? 'Sound On' : 'Sound Off';
   });
+
+  if (zhToggleBtn) {
+    zhToggleBtn.addEventListener('click', () => {
+      state.traditionalChinese = !state.traditionalChinese;
+      zhToggleBtn.setAttribute('aria-pressed', String(state.traditionalChinese));
+      zhToggleBtn.textContent = state.traditionalChinese ? '简体中文' : '繁體中文';
+      const q = state.questions[state.idx];
+      if (!q) return;
+      hudTopic.textContent = fmtZh(q.topic);
+      questionText.textContent = fmtZh(q.q);
+      const speakBtn = document.getElementById('dash-speak-btn');
+      if (speakBtn) {
+        speakBtn.innerHTML = `<span aria-hidden="true">🔊</span> ${fmtZh('朗读题目')}`;
+      }
+      const optSpans = answerGrid.querySelectorAll('.ans-btn span:last-child');
+      q.opts.forEach((opt, i) => {
+        if (optSpans[i]) optSpans[i].textContent = fmtZh(opt);
+      });
+    });
+  }
 
   exitGameBtn.addEventListener('click', () => {
     clearTimers();

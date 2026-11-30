@@ -920,7 +920,8 @@
     secondsLeft: 0,
     totalSeconds: 0,
     timerId: null,
-    finished: false
+    finished: false,
+    traditionalChinese: false
   };
 
   // Elements
@@ -936,6 +937,7 @@
   const timerDisplay = document.getElementById('timer-display');
   const progressText = document.getElementById('progress-text');
   const progressFill = document.getElementById('progress-fill');
+  const zhToggleBtn = document.getElementById('zh-toggle-btn');
   const quitBtn = document.getElementById('quit-btn');
 
   const quizBody = document.querySelector('.quiz-body');
@@ -968,6 +970,13 @@
   const retryWrongBtn = document.getElementById('retry-wrong-btn');
   const showAllReviewBtn = document.getElementById('show-all-review-btn');
   const liveAnnouncer = document.getElementById('live-announcer');
+
+  function fmtZh(text) {
+    if (state.paper === 'chinese' && state.traditionalChinese && window.SPERS_ZH) {
+      return window.SPERS_ZH.toTraditional(text);
+    }
+    return text;
+  }
 
   function announce(msg) {
     liveAnnouncer.textContent = '';
@@ -1015,6 +1024,11 @@
 
     quizPaperTitle.textContent = titles[paper] || titles.english;
     quizModeBadge.textContent = mode === 'exam' ? 'Exam Mode (Timed)' : 'Practice Mode';
+    if (zhToggleBtn) {
+      zhToggleBtn.hidden = paper !== 'chinese';
+      zhToggleBtn.setAttribute('aria-pressed', String(state.traditionalChinese));
+      zhToggleBtn.textContent = state.traditionalChinese ? '简体中文' : '繁體中文';
+    }
 
     if (mode === 'exam') {
       timerPill.hidden = false;
@@ -1068,10 +1082,11 @@
 
     passagePanel.hidden = false;
     quizBody.classList.add('has-passage');
-    passageTitle.textContent = q.passage.title;
+    passageTitle.textContent = fmtZh(q.passage.title);
     passageContent.innerHTML = '';
 
-    q.passage.paragraphs.forEach((text) => {
+    q.passage.paragraphs.forEach((rawText) => {
+      const text = fmtZh(rawText);
       const p = document.createElement('p');
       if (q.blankNumber) {
         const parts = text.split(/(\(\d+\) ______)/g);
@@ -1101,13 +1116,13 @@
     const selected = state.answers[idx];
     const isChecked = state.mode === 'practice' && state.checked[idx];
 
-    quizSectionBadge.textContent = q.section;
+    quizSectionBadge.textContent = fmtZh(q.section);
     progressText.textContent = `Question ${idx + 1} of ${total}`;
     progressFill.style.inlineSize = `${((idx + 1) / total) * 100}%`;
 
     renderPassage(q);
 
-    questionLegend.textContent = `Q${idx + 1}. ${q.prompt}`;
+    questionLegend.textContent = `Q${idx + 1}. ${fmtZh(q.prompt)}`;
     optionsContainer.innerHTML = '';
 
     const letters = ['A', 'B', 'C', 'D'];
@@ -1143,7 +1158,7 @@
 
       const label = document.createElement('label');
       label.htmlFor = inputId;
-      label.textContent = `(${letters[optIdx]}) ${optText}`;
+      label.textContent = `(${letters[optIdx]}) ${fmtZh(optText)}`;
 
       item.appendChild(input);
       item.appendChild(label);
@@ -1155,7 +1170,7 @@
       const correct = selected === q.answer;
       practiceFeedback.hidden = false;
       practiceFeedback.className = `feedback-box ${correct ? 'is-correct' : 'is-incorrect'}`;
-      practiceFeedback.textContent = `${correct ? '✓ Correct! ' : `✕ Incorrect (Answer: ${letters[q.answer]}). `}${q.explanation}`;
+      practiceFeedback.textContent = `${correct ? '✓ Correct! ' : `✕ Incorrect (Answer: ${letters[q.answer]}). `}${fmtZh(q.explanation)}`;
     } else {
       practiceFeedback.hidden = true;
       practiceFeedback.textContent = '';
@@ -1240,21 +1255,21 @@
 
       const meta = document.createElement('div');
       meta.className = 'review-meta';
-      meta.innerHTML = `<span>Q${i + 1} • ${q.section}</span><span class="review-status ${isCorrect ? 'correct' : 'incorrect'}">${isCorrect ? '✓ Correct' : '✕ Incorrect'}</span>`;
+      meta.innerHTML = `<span>Q${i + 1} • ${fmtZh(q.section)}</span><span class="review-status ${isCorrect ? 'correct' : 'incorrect'}">${isCorrect ? '✓ Correct' : '✕ Incorrect'}</span>`;
 
       const qText = document.createElement('p');
       qText.className = 'review-q';
-      qText.textContent = q.prompt;
+      qText.textContent = fmtZh(q.prompt);
 
       const ansText = document.createElement('p');
       ansText.className = 'review-answers';
-      const userLabel = userAns !== null ? `(${letters[userAns]}) ${q.options[userAns]}` : 'Not answered';
-      const corrLabel = `(${letters[q.answer]}) ${q.options[q.answer]}`;
+      const userLabel = userAns !== null ? `(${letters[userAns]}) ${fmtZh(q.options[userAns])}` : 'Not answered';
+      const corrLabel = `(${letters[q.answer]}) ${fmtZh(q.options[q.answer])}`;
       ansText.innerHTML = `<strong>Your answer:</strong> ${userLabel} &nbsp;|&nbsp; <strong>Correct answer:</strong> ${corrLabel}`;
 
       const expText = document.createElement('p');
       expText.className = 'review-exp';
-      expText.textContent = `Explanation: ${q.explanation}`;
+      expText.textContent = `Explanation: ${fmtZh(q.explanation)}`;
 
       item.appendChild(meta);
       item.appendChild(qText);
@@ -1351,6 +1366,15 @@
     e.preventDefault();
     finishTest(false);
   });
+
+  if (zhToggleBtn) {
+    zhToggleBtn.addEventListener('click', () => {
+      state.traditionalChinese = !state.traditionalChinese;
+      zhToggleBtn.setAttribute('aria-pressed', String(state.traditionalChinese));
+      zhToggleBtn.textContent = state.traditionalChinese ? '简体中文' : '繁體中文';
+      renderQuestion();
+    });
+  }
 
   quitBtn.addEventListener('click', () => {
     stopTimer();

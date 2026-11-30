@@ -281,6 +281,286 @@
       "opts": ["biased", "impartial", "stubborn", "impatient"],
       "ans": 1,
       "exp": "\"Impartial\" means fair and not favouring either side."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Hardly had the referee blown the whistle ______ the crowd erupted into cheers.",
+      "opts": ["than", "when", "that", "after"],
+      "ans": 1,
+      "exp": "The fixed correlative pair is \"Hardly ... when ...\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Each of the contestants ______ given a certificate of participation at the end of the contest.",
+      "opts": ["were", "was", "are", "have been"],
+      "ans": 1,
+      "exp": "\"Each\" is singular, so it takes the singular verb \"was\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "If I ______ you, I would check my answers twice before handing in the paper.",
+      "opts": ["am", "was", "were", "had been"],
+      "ans": 2,
+      "exp": "Hypothetical advice uses the subjunctive \"If I were you...\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The teacher congratulated Wei Jie ______ winning first prize in the Science Olympiad.",
+      "opts": ["for", "on", "at", "with"],
+      "ans": 1,
+      "exp": "The correct preposition is \"congratulate someone on\" doing something."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Seldom ______ such a breathtaking sunset over Marina Bay.",
+      "opts": ["I have seen", "have I seen", "I saw", "did I saw"],
+      "ans": 1,
+      "exp": "\"Seldom\" at the start of a sentence requires inversion: \"Seldom have I seen...\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Neither the boys nor their coach ______ aware that the match had been postponed.",
+      "opts": ["were", "was", "are", "have been"],
+      "ans": 1,
+      "exp": "With \"neither... nor...\", the verb agrees with the nearer subject (\"their coach\", singular) → \"was\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "My uncle, ______ lives in Macau, is flying to Singapore next month.",
+      "opts": ["which", "who", "whom", "whose"],
+      "ans": 1,
+      "exp": "\"Who\" is the subject relative pronoun for people."
+    },
+    {
+      "topic": "Grammar",
+      "q": "She has been practising the piano ______ she was six years old.",
+      "opts": ["for", "since", "during", "from"],
+      "ans": 1,
+      "exp": "\"Since\" is used with a starting point in time."
+    },
+    {
+      "topic": "Grammar",
+      "q": "There isn't ______ milk left in the carton; we need to buy more.",
+      "opts": ["many", "much", "a few", "several"],
+      "ans": 1,
+      "exp": "\"Milk\" is uncountable, so \"much\" is used in negative sentences."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The pupils were told to hand ______ their project reports by Friday.",
+      "opts": ["in", "on", "at", "off"],
+      "ans": 0,
+      "exp": "\"Hand in\" means to submit work."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Walk quietly past the baby’s room ______ you wake him up.",
+      "opts": ["so that", "lest", "unless", "although"],
+      "ans": 1,
+      "exp": "\"Lest\" means \"for fear that / in order to avoid\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The news about the school holiday ______ everyone in the hall.",
+      "opts": ["delight", "delights", "were delighting", "have delighted"],
+      "ans": 1,
+      "exp": "\"News\" is an uncountable singular noun, so it takes \"delights\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "He ran ______ fast that nobody could catch up with him.",
+      "opts": ["very", "too", "so", "such"],
+      "ans": 2,
+      "exp": "The structure is \"so + adverb + that\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "______ it was raining heavily, the scouts continued setting up their tents.",
+      "opts": ["Despite", "In spite of", "Although", "Because"],
+      "ans": 2,
+      "exp": "\"Although\" introduces a full clause (subject + verb) showing contrast."
+    },
+    {
+      "topic": "Grammar",
+      "q": "You must apologise ______ your sister for breaking her ruler.",
+      "opts": ["for", "to", "at", "with"],
+      "ans": 1,
+      "exp": "We \"apologise to\" a person \"for\" an action."
+    },
+    {
+      "topic": "Grammar",
+      "q": "By next year, my cousin ______ in primary school for six years.",
+      "opts": ["will study", "will have studied", "studied", "has studied"],
+      "ans": 1,
+      "exp": "\"By next year\" + duration points to the future perfect: \"will have studied\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "I would rather stay at home ______ go out in this scorching heat.",
+      "opts": ["to", "than", "from", "over"],
+      "ans": 1,
+      "exp": "The structure is \"would rather A than B\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The police ______ investigating the burglary at the jewellery shop.",
+      "opts": ["is", "are", "was", "has been"],
+      "ans": 1,
+      "exp": "\"The police\" is a plural noun and always takes a plural verb (\"are\")."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Please help ______ to the sandwiches on the tray.",
+      "opts": ["you", "yourself", "your", "yours"],
+      "ans": 1,
+      "exp": "\"Help yourself\" uses the reflexive pronoun \"yourself\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Little ______ know that a surprise birthday party was waiting for him.",
+      "opts": ["he did", "did he", "he does", "was he"],
+      "ans": 1,
+      "exp": "\"Little\" at the start of a sentence triggers inversion: \"Little did he know...\"."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The firefighter’s ______ rescue of the trapped kitten earned praise from the whole neighbourhood.",
+      "opts": ["cowardly", "heroic", "selfish", "careless"],
+      "ans": 1,
+      "exp": "\"Heroic\" means very brave and admirable."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "To prevent food poisoning, raw meat and cooked food should be stored ______.",
+      "opts": ["together", "separately", "carelessly", "permanently"],
+      "ans": 1,
+      "exp": "\"Separately\" means apart from each other."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The student gave a ______ excuse for being late, so the teacher did not believe him.",
+      "opts": ["convincing", "flimsy", "sincere", "valid"],
+      "ans": 1,
+      "exp": "A \"flimsy\" excuse is weak and hard to believe."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "After the heavy downpour, the dry riverbeds were ______ with rushing water.",
+      "opts": ["overflowing", "shrinking", "starving", "freezing"],
+      "ans": 0,
+      "exp": "\"Overflowing\" means filled beyond capacity."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Grandfather’s eyesight has ______ over the years, so he now needs thicker glasses.",
+      "opts": ["improved", "deteriorated", "brightened", "strengthened"],
+      "ans": 1,
+      "exp": "\"Deteriorated\" means become worse."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The instructions on the medicine bottle are ______; even a young child can understand them.",
+      "opts": ["straightforward", "complicated", "puzzling", "vague"],
+      "ans": 0,
+      "exp": "\"Straightforward\" means simple and easy to understand."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The tourists were ______ by the colourful light show at Gardens by the Bay.",
+      "opts": ["bored", "captivated", "annoyed", "frightened"],
+      "ans": 1,
+      "exp": "\"Captivated\" means charmed and fascinated."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Because of the ______ traffic jam on the expressway, we arrived twenty minutes late.",
+      "opts": ["smooth", "massive", "brief", "empty"],
+      "ans": 1,
+      "exp": "\"Massive\" describes a huge traffic jam."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "It is ______ to check both ways before crossing the road, even at a zebra crossing.",
+      "opts": ["reckless", "prudent", "foolish", "dangerous"],
+      "ans": 1,
+      "exp": "\"Prudent\" means wise and careful."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The fragile glass vase was ______ wrapped in bubble wrap before being packed into the box.",
+      "opts": ["roughly", "meticulously", "hastily", "loosely"],
+      "ans": 1,
+      "exp": "\"Meticulously\" means very carefully with attention to detail."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "When the power returned, the cheer from the crowd was ______.",
+      "opts": ["spontaneous", "silent", "reluctant", "delayed"],
+      "ans": 0,
+      "exp": "\"Spontaneous\" means happening naturally and immediately without planning."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The naughty boy tried to ______ the blame onto his younger brother.",
+      "opts": ["accept", "shift", "share", "admit"],
+      "ans": 1,
+      "exp": "\"Shift the blame\" means to transfer responsibility onto someone else."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Her ______ nature makes her popular; she is always ready to lend a helping hand.",
+      "opts": ["stingy", "generous", "grumpy", "arrogant"],
+      "ans": 1,
+      "exp": "\"Generous\" means willing to give and help others."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The ancient temple has been ______ so that visitors can see how it looked centuries ago.",
+      "opts": ["demolished", "restored", "abandoned", "neglected"],
+      "ans": 1,
+      "exp": "\"Restored\" means repaired and brought back to its original condition."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "A sudden ______ of wind blew the papers off the teacher’s desk.",
+      "opts": ["gust", "drop", "spark", "crumb"],
+      "ans": 0,
+      "exp": "A \"gust of wind\" is a sudden, strong rush of wind."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "He felt ______ after realising he had hurt his best friend’s feelings.",
+      "opts": ["remorseful", "triumphant", "jealous", "amused"],
+      "ans": 0,
+      "exp": "\"Remorseful\" means feeling deep regret or guilt."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The science experiment yielded ______ results, confirming our hypothesis.",
+      "opts": ["conclusive", "doubtful", "inaccurate", "meaningless"],
+      "ans": 0,
+      "exp": "\"Conclusive\" means decisive and proving something clearly."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Wearing a helmet when cycling is ______ in many countries to protect riders from head injuries.",
+      "opts": ["forbidden", "mandatory", "unnecessary", "rare"],
+      "ans": 1,
+      "exp": "\"Mandatory\" means required by rule or law."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The twin brothers look identical, yet their personalities are ______ different.",
+      "opts": ["strikingly", "slightly", "barely", "scarcely"],
+      "ans": 0,
+      "exp": "\"Strikinly different\" means noticeably and dramatically different."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Although the mountain climb was ______, the view from the summit made every step worthwhile.",
+      "opts": ["effortless", "arduous", "mundane", "pleasant"],
+      "ans": 1,
+      "exp": "\"Arduous\" means very difficult and tiring."
     }
   ],
   "science": [

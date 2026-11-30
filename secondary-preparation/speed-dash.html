@@ -46,7 +46,7 @@
       <div class="level-bar">
         <label for="level-select">Question Bank Level:</label>
         <select id="level-select" name="level">
-          <option value="sec1-entry">Sec 1 Entry (P6 / PSLE • 30 Math Templates + 40 English)</option>
+          <option value="sec1-entry">Sec 1 Entry (P6 / PSLE • 30 Math Templates + 80 English + 20 Sci + 20 Chi)</option>
         </select>
       </div>
 
@@ -96,6 +96,7 @@
           <span class="pill pill-topic" id="hud-topic">Math</span>
         </div>
         <div class="hud-stats">
+          <button type="button" id="zh-toggle-btn" class="ghost-btn" hidden aria-pressed="false">繁體中文</button>
           <div class="stat-pill" aria-label="Score">
             <span aria-hidden="true">⭐</span>
             <strong id="hud-score">0</strong> pts
@@ -165,6 +166,7 @@
     </section>
   </main>
 
+  <script src="zh-convert.js"></script>
   <script src="math-generators.js"></script>
   <script src="speed-dash.js"></script>
 </body>
