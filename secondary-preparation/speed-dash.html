@@ -41,7 +41,14 @@
     <!-- Start / Mode Select -->
     <section id="start-screen" class="card start-card" aria-labelledby="start-heading">
       <h2 id="start-heading">Pick a 2-Minute Challenge!</h2>
-      <p class="lead">Short rounds, instant feedback, and combo streaks—built to test your speed and accuracy without boring long pages.</p>
+      <p class="lead">Short rounds, instant feedback, and combo streaks—with fresh numbers and shuffled choices every round.</p>
+
+      <div class="level-bar">
+        <label for="level-select">Question Bank Level:</label>
+        <select id="level-select" name="level">
+          <option value="sec1-entry">Sec 1 Entry (P6 / PSLE • 30 Math Templates + 40 English)</option>
+        </select>
+      </div>
 
       <div class="mode-grid">
         <button type="button" class="mode-card" data-mode="sprint">
@@ -144,6 +151,7 @@
     </section>
   </main>
 
+  <script src="math-generators.js"></script>
   <script src="speed-dash.js"></script>
 </body>
 </html>

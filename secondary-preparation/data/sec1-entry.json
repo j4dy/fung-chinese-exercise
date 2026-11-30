@@ -1,0 +1,286 @@
+{
+  "level": "sec1-entry",
+  "label": "Sec 1 Entry (P6 / PSLE)",
+  "english": [
+    {
+      "topic": "Grammar",
+      "q": "Every pupil in the two classes ______ required to bring a water bottle for the excursion.",
+      "opts": ["is", "are", "were", "have been"],
+      "ans": 0,
+      "exp": "\"Every pupil\" is singular, so it takes the singular verb \"is\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "No sooner had the bell rung ______ the students lined up neatly outside the hall.",
+      "opts": ["when", "than", "then", "that"],
+      "ans": 1,
+      "exp": "The fixed correlative pair is \"No sooner ... than ...\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The box of old photographs ______ tucked away at the back of the cupboard for years.",
+      "opts": ["were", "was", "are", "have been"],
+      "ans": 1,
+      "exp": "The head noun is \"The box\" (singular), so \"was\" is correct."
+    },
+    {
+      "topic": "Grammar",
+      "q": "My brother prefers cycling along East Coast Park ______ playing video games indoors.",
+      "opts": ["than", "over", "to", "against"],
+      "ans": 2,
+      "exp": "\"Prefer A to B\" is the correct preposition structure."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Between you and ______, I think the blue poster looks much clearer.",
+      "opts": ["I", "me", "my", "myself"],
+      "ans": 1,
+      "exp": "After a preposition (\"between\"), use the object pronoun \"me\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Scarcely ______ home when a sudden downpour drenched the street.",
+      "opts": ["had we arrived", "we had arrived", "did we arrived", "we arrived"],
+      "ans": 0,
+      "exp": "Negative adverbs like \"Scarcely\" at the start of a sentence require inversion: \"had we arrived\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The coach made the team ______ an extra two laps around the track.",
+      "opts": ["ran", "running", "run", "to run"],
+      "ans": 2,
+      "exp": "Causative \"make + object\" takes a bare infinitive (\"run\")."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Either the captain or the vice-captains ______ responsible for collecting the jerseys.",
+      "opts": ["is", "are", "was", "has been"],
+      "ans": 1,
+      "exp": "With \"either ... or ...\", the verb agrees with the nearer subject (\"vice-captains\", plural) → \"are\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "By the time we reached the cinema, the movie ______ for ten minutes.",
+      "opts": ["started", "has started", "had already started", "was starting"],
+      "ans": 2,
+      "exp": "An action completed before another past action uses the past perfect: \"had already started\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Let’s revise the science notes together this evening, ______?",
+      "opts": ["will we", "shall we", "don't we", "aren't we"],
+      "ans": 1,
+      "exp": "Suggestions starting with \"Let's\" take the question tag \"shall we?\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "There is ______ sugar left in the jar, so we can still bake the cake.",
+      "opts": ["few", "a few", "little", "a little"],
+      "ans": 3,
+      "exp": "\"Sugar\" is uncountable; \"a little\" means enough/some (positive), whereas \"little\" means almost none."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Not only ______ the 100-metre sprint, but he also broke the school record.",
+      "opts": ["he won", "did he win", "won he", "he did win"],
+      "ans": 1,
+      "exp": "\"Not only\" at the beginning of a sentence requires auxiliary inversion: \"did he win\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "I am looking forward to ______ my cousins during the December holidays.",
+      "opts": ["meet", "met", "meeting", "have met"],
+      "ans": 2,
+      "exp": "\"Look forward to\" uses \"to\" as a preposition, so it is followed by a gerund (\"meeting\")."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The stray kitten, as well as its two siblings, ______ adopted by a kind family.",
+      "opts": ["were", "was", "are", "have been"],
+      "ans": 1,
+      "exp": "\"As well as...\" does not change the singular subject \"The stray kitten\" → \"was\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "She spoke so softly ______ nobody at the back of the room could hear her.",
+      "opts": ["which", "that", "as", "until"],
+      "ans": 1,
+      "exp": "The correlative structure is \"so + adverb + that\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "Had you checked the timetable carefully, you ______ the wrong textbook.",
+      "opts": ["would not bring", "will not bring", "would not have brought", "did not bring"],
+      "ans": 2,
+      "exp": "Inverted third conditional (\"Had you checked...\") pairs with \"would not have + past participle\"."
+    },
+    {
+      "topic": "Grammar",
+      "q": "All the furniture in the new study room ______ delivered yesterday afternoon.",
+      "opts": ["were", "was", "are", "have been"],
+      "ans": 1,
+      "exp": "\"Furniture\" is an uncountable noun and takes a singular verb (\"was\")."
+    },
+    {
+      "topic": "Grammar",
+      "q": "The hikers continued climbing ______ the thick fog covering the trail.",
+      "opts": ["although", "even though", "despite", "however"],
+      "ans": 2,
+      "exp": "\"Despite\" is a preposition followed by a noun phrase (\"the thick fog...\")."
+    },
+    {
+      "topic": "Grammar",
+      "q": "This is the classmate ______ pencil case was found in the canteen.",
+      "opts": ["who", "whom", "whose", "which"],
+      "ans": 2,
+      "exp": "\"Whose\" shows possession (the classmate's pencil case)."
+    },
+    {
+      "topic": "Grammar",
+      "q": "We must refrain ______ using mobile phones during the assembly.",
+      "opts": ["of", "from", "with", "against"],
+      "ans": 1,
+      "exp": "The correct preposition after \"refrain\" is \"from\"."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The thunderous applause was so ______ that the speaker had to wait before continuing.",
+      "opts": ["feeble", "deafening", "subtle", "gradual"],
+      "ans": 1,
+      "exp": "\"Deafening\" means extremely loud."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Please ______ your empty cans in the recycling bin instead of leaving them on the bench.",
+      "opts": ["scatter", "discard", "hoard", "conceal"],
+      "ans": 1,
+      "exp": "\"Discard\" means to throw away properly."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "After hiking up Bukit Timah Hill in the midday heat, the boys were completely ______.",
+      "opts": ["energetic", "exhausted", "alert", "restless"],
+      "ans": 1,
+      "exp": "\"Exhausted\" means extremely tired."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The detective noticed a ______ clue on the doormat that everyone else had overlooked.",
+      "opts": ["glaring", "crucial", "meaningless", "noisy"],
+      "ans": 1,
+      "exp": "\"Crucial\" means extremely important for solving the case."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Because the storm damaged the power lines, the village experienced a sudden ______.",
+      "opts": ["blackout", "celebration", "harvest", "traffic"],
+      "ans": 0,
+      "exp": "A \"blackout\" is a sudden loss of electrical power."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Instead of panicking during the drill, the class monitor remained ______ and guided everyone out.",
+      "opts": ["frantic", "composed", "clumsy", "timid"],
+      "ans": 1,
+      "exp": "\"Composed\" means calm and in control of oneself."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The artist used ______ colours to make the festival mural stand out from across the street.",
+      "opts": ["dull", "faded", "vibrant", "gloomy"],
+      "ans": 2,
+      "exp": "\"Vibrant\" means bright, striking, and full of energy."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "To avoid any ______, the teacher wrote the submission deadline on the whiteboard.",
+      "opts": ["confusion", "harmony", "confidence", "progress"],
+      "ans": 0,
+      "exp": "Writing the deadline clearly prevents \"confusion\"."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Mei Ling was ______ to admit she had broken the thermometer, even though she knew honesty was best.",
+      "opts": ["eager", "reluctant", "delighted", "proud"],
+      "ans": 1,
+      "exp": "\"Reluctant\" means unwilling or hesitant."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Drinking plenty of water and getting enough sleep are ______ for staying focused in class.",
+      "opts": ["optional", "harmful", "essential", "trivial"],
+      "ans": 2,
+      "exp": "\"Essential\" means absolutely necessary."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The magician’s ______ sleight of hand left the entire audience wondering how the coin vanished.",
+      "opts": ["clumsy", "deft", "sluggish", "obvious"],
+      "ans": 1,
+      "exp": "\"Deft\" means quick, skilful, and neat in movement."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The charity event was a ______ success, raising twice as much money as expected.",
+      "opts": ["resounding", "miserable", "partial", "bare"],
+      "ans": 0,
+      "exp": "\"Resounding success\" is a natural collocation meaning a huge, unmistakable success."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Before signing the permission slip, parents should ______ the safety rules carefully.",
+      "opts": ["ignore", "scrutinise", "sketch", "invent"],
+      "ans": 1,
+      "exp": "\"Scrutinise\" means to examine or read very carefully."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The old bridge was closed because its wooden planks had become ______ and unsafe.",
+      "opts": ["sturdy", "flimsy", "polished", "flexible"],
+      "ans": 1,
+      "exp": "\"Flimsy\" means weak and easily broken."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Although the two plans looked similar at first, there was a ______ difference in cost.",
+      "opts": ["negligible", "substantial", "identical", "invisible"],
+      "ans": 1,
+      "exp": "\"Substantial\" means large or significant, contrasting with \"looked similar at first\"."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The librarian asked the pupils to ______ the books to their proper shelves after reading.",
+      "opts": ["restore", "scatter", "damage", "conceal"],
+      "ans": 0,
+      "exp": "\"Restore\" means to put back in their original place."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "Having lived in three different countries, Amir is ______ at adapting to new environments.",
+      "opts": ["adept", "awkward", "helpless", "unwilling"],
+      "ans": 0,
+      "exp": "\"Adept at\" means very skilled or good at something."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "The principal ______ the students for returning the lost wallet to the general office.",
+      "opts": ["reprimanded", "commended", "suspected", "penalised"],
+      "ans": 1,
+      "exp": "\"Commended\" means praised formally."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "With dark clouds gathering overhead, a heavy thunderstorm seemed ______.",
+      "opts": ["imminent", "unlikely", "distant", "impossible"],
+      "ans": 0,
+      "exp": "\"Imminent\" means about to happen very soon."
+    },
+    {
+      "topic": "Vocabulary",
+      "q": "A true leader must be ______ and listen fairly to both sides of an argument.",
+      "opts": ["biased", "impartial", "stubborn", "impatient"],
+      "ans": 1,
+      "exp": "\"Impartial\" means fair and not favouring either side."
+    }
+  ]
+}

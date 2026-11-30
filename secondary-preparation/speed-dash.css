@@ -147,8 +147,38 @@ body {
 }
 
 .lead {
-  margin: 0 0 1.4rem;
+  margin: 0 0 1.25rem;
   color: var(--ink-muted);
+}
+
+.level-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-block-end: 1.25rem;
+  padding: 0.8rem 1rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.level-bar label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.level-bar select {
+  flex: 1 1 260px;
+  min-block-size: 48px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: max(1rem, 1em);
+  font-weight: 600;
 }
 
 .mode-grid {

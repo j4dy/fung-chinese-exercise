@@ -1,38 +1,15 @@
 (() => {
   'use strict';
 
-  const MATH_POOL = [
-    { topic: 'Mental Math', q: '125 × 8 − 250 = ?', opts: ['650', '750', '850', '950'], ans: 1, exp: '125 × 8 = 1000; 1000 − 250 = 750.' },
-    { topic: 'Mental Math', q: '48 ÷ (6 + 2) × 3 = ?', opts: ['2', '12', '18', '24'], ans: 2, exp: '6 + 2 = 8; 48 ÷ 8 = 6; 6 × 3 = 18.' },
-    { topic: 'Fractions', q: 'What is 3/4 + 1/8?', opts: ['4/12', '5/8', '7/8', '9/8'], ans: 2, exp: '3/4 = 6/8, so 6/8 + 1/8 = 7/8.' },
-    { topic: 'Decimals', q: 'Express 3/5 as a decimal.', opts: ['0.35', '0.5', '0.6', '0.75'], ans: 2, exp: '3 ÷ 5 = 0.6.' },
-    { topic: 'Percentage', q: 'What is 20% of 150?', opts: ['20', '25', '30', '35'], ans: 2, exp: '10% of 150 = 15, so 20% = 30.' },
-    { topic: 'Percentage', q: 'A $60 bag is 25% off. What is the sale price?', opts: ['$40', '$45', '$48', '$50'], ans: 1, exp: '25% of $60 = $15; $60 − $15 = $45.' },
-    { topic: 'Ratio', q: 'Boys : Girls = 2 : 3. If there are 12 boys, how many girls are there?', opts: ['15', '16', '18', '20'], ans: 2, exp: '2 units = 12 → 1 unit = 6 → 3 units = 18.' },
-    { topic: 'Average', q: 'The average of 12, 18, and 24 is:', opts: ['16', '18', '20', '22'], ans: 1, exp: '(12 + 18 + 24) ÷ 3 = 54 ÷ 3 = 18.' },
-    { topic: 'Speed', q: 'A cyclist rides 45 km in 1.5 hours. What is the speed?', opts: ['25 km/h', '30 km/h', '35 km/h', '40 km/h'], ans: 1, exp: '45 ÷ 1.5 = 30 km/h.' },
-    { topic: 'Algebra', q: 'If 3x + 4 = 19, what is x?', opts: ['3', '4', '5', '6'], ans: 2, exp: '3x = 15, so x = 5.' },
-    { topic: 'Geometry', q: 'Two angles on a straight line are 115° and x°. Find x.', opts: ['55°', '65°', '75°', '85°'], ans: 1, exp: '180° − 115° = 65°.' },
-    { topic: 'Geometry', q: 'A square has a perimeter of 36 cm. What is its area?', opts: ['36 cm²', '64 cm²', '81 cm²', '144 cm²'], ans: 2, exp: 'Side = 36 ÷ 4 = 9 cm; Area = 9 × 9 = 81 cm².' },
-    { topic: 'Time', q: 'From 8:40 a.m. to 10:15 a.m. is:', opts: ['1 h 25 min', '1 h 35 min', '1 h 45 min', '2 h 25 min'], ans: 1, exp: '8:40 to 9:40 is 1 h; 9:40 to 10:15 is 35 min.' },
-    { topic: 'Fractions', q: '2/5 of a number is 16. What is the number?', opts: ['32', '36', '40', '48'], ans: 2, exp: '2 units = 16 → 1 unit = 8 → 5 units = 40.' },
-    { topic: 'Pattern', q: 'Next number: 2, 6, 12, 20, 30, ___', opts: ['38', '40', '42', '44'], ans: 2, exp: 'Differences are +4, +6, +8, +10, +12 → 30 + 12 = 42.' }
+  const FALLBACK_ENGLISH = [
+    { topic: 'Grammar', q: 'Every pupil in the two classes ______ required to bring a water bottle.', opts: ['is', 'are', 'were', 'have been'], ans: 0, exp: '"Every pupil" is singular → "is".' },
+    { topic: 'Vocabulary', q: 'The thunderous applause was so ______ that the speaker paused.', opts: ['feeble', 'deafening', 'subtle', 'gradual'], ans: 1, exp: '"Deafening" means extremely loud.' }
   ];
 
-  const ENG_POOL = [
-    { topic: 'Grammar', q: 'Neither Tom nor his friends ______ coming to the party.', opts: ['is', 'are', 'was', 'has'], ans: 1, exp: 'Verb agrees with the nearer plural noun "his friends" → are.' },
-    { topic: 'Grammar', q: 'If I ______ earlier, I would have caught the ferry.', opts: ['left', 'leave', 'had left', 'would leave'], ans: 2, exp: 'Unreal past condition uses "had + past participle" (had left).' },
-    { topic: 'Grammar', q: 'She insisted ______ helping us carry the heavy boxes.', opts: ['in', 'for', 'at', 'on'], ans: 3, exp: 'Correct collocation: "insist on".' },
-    { topic: 'Grammar', q: 'Hardly ______ the gate when it started to pour.', opts: ['had we reached', 'we had reached', 'did we reached', 'we reached'], ans: 0, exp: '"Hardly" at the start requires inversion: "Hardly had we reached...".' },
-    { topic: 'Grammar', q: 'You haven’t finished your science project yet, ______?', opts: ['haven’t you', 'have you', 'did you', 'didn’t you'], ans: 1, exp: 'Negative statement ("haven’t") takes a positive tag ("have you?").' },
-    { topic: 'Vocabulary', q: 'Because the map was ______, the hikers took the wrong trail.', opts: ['precise', 'ambiguous', 'vivid', 'helpful'], ans: 1, exp: '"Ambiguous" means unclear or confusing.' },
-    { topic: 'Vocabulary', q: 'Despite failing twice, Mia remained ______ and tried again.', opts: ['persevering', 'indifferent', 'careless', 'reluctant'], ans: 0, exp: '"Persevering" means continuing despite difficulties.' },
-    { topic: 'Vocabulary', q: 'The thunder was so ______ that the windows rattled.', opts: ['feeble', 'deafening', 'subtle', 'gradual'], ans: 1, exp: '"Deafening" means extremely loud.' },
-    { topic: 'Vocabulary', q: 'Please ______ your litter instead of leaving it on the bench.', opts: ['scatter', 'discard', 'admire', 'hoard'], ans: 1, exp: '"Discard" means to throw away properly.' },
-    { topic: 'Vocabulary', q: 'The crowd was ______ when the home team scored in the final second.', opts: ['elated', 'dismayed', 'bored', 'nervous'], ans: 0, exp: '"Elated" means overjoyed.' }
-  ];
+  const bankCache = {};
 
   const state = {
+    level: 'sec1-entry',
     mode: 'sprint',
     questions: [],
     idx: 0,
@@ -56,6 +33,7 @@
   const startScreen = document.getElementById('start-screen');
   const gameScreen = document.getElementById('game-screen');
   const endScreen = document.getElementById('end-screen');
+  const levelSelect = document.getElementById('level-select');
 
   const soundToggle = document.getElementById('sound-toggle');
   const soundIcon = document.getElementById('sound-icon');
@@ -95,6 +73,43 @@
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
     return copy;
+  }
+
+  function shuffleOptions(item) {
+    const correctText = item.opts[item.ans];
+    const opts = shuffle(item.opts);
+    return {
+      topic: item.topic,
+      q: item.q,
+      opts,
+      ans: opts.indexOf(correctText),
+      exp: item.exp
+    };
+  }
+
+  async function loadEnglishPool(level) {
+    if (bankCache[level]) return bankCache[level];
+    try {
+      const res = await fetch(`data/${level}.json`);
+      if (!res.ok) throw new Error('Failed to load question bank');
+      const data = await res.json();
+      bankCache[level] = Array.isArray(data.english) ? data.english : FALLBACK_ENGLISH;
+    } catch (_) {
+      bankCache[level] = FALLBACK_ENGLISH;
+    }
+    return bankCache[level];
+  }
+
+  function generateMathBatch(level, count) {
+    const gens = (window.SPERS_MATH_GENERATORS && window.SPERS_MATH_GENERATORS[level]) || [];
+    if (gens.length === 0) return [];
+    const shuffledGens = shuffle(gens);
+    const out = [];
+    for (let i = 0; i < count; i += 1) {
+      const gen = shuffledGens[i % shuffledGens.length];
+      out.push(gen());
+    }
+    return out;
   }
 
   function playTone(type) {
@@ -154,26 +169,30 @@
     }
   }
 
-  function buildQuestions(mode) {
-    if (mode === 'sprint') {
-      const m = shuffle(MATH_POOL).slice(0, 5);
-      const e = shuffle(ENG_POOL).slice(0, 5);
-      const mixed = [];
-      for (let i = 0; i < 5; i += 1) {
-        mixed.push(e[i], m[i]);
-      }
-      return mixed;
-    }
+  async function buildQuestions(mode, level) {
     if (mode === 'blitz') {
-      return shuffle(MATH_POOL);
+      return generateMathBatch(level, 30);
     }
-    return shuffle(ENG_POOL);
+    const engPool = await loadEnglishPool(level);
+    if (mode === 'sniper') {
+      return shuffle(engPool).slice(0, 10).map(shuffleOptions);
+    }
+    // sprint: 5 fresh English + 5 fresh dynamic Math
+    const eng = shuffle(engPool).slice(0, 5).map(shuffleOptions);
+    const math = generateMathBatch(level, 5);
+    const mixed = [];
+    for (let i = 0; i < 5; i += 1) {
+      if (eng[i]) mixed.push(eng[i]);
+      if (math[i]) mixed.push(math[i]);
+    }
+    return mixed;
   }
 
-  function startMode(mode) {
+  async function startMode(mode) {
     clearTimers();
+    state.level = levelSelect ? levelSelect.value : 'sec1-entry';
     state.mode = mode;
-    state.questions = buildQuestions(mode);
+    state.questions = await buildQuestions(mode, state.level);
     state.idx = 0;
     state.score = 0;
     state.streak = 0;
@@ -241,7 +260,7 @@
   function renderQuestion() {
     if (state.idx >= state.questions.length) {
       if (state.mode === 'blitz' && state.blitzSecondsLeft > 0) {
-        state.questions = state.questions.concat(shuffle(MATH_POOL));
+        state.questions = state.questions.concat(generateMathBatch(state.level, 15));
       } else {
         finishGame();
         return;
