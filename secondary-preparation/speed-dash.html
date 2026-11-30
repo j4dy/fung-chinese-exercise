@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPERS Speed Dash! | Quick Ability Game</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-12WX6N0ECN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-12WX6N0ECN');
+  </script>
+  <link rel="stylesheet" href="speed-dash.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="dash-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">⚡</span>
+        <div>
+          <h1>SPERS Speed Dash!</h1>
+          <p class="subtitle">Quick, Bite-Sized Ability Game • English &amp; No-Calculator Math</p>
+        </div>
+      </div>
+      <nav aria-label="Navigation" class="top-nav">
+        <button type="button" id="sound-toggle" class="icon-btn" aria-pressed="true">
+          <span id="sound-icon" aria-hidden="true">🔊</span>
+          <span id="sound-label">Sound On</span>
+        </button>
+        <a href="index.html" class="nav-link">Full Mock Test</a>
+        <a href="../index.html" class="nav-link">← Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="dash-main" tabindex="-1">
+    <!-- Start / Mode Select -->
+    <section id="start-screen" class="card start-card" aria-labelledby="start-heading">
+      <h2 id="start-heading">Pick a 2-Minute Challenge!</h2>
+      <p class="lead">Short rounds, instant feedback, and combo streaks—built to test your speed and accuracy without boring long pages.</p>
+
+      <div class="mode-grid">
+        <button type="button" class="mode-card" data-mode="sprint">
+          <span class="mode-icon" aria-hidden="true">🚀</span>
+          <span class="mode-title">10-Question Mixed Sprint</span>
+          <span class="mode-desc">5 English + 5 Mental Math. ~3 mins. Great for a quick all-round level check!</span>
+          <span class="mode-tag">Recommended</span>
+        </button>
+
+        <button type="button" class="mode-card" data-mode="blitz">
+          <span class="mode-icon" aria-hidden="true">🔥</span>
+          <span class="mode-title">60-Second Math Blitz</span>
+          <span class="mode-desc">How many no-calculator SPERS Math questions can you nail in 60 seconds?</span>
+          <span class="mode-tag tag-math">Speed Test</span>
+        </button>
+
+        <button type="button" class="mode-card" data-mode="sniper">
+          <span class="mode-icon" aria-hidden="true">🎯</span>
+          <span class="mode-title">10-Round Word Sniper</span>
+          <span class="mode-desc">Fast Grammar &amp; Vocabulary sharp-shooting. One crisp sentence at a time.</span>
+          <span class="mode-tag tag-eng">English</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Game Screen -->
+    <section id="game-screen" class="game-layout" hidden aria-labelledby="game-mode-title">
+      <div class="card hud-bar">
+        <div class="hud-left">
+          <h2 id="game-mode-title" class="hud-title">Mixed Sprint</h2>
+          <span class="pill pill-topic" id="hud-topic">Math</span>
+        </div>
+        <div class="hud-stats">
+          <div class="stat-pill" aria-label="Score">
+            <span aria-hidden="true">⭐</span>
+            <strong id="hud-score">0</strong> pts
+          </div>
+          <div class="stat-pill streak-pill" id="streak-pill" aria-label="Combo streak">
+            <span aria-hidden="true">🔥</span>
+            <strong id="hud-streak">0</strong>x
+          </div>
+          <div class="stat-pill timer-pill" id="hud-timer-pill" aria-label="Timer">
+            <span aria-hidden="true">⏱️</span>
+            <strong id="hud-timer">1/10</strong>
+          </div>
+          <button type="button" id="exit-game-btn" class="ghost-btn">Quit</button>
+        </div>
+      </div>
+
+      <!-- Speed Bonus Bar -->
+      <div class="speed-bar-wrap" aria-hidden="true">
+        <div class="speed-bar-fill" id="speed-bar-fill"></div>
+      </div>
+
+      <div class="card play-card">
+        <p class="question-text" id="question-text"></p>
+        <div class="answer-grid" id="answer-grid" role="group" aria-label="Answer choices"></div>
+        <div id="instant-feedback" class="instant-feedback" hidden aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- End / Summary Screen -->
+    <section id="end-screen" class="card end-card" hidden aria-labelledby="end-heading">
+      <div class="end-hero">
+        <div class="trophy-badge" id="trophy-badge" aria-hidden="true">🏆</div>
+        <h2 id="end-heading" tabindex="-1">Challenge Complete!</h2>
+        <p class="rank-pill" id="rank-pill">SPERS Speedster</p>
+        <p class="end-summary" id="end-summary"></p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-label">Accuracy</span>
+          <strong class="stat-val" id="res-accuracy">0%</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Total Score</span>
+          <strong class="stat-val" id="res-score">0</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Best Streak</span>
+          <strong class="stat-val" id="res-streak">0x</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Avg Speed</span>
+          <strong class="stat-val" id="res-speed">0s</strong>
+        </div>
+      </div>
+
+      <div id="mistake-recap" class="mistake-recap" hidden>
+        <h3>Quick Fixes (Questions Missed)</h3>
+        <div id="mistake-list" class="mistake-list"></div>
+      </div>
+
+      <div class="end-actions">
+        <button type="button" id="play-again-btn" class="primary-btn">Play Again</button>
+        <button type="button" id="change-mode-btn" class="secondary-btn">Choose Another Game</button>
+        <a href="index.html" class="nav-link">Try Full Mock Test →</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="speed-dash.js"></script>
+</body>
+</html>
