@@ -245,6 +245,37 @@ body {
   color: var(--teal);
 }
 
+.tag-sci {
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.tag-chi {
+  background: var(--red-soft);
+  color: var(--red);
+}
+
+.speak-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-block-size: 40px;
+  padding: 0.35rem 0.85rem;
+  margin-block-end: 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.speak-btn:hover {
+  background: #e2e8f0;
+}
+
 /* Game Screen */
 .game-layout {
   display: flex;

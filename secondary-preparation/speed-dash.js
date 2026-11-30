@@ -87,17 +87,30 @@
     };
   }
 
-  async function loadEnglishPool(level) {
+  async function loadBank(level) {
     if (bankCache[level]) return bankCache[level];
     try {
       const res = await fetch(`data/${level}.json`);
       if (!res.ok) throw new Error('Failed to load question bank');
       const data = await res.json();
-      bankCache[level] = Array.isArray(data.english) ? data.english : FALLBACK_ENGLISH;
+      bankCache[level] = {
+        english: Array.isArray(data.english) ? data.english : FALLBACK_ENGLISH,
+        science: Array.isArray(data.science) ? data.science : [],
+        chinese: Array.isArray(data.chinese) ? data.chinese : []
+      };
     } catch (_) {
-      bankCache[level] = FALLBACK_ENGLISH;
+      bankCache[level] = { english: FALLBACK_ENGLISH, science: [], chinese: [] };
     }
     return bankCache[level];
+  }
+
+  function speakMandarin(text) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'zh-SG';
+    utter.rate = 0.9;
+    window.speechSynthesis.speak(utter);
   }
 
   function generateMathBatch(level, count) {
@@ -173,12 +186,21 @@
     if (mode === 'blitz') {
       return generateMathBatch(level, 30);
     }
-    const engPool = await loadEnglishPool(level);
+    const bank = await loadBank(level);
     if (mode === 'sniper') {
-      return shuffle(engPool).slice(0, 10).map(shuffleOptions);
+      return shuffle(bank.english).slice(0, 10).map(shuffleOptions);
+    }
+    if (mode === 'science') {
+      return shuffle(bank.science).slice(0, 10).map(shuffleOptions);
+    }
+    if (mode === 'chinese') {
+      return shuffle(bank.chinese).slice(0, 10).map((item) => ({
+        ...shuffleOptions(item),
+        isChinese: true
+      }));
     }
     // sprint: 5 fresh English + 5 fresh dynamic Math
-    const eng = shuffle(engPool).slice(0, 5).map(shuffleOptions);
+    const eng = shuffle(bank.english).slice(0, 5).map(shuffleOptions);
     const math = generateMathBatch(level, 5);
     const mixed = [];
     for (let i = 0; i < 5; i += 1) {
@@ -206,7 +228,9 @@
     const titles = {
       sprint: '10-Question Mixed Sprint',
       blitz: '60-Second Math Blitz',
-      sniper: '10-Round Word Sniper'
+      sniper: '10-Round Word Sniper',
+      science: '10-Round Science Lab',
+      chinese: '10-Round Chinese Dash'
     };
     hudTitle.textContent = titles[mode];
     updateHud();
@@ -274,6 +298,17 @@
     hudTopic.textContent = q.topic;
     updateHud();
     questionText.textContent = q.q;
+    const oldSpeak = document.getElementById('dash-speak-btn');
+    if (oldSpeak) oldSpeak.remove();
+    if (q.isChinese) {
+      const speakBtn = document.createElement('button');
+      speakBtn.type = 'button';
+      speakBtn.id = 'dash-speak-btn';
+      speakBtn.className = 'speak-btn';
+      speakBtn.innerHTML = '<span aria-hidden="true">🔊</span> 朗读题目';
+      speakBtn.addEventListener('click', () => speakMandarin(q.q.replace(/（\s*）/g, '什么')));
+      questionText.insertAdjacentElement('afterend', speakBtn);
+    }
     instantFeedback.hidden = true;
     instantFeedback.textContent = '';
 

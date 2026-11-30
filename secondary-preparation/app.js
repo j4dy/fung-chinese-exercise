@@ -485,6 +485,430 @@
     }
   ];
 
+  const SCIENCE_QUESTIONS = [
+    {
+      id: 'S1',
+      section: 'Diversity',
+      prompt: 'Which property explains why copper is used to make electrical wires while plastic is used to coat them?',
+      options: [
+        'Copper is flexible and plastic is magnetic.',
+        'Copper is a good conductor of electricity and plastic is an electrical insulator.',
+        'Copper is lighter than plastic.',
+        'Plastic conducts electricity faster than copper.'
+      ],
+      answer: 1,
+      explanation: 'Copper conducts electricity well, while plastic is an insulator that prevents electric shocks.'
+    },
+    {
+      id: 'S2',
+      section: 'Diversity',
+      prompt: 'A student groups Organism X with fungi instead of plants. Which observation best supports this?',
+      options: [
+        'Organism X grows on damp bread and does not make its own food.',
+        'Organism X has green leaves.',
+        'Organism X needs sunlight to survive.',
+        'Organism X produces seeds inside fruits.'
+      ],
+      answer: 0,
+      explanation: 'Fungi do not have chlorophyll, cannot photosynthesise, and reproduce by spores.'
+    },
+    {
+      id: 'S3',
+      section: 'Cycles',
+      prompt: 'Which of the following correctly shows the 4-stage life cycle of a butterfly?',
+      options: [
+        'Egg → Nymph → Pupa → Adult',
+        'Egg → Larva → Pupa → Adult',
+        'Egg → Pupa → Larva → Adult',
+        'Egg → Tadpole → Nymph → Adult'
+      ],
+      answer: 1,
+      explanation: 'A butterfly undergoes complete metamorphosis: Egg → Larva (caterpillar) → Pupa → Adult.'
+    },
+    {
+      id: 'S4',
+      section: 'Cycles',
+      prompt: 'On a humid day, wet clothes take longer to dry because:',
+      options: [
+        'the air already contains a large amount of water vapour',
+        'water freezes inside the cloth',
+        'wind speed is always zero',
+        'clothes absorb heat from water vapour'
+      ],
+      answer: 0,
+      explanation: 'Higher humidity means the surrounding air holds more water vapour, slowing down evaporation.'
+    },
+    {
+      id: 'S5',
+      section: 'Cycles',
+      prompt: 'When ice melts into water at 0 °C, what happens to its temperature while it is melting?',
+      options: [
+        'It rises steadily to 100 °C.',
+        'It drops below 0 °C.',
+        'It remains constant at 0 °C until all the ice has melted.',
+        'It fluctuates up and down.'
+      ],
+      answer: 2,
+      explanation: 'During a change of state (melting), heat absorbed is used to melt the ice while temperature stays at 0 °C.'
+    },
+    {
+      id: 'S6',
+      section: 'Cycles',
+      prompt: 'A seed needs water, warmth, and ______ to germinate.',
+      options: ['sunlight', 'soil', 'oxygen (air)', 'fertiliser'],
+      answer: 2,
+      explanation: 'Germination requires water, warmth, and oxygen; seedlings only need sunlight after leaves grow.'
+    },
+    {
+      id: 'S7',
+      section: 'Systems',
+      prompt: 'A ring of bark (containing the food-carrying tubes) is removed from a stem. What happens above the cut after a few weeks?',
+      options: [
+        'The stem above the cut swells because food cannot travel downwards.',
+        'The leaves wither immediately because water cannot reach them.',
+        'The roots grow faster.',
+        'Nothing changes.'
+      ],
+      answer: 0,
+      explanation: 'Removing food-carrying tubes (phloem) stops sugar made in the leaves from moving down, causing swelling above the cut.'
+    },
+    {
+      id: 'S8',
+      section: 'Systems',
+      prompt: 'Which human organ system breaks down food into simpler substances that can be absorbed into the blood?',
+      options: ['Respiratory system', 'Circulatory system', 'Digestive system', 'Skeletal system'],
+      answer: 2,
+      explanation: 'The digestive system breaks down food into simpler substances absorbed mainly in the small intestine.'
+    },
+    {
+      id: 'S9',
+      section: 'Systems',
+      prompt: 'Compared to inhaled air, exhaled air contains:',
+      options: [
+        'more oxygen and less carbon dioxide',
+        'less oxygen and more carbon dioxide',
+        'no nitrogen at all',
+        'less water vapour'
+      ],
+      answer: 1,
+      explanation: 'Body cells use oxygen and produce carbon dioxide, so exhaled air has less oxygen and more carbon dioxide.'
+    },
+    {
+      id: 'S10',
+      section: 'Systems',
+      prompt: 'In a circuit with one battery and two bulbs connected in SERIES, what happens if a third identical bulb is added in series?',
+      options: [
+        'All three bulbs become brighter.',
+        'All three bulbs become dimmer.',
+        'Only the new bulb lights up.',
+        'The battery lasts forever.'
+      ],
+      answer: 1,
+      explanation: 'Adding more bulbs in series increases resistance and shares the battery’s electrical energy, making bulbs dimmer.'
+    },
+    {
+      id: 'S11',
+      section: 'Systems',
+      prompt: 'Which part of the human heart pumps oxygen-rich blood to the rest of the body?',
+      options: ['Right side of the heart', 'Left side of the heart', 'Windpipe', 'Diaphragm'],
+      answer: 1,
+      explanation: 'The left side of the heart receives oxygen-rich blood from the lungs and pumps it to the rest of the body.'
+    },
+    {
+      id: 'S12',
+      section: 'Interactions',
+      prompt: 'Which of the following is a non-contact force?',
+      options: ['Friction', 'Magnetic force', 'Push from a hand', 'Air resistance'],
+      answer: 1,
+      explanation: 'Magnetic force (and gravity) can act at a distance without physical contact.'
+    },
+    {
+      id: 'S13',
+      section: 'Interactions',
+      prompt: 'A wooden block is pulled across sandpaper and then across smooth glass using a spring balance. Why is the reading smaller on glass?',
+      options: [
+        'Glass has less friction than sandpaper.',
+        'Gravity disappears on glass.',
+        'The block has less mass on glass.',
+        'Glass attracts wood.'
+      ],
+      answer: 0,
+      explanation: 'Smooth glass produces less friction, so less pulling force is needed.'
+    },
+    {
+      id: 'S14',
+      section: 'Interactions',
+      prompt: 'Which adaptation helps water hyacinth plants float on the surface of a pond?',
+      options: [
+        'Deep taproots',
+        'Swollen leaf stalks filled with air spaces',
+        'Needle-like leaves',
+        'Thick waxy stems'
+      ],
+      answer: 1,
+      explanation: 'Air spaces in the swollen leaf stalks trap air, keeping the plant buoyant.'
+    },
+    {
+      id: 'S15',
+      section: 'Interactions',
+      prompt: 'Which organism in a food web is a producer?',
+      options: ['Caterpillar', 'Sparrow', 'Green fern', 'Mushroom'],
+      answer: 2,
+      explanation: 'Green plants like ferns make their own food via photosynthesis and are producers.'
+    },
+    {
+      id: 'S16',
+      section: 'Interactions',
+      prompt: 'Excessive burning of fossil fuels increases carbon dioxide in the atmosphere, which mainly leads to:',
+      options: ['global warming', 'soil erosion', 'more oxygen in the air', 'faster seed dispersal'],
+      answer: 0,
+      explanation: 'Carbon dioxide traps heat in the atmosphere, contributing to global warming.'
+    },
+    {
+      id: 'S17',
+      section: 'Energy',
+      prompt: 'A ball is held at the top of a ramp and released. As it rolls down, what energy conversion occurs?',
+      options: [
+        'Kinetic energy → Gravitational potential energy',
+        'Gravitational potential energy → Kinetic energy (and some heat/sound)',
+        'Chemical energy → Light energy',
+        'Electrical energy → Potential energy'
+      ],
+      answer: 1,
+      explanation: 'As height decreases and speed increases, gravitational potential energy converts into kinetic energy.'
+    },
+    {
+      id: 'S18',
+      section: 'Energy',
+      prompt: 'Why can we see a book lying on a desk in a lit room?',
+      options: [
+        'The book produces its own light.',
+        'Light from the lamp reflects off the book into our eyes.',
+        'Our eyes shoot light rays onto the book.',
+        'Heat from the lamp turns into a shadow.'
+      ],
+      answer: 1,
+      explanation: 'We see non-luminous objects when light reflects off their surfaces into our eyes.'
+    },
+    {
+      id: 'S19',
+      section: 'Energy',
+      prompt: 'Which experiment proves that light travels in straight lines?',
+      options: [
+        'Shining a torch through three cards with holes aligned in a straight row',
+        'Stirring sugar into hot water',
+        'Bringing two magnets together',
+        'Placing a plant in a dark cupboard'
+      ],
+      answer: 0,
+      explanation: 'Light passes through all three holes only when they are aligned in a straight line.'
+    },
+    {
+      id: 'S20',
+      section: 'Energy',
+      prompt: 'A potted plant is kept in the dark for 48 hours before a leaf is tested with iodine solution. Why?',
+      options: [
+        'To destarch the leaf so any starch found later was made during the experiment',
+        'To make the leaf grow faster',
+        'To remove all water from the roots',
+        'To turn the chlorophyll blue'
+      ],
+      answer: 0,
+      explanation: 'Keeping the plant in the dark uses up existing starch (destarching) before testing photosynthesis.'
+    }
+  ];
+
+  const CHINESE_COMP_PASSAGE = {
+    title: '阅读理解短文：诚实的报酬',
+    paragraphs: [
+      '放学回家的路上，小杰在巴士站的长椅上发现了一个黑色的钱包。他打开一看，里面不仅有几张钞票，还有一张身份证和几张银行卡。小杰心想：失主一定非常着急。',
+      '他在原地等了二十分钟，可是没有人回来找。天色渐渐暗了，小杰想起妈妈常说的话：“不是自己的东西，一分钱也不能拿。”于是，他决定把钱包送到附近的邻里警局。',
+      '警察叔叔表扬了小杰的诚实，并很快联系上了失主陈先生。第二天，陈先生特意写了一封感谢信送到小杰的学校。校长在周会上表扬了小杰，全校同学都为他鼓掌。'
+    ]
+  };
+
+  const CHINESE_QUESTIONS = [
+    {
+      id: 'C1',
+      section: '汉语拼音',
+      prompt: '选出「鼓励」的正确汉语拼音：',
+      options: ['gǔ lì', 'kǔ lì', 'gū lì', 'gǔ lǐ'],
+      answer: 0,
+      explanation: '「鼓励」读作 gǔ lì。'
+    },
+    {
+      id: 'C2',
+      section: '汉语拼音',
+      prompt: '选出「清楚」的正确汉语拼音：',
+      options: ['qīn chǔ', 'qīng chu', 'chīng chǔ', 'qīng zhǔ'],
+      answer: 1,
+      explanation: '「清楚」读作 qīng chu（前鼻音/后鼻音注意：qīng 为后鼻音）。'
+    },
+    {
+      id: 'C3',
+      section: '汉语拼音',
+      prompt: '选出「负责」的正确汉语拼音：',
+      options: ['fù zhé', 'fú zé', 'fù zé', 'hù zé'],
+      answer: 2,
+      explanation: '「负责」读作 fù zé（zé 为平舌音）。'
+    },
+    {
+      id: 'C4',
+      section: '汉语拼音',
+      prompt: '选出「温暖」的正确汉语拼音：',
+      options: ['wēn nuǎn', 'wēn luǎn', 'wěn nuǎn', 'yūn nuǎn'],
+      answer: 0,
+      explanation: '「温暖」读作 wēn nuǎn。'
+    },
+    {
+      id: 'C5',
+      section: '辨字与词语',
+      prompt: '我们要养成良好的卫生习惯，饭前便后要（ ）洗手。',
+      options: ['勤快', '记得', '忘记', '随便'],
+      answer: 1,
+      explanation: '「记得洗手」符合日常提醒与句意。'
+    },
+    {
+      id: 'C6',
+      section: '辨字与词语',
+      prompt: '经过几个月的刻苦训练，他的游泳（ ）提高了很多。',
+      options: ['水平', '和平', '公平', '平常'],
+      answer: 0,
+      explanation: '「提高水平」是常用搭配。'
+    },
+    {
+      id: 'C7',
+      section: '辨字与词语',
+      prompt: '公园里种满了五颜六色的花朵，真是（ ）极了！',
+      options: ["美丽", "丑陋", "无聊", "吵闹"],
+      answer: 0,
+      explanation: '形容花朵好看用「美丽」。'
+    },
+    {
+      id: 'C8',
+      section: '辨字与词语',
+      prompt: '哪一个字填入括号最合适？「大家一起（ ）量，看看怎样解决这个问题。」',
+      options: ['商', '伤', '赏', '上'],
+      answer: 0,
+      explanation: '「商量」表示一起讨论。'
+    },
+    {
+      id: 'C9',
+      section: '辨字与词语',
+      prompt: '哪一个字填入括号最合适？「请把你的名字（ ）写在答题纸上。」',
+      options: ['清', '青', '晴', '请'],
+      answer: 0,
+      explanation: '「清楚地写」或「写清」使用三点水的「清」。'
+    },
+    {
+      id: 'C10',
+      section: '辨字与词语',
+      prompt: '遇到不懂的生词时，我们可以（ ）词典。',
+      options: ['查', '看', '写', '听'],
+      answer: 0,
+      explanation: '「查词典」是标准搭配。'
+    },
+    {
+      id: 'C11',
+      section: '关联词与句式',
+      prompt: '（ ）今天风很大，（ ）同学们还是准时到操场集合。',
+      options: ['因为……所以……', '虽然……但是……', '如果……就……', '不仅……而且……'],
+      answer: 1,
+      explanation: '前后句意转折，应选「虽然……但是……」。'
+    },
+    {
+      id: 'C12',
+      section: '关联词与句式',
+      prompt: '（ ）平时多阅读，作文水平（ ）会进步。',
+      options: ['只要……就……', '虽然……但是……', '即使……也……', '不是……而是……'],
+      answer: 0,
+      explanation: '「只要……就……」表示充分条件。'
+    },
+    {
+      id: 'C13',
+      section: '关联词与句式',
+      prompt: '（ ）他生病发烧了，（ ）今天没来上课。',
+      options: ['因为……所以……', '虽然……但是……', '如果……就……', '不但……而且……'],
+      answer: 0,
+      explanation: '前因后果，应使用「因为……所以……」。'
+    },
+    {
+      id: 'C14',
+      section: '关联词与句式',
+      prompt: '下列哪一句没有语病？',
+      options: [
+        '我们要爱护校园里的一草一木。',
+        '校园里的一草一木我们要爱护它非常。',
+        '爱护校园里的一草一木是我们要。',
+        '我们一草一木要爱护在校园里。'
+      ],
+      answer: 0,
+      explanation: '第一句主谓宾完整、语序正确。'
+    },
+    {
+      id: 'C15',
+      section: '成语与俗语',
+      prompt: '他做事总是（ ），所以常常出错。',
+      options: ['马马虎虎', '一丝不苟', '聚精会神', '全神贯注'],
+      answer: 0,
+      explanation: '「马马虎虎」形容做事不认真、粗心大意。'
+    },
+    {
+      id: 'C16',
+      section: '成语与俗语',
+      prompt: '同学之间应该（ ），共同进步。',
+      options: ['互相帮助', '斤斤计较', '自以为是', '冷嘲热讽'],
+      answer: 0,
+      explanation: '「互相帮助」符合同学相处的正面语境。'
+    },
+    {
+      id: 'C17',
+      section: '阅读理解',
+      passage: CHINESE_COMP_PASSAGE,
+      prompt: '小杰在哪里发现了黑色的钱包？',
+      options: ['在教室里', '在巴士站的长椅上', '在邻里警局门口', '在家里'],
+      answer: 1,
+      explanation: '第一段提到「小杰在巴士站的长椅上发现了一个黑色的钱包」。'
+    },
+    {
+      id: 'C18',
+      section: '阅读理解',
+      passage: CHINESE_COMP_PASSAGE,
+      prompt: '小杰在原地等了二十分钟后，为什么把钱包送到警局？',
+      options: [
+        '因为天色渐暗且没人回来找，他想起妈妈的话决定交公',
+        '因为他想拿钱包去买东西',
+        '因为陈先生打电话叫他送去警局',
+        '因为长椅坏了'
+      ],
+      answer: 0,
+      explanation: '第二段说明等了二十分钟没人来找，天色渐暗，他记住妈妈的话「不是自己的东西，一分钱也不能拿」，于是送到警局。'
+    },
+    {
+      id: 'C19',
+      section: '阅读理解',
+      passage: CHINESE_COMP_PASSAGE,
+      prompt: '失主陈先生后来做了什么来感谢小杰？',
+      options: [
+        '送了他很多钱',
+        '写了一封感谢信送到小杰的学校',
+        '请他吃了一顿大餐',
+        '送了他一辆新脚踏车'
+      ],
+      answer: 1,
+      explanation: '第三段提到「陈先生特意写了一封感谢信送到小杰的学校」。'
+    },
+    {
+      id: 'C20',
+      section: '阅读理解',
+      passage: CHINESE_COMP_PASSAGE,
+      prompt: '这个故事主要赞扬小杰的什么品质？',
+      options: ['勇敢', '拾金不昧、诚实', '聪明', '幽默'],
+      answer: 1,
+      explanation: '故事标题与内容都赞扬了小杰拾金不昧、诚实的品质。'
+    }
+  ];
+
   // State
   const state = {
     paper: 'english',
@@ -561,19 +985,35 @@
   function startTest(paper, mode) {
     state.paper = paper;
     state.mode = mode;
-    state.questions = paper === 'english' ? ENGLISH_QUESTIONS : MATH_QUESTIONS;
+    const banks = {
+      english: ENGLISH_QUESTIONS,
+      math: MATH_QUESTIONS,
+      science: SCIENCE_QUESTIONS,
+      chinese: CHINESE_QUESTIONS
+    };
+    const durations = {
+      english: 25 * 60,
+      math: 18 * 60,
+      science: 20 * 60,
+      chinese: 20 * 60
+    };
+    const titles = {
+      english: 'SPERS-Sec / PSLE English Mock (30 MCQs)',
+      math: 'SPERS-Sec / PSLE Math Mock — No Calculator (20 MCQs)',
+      science: 'PSLE Science Mock (20 MCQs)',
+      chinese: 'PSLE Chinese / 小六华文 Mock (20 MCQs)'
+    };
+
+    state.questions = banks[paper] || ENGLISH_QUESTIONS;
     state.answers = new Array(state.questions.length).fill(null);
     state.checked = new Array(state.questions.length).fill(false);
     state.currentIndex = 0;
     state.finished = false;
 
-    state.totalSeconds = paper === 'english' ? 25 * 60 : 18 * 60;
+    state.totalSeconds = durations[paper] || 20 * 60;
     state.secondsLeft = state.totalSeconds;
 
-    quizPaperTitle.textContent =
-      paper === 'english'
-        ? 'SPERS-Sec / PSLE English Mock (30 MCQs)'
-        : 'SPERS-Sec / PSLE Math Mock — No Calculator (20 MCQs)';
+    quizPaperTitle.textContent = titles[paper] || titles.english;
     quizModeBadge.textContent = mode === 'exam' ? 'Exam Mode (Timed)' : 'Practice Mode';
 
     if (mode === 'exam') {

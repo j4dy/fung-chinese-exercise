@@ -282,5 +282,289 @@
       "ans": 1,
       "exp": "\"Impartial\" means fair and not favouring either side."
     }
+  ],
+  "science": [
+    {
+      "topic": "Diversity",
+      "q": "Which material is best suited for making the base of a cooking pot because it conducts heat well and has a high melting point?",
+      "opts": ["Wood", "Plastic", "Stainless steel", "Rubber"],
+      "ans": 2,
+      "exp": "Metals like stainless steel are good conductors of heat and do not melt at cooking temperatures."
+    },
+    {
+      "topic": "Diversity",
+      "q": "Which of the following is a characteristic of all mammals?",
+      "opts": ["They lay eggs.", "They breathe through gills.", "They have hair or fur on their bodies.", "They have three body parts."],
+      "ans": 2,
+      "exp": "All mammals have hair or fur and feed their young with milk."
+    },
+    {
+      "topic": "Cycles",
+      "q": "During which process does water vapour in the air turn into tiny water droplets on a cold glass?",
+      "opts": ["Evaporation", "Condensation", "Melting", "Boiling"],
+      "ans": 1,
+      "exp": "Warm water vapour loses heat to the cold glass and condenses into liquid water droplets."
+    },
+    {
+      "topic": "Cycles",
+      "q": "Which insect goes through a 3-stage life cycle (egg → nymph → adult)?",
+      "opts": ["Butterfly", "Mosquito", "Cockroach", "Beetle"],
+      "ans": 2,
+      "exp": "A cockroach has a 3-stage life cycle with a nymph stage; butterflies, mosquitoes, and beetles have 4 stages."
+    },
+    {
+      "topic": "Cycles",
+      "q": "Which factor will INCREASE the rate of evaporation of water from a wet towel?",
+      "opts": ["Folding the towel in half", "Putting it in a cool, dark room", "Spreading it out in a windy place", "Placing it inside a sealed plastic bag"],
+      "ans": 2,
+      "exp": "Larger exposed surface area and wind both increase the rate of evaporation."
+    },
+    {
+      "topic": "Systems",
+      "q": "In a flowering plant, which part transports water from the roots to the leaves?",
+      "opts": ["Food-carrying tubes (phloem)", "Water-carrying tubes (xylem)", "Stomata", "Anther"],
+      "ans": 1,
+      "exp": "Water-carrying tubes transport water and mineral salts upwards from the roots to the leaves."
+    },
+    {
+      "topic": "Systems",
+      "q": "Where does most of the absorption of digested food into the bloodstream take place in the human body?",
+      "opts": ["Stomach", "Gullet", "Small intestine", "Large intestine"],
+      "ans": 2,
+      "exp": "Digestion finishes in the small intestine, where digested nutrients are absorbed into the bloodstream."
+    },
+    {
+      "topic": "Systems",
+      "q": "Two identical bulbs are connected in PARALLEL to a battery. If one bulb fuses, what happens to the other bulb?",
+      "opts": ["It goes out too.", "It becomes dimmer.", "It stays lit with the same brightness.", "It fuses immediately."],
+      "ans": 2,
+      "exp": "In a parallel circuit, each bulb has its own closed path to the battery, so the other bulb remains lit."
+    },
+    {
+      "topic": "Systems",
+      "q": "Which gas is absorbed from the air by human lungs into the blood and carried to all body cells?",
+      "opts": ["Carbon dioxide", "Oxygen", "Nitrogen", "Water vapour"],
+      "ans": 1,
+      "exp": "The respiratory and circulatory systems work together to deliver oxygen to body cells."
+    },
+    {
+      "topic": "Interactions",
+      "q": "Why are grooves (treads) carved onto the soles of running shoes?",
+      "opts": ["To reduce air resistance", "To increase friction so the runner does not slip", "To decrease the mass of the shoe", "To increase magnetic force"],
+      "ans": 1,
+      "exp": "Rough treads increase friction between the shoe and the ground, providing better grip."
+    },
+    {
+      "topic": "Interactions",
+      "q": "In the food chain: Grass → Grasshopper → Frog → Snake, what happens if all the frogs are removed?",
+      "opts": ["The grasshopper population will increase.", "The snake population will increase.", "The grass population will increase.", "Nothing will change."],
+      "ans": 0,
+      "exp": "Without frogs to eat them, the grasshopper population will increase (while snakes lose their food source)."
+    },
+    {
+      "topic": "Interactions",
+      "q": "A magnet is brought near an object and REPELS it. What can we conclude about the object?",
+      "opts": ["It is made of iron.", "It is made of copper.", "It must be another magnet.", "It is a non-magnetic material."],
+      "ans": 2,
+      "exp": "Only two magnets with like poles facing each other can repel; magnetic materials like iron only attract."
+    },
+    {
+      "topic": "Interactions",
+      "q": "How do streamlined bodies help dolphins swim fast in water?",
+      "opts": ["They increase gravitational pull.", "They reduce water resistance.", "They increase friction.", "They help dolphins float without moving."],
+      "ans": 1,
+      "exp": "A streamlined shape reduces water resistance (drag) when moving through water."
+    },
+    {
+      "topic": "Energy",
+      "q": "A metal spoon placed in a cup of hot soup becomes hot after a few minutes because:",
+      "opts": ["coldness travels from the spoon to the soup", "heat travels from the hot soup to the cooler spoon", "the spoon creates its own heat", "light energy turns into heat"],
+      "ans": 1,
+      "exp": "Heat always flows from a hotter object (the soup) to a cooler object (the spoon)."
+    },
+    {
+      "topic": "Energy",
+      "q": "Which energy conversion takes place when a battery-operated torch is switched on?",
+      "opts": ["Electrical → Chemical → Light", "Chemical potential → Electrical → Light & Heat", "Kinetic → Electrical → Light", "Heat → Chemical → Light"],
+      "ans": 1,
+      "exp": "A battery stores chemical potential energy, which converts to electrical energy and then light (and heat) energy."
+    },
+    {
+      "topic": "Energy",
+      "q": "When an object is moved CLOSER to a light source, what happens to the shadow cast on a screen behind it?",
+      "opts": ["The shadow becomes smaller.", "The shadow becomes bigger.", "The shadow disappears.", "The shadow stays the exact same size."],
+      "ans": 1,
+      "exp": "Moving an opaque object closer to the light source blocks more light, making the shadow larger."
+    },
+    {
+      "topic": "Energy",
+      "q": "Which of the following is NOT needed for green plants to carry out photosynthesis?",
+      "opts": ["Light", "Carbon dioxide", "Water", "Oxygen"],
+      "ans": 3,
+      "exp": "Photosynthesis uses light, carbon dioxide, and water to make food; oxygen is produced, not required."
+    },
+    {
+      "topic": "Interactions",
+      "q": "Why do desert cacti have needle-like leaves (spines)?",
+      "opts": ["To attract insects for pollination", "To reduce water loss through transpiration", "To absorb more sunlight", "To help the plant float"],
+      "ans": 1,
+      "exp": "Small, needle-like leaves reduce surface area, minimising water loss in hot, dry deserts."
+    },
+    {
+      "topic": "Systems",
+      "q": "Which part of a plant produces pollen grains?",
+      "opts": ["Ovary", "Stigma", "Anther", "Sepal"],
+      "ans": 2,
+      "exp": "The anther (part of the stamen) produces pollen grains."
+    },
+    {
+      "topic": "Cycles",
+      "q": "Why does a balloon inflate when air is blown into it?",
+      "opts": ["Air has no mass.", "Air takes up space and has no definite shape.", "Air has a definite volume.", "Air is a liquid."],
+      "ans": 1,
+      "exp": "Air is matter: it occupies space and takes the shape of its container."
+    }
+  ],
+  "chinese": [
+    {
+      "topic": "汉语拼音",
+      "q": "下列哪一个词语的汉语拼音是正确的？「图书馆」",
+      "opts": ["tú shū guǎn", "tú sū guǎn", "tǔ shū guǎn", "tú shū guàn"],
+      "ans": 0,
+      "exp": "「图书馆」读作 tú shū guǎn。"
+    },
+    {
+      "topic": "汉语拼音",
+      "q": "选出「参加」的正确拼音：",
+      "opts": ["chān jiā", "cān jiā", "cāng jiā", "cān zhā"],
+      "ans": 1,
+      "exp": "「参加」读作 cān jiā（平舌音 cān）。"
+    },
+    {
+      "topic": "汉语拼音",
+      "q": "选出「热闹」的正确拼音：",
+      "opts": ["rè nào", "lè nào", "rè lào", "ruò nào"],
+      "ans": 0,
+      "exp": "「热闹」读作 rè nao / rè nào。"
+    },
+    {
+      "topic": "汉语拼音",
+      "q": "选出「尊重」的正确拼音：",
+      "opts": ["zhūn zhòng", "zūn zhòng", "zūn zòng", "zhūn zòng"],
+      "ans": 1,
+      "exp": "「尊重」读作 zūn zhòng（zūn 为平舌音，zhòng 为翘舌音）。"
+    },
+    {
+      "topic": "辨字与词语",
+      "q": "考试快到了，同学们都在（ ）地复习功课。",
+      "opts": ["专心", "粗心", "灰心", "贪心"],
+      "ans": 0,
+      "exp": "「专心」表示集中精神，符合复习功课的语境。"
+    },
+    {
+      "topic": "辨字与词语",
+      "q": "我们要（ ）时间，不要把宝贵的青春浪费掉。",
+      "opts": ["爱护", "珍惜", "保护", "照顾"],
+      "ans": 1,
+      "exp": "「珍惜时间」是固定搭配。"
+    },
+    {
+      "topic": "辨字与词语",
+      "q": "经过老师的耐心（ ），小明终于明白了这道数学题。",
+      "opts": ["教导", "骄傲", "交谈", "叫喊"],
+      "ans": 0,
+      "exp": "「耐心教导」表示老师细心教导学生。"
+    },
+    {
+      "topic": "辨字与词语",
+      "q": "虽然遇到了很大的困难，但是他从不（ ）。",
+      "opts": ["放弃", "坚持", "努力", "成功"],
+      "ans": 0,
+      "exp": "前面说「遇到困难」，后面转折「从不放弃」最合逻辑。"
+    },
+    {
+      "topic": "辨字与词语",
+      "q": "哪一个字填入括号最合适？「（ ）然如此，我们就按计划出发吧。」",
+      "opts": ["即", "既", "记", "季"],
+      "ans": 1,
+      "exp": "「既然」表示先提出事实或前提，再得出结论。"
+    },
+    {
+      "topic": "辨字与词语",
+      "q": "哪一个字填入括号最合适？「他每天早上都去公园（ ）步。」",
+      "opts": ["泡", "抱", "跑", "饱"],
+      "ans": 2,
+      "exp": "「跑步」是运动的正确用字。"
+    },
+    {
+      "topic": "关联词与句式",
+      "q": "（ ）明天下雨，运动会（ ）改期举行。",
+      "opts": ["虽然……但是……", "因为……所以……", "如果……就……", "不但……而且……"],
+      "ans": 2,
+      "exp": "「明天下雨」是假设条件，应配「如果……就……」。"
+    },
+    {
+      "topic": "关联词与句式",
+      "q": "姐姐（ ）会弹钢琴，（ ）会画水彩画。",
+      "opts": ["虽然……但是……", "不但……而且……", "因为……所以……", "只要……就……"],
+      "ans": 1,
+      "exp": "两项才能并列递进，应使用「不但……而且……」。"
+    },
+    {
+      "topic": "关联词与句式",
+      "q": "（ ）天气很冷，爷爷（ ）坚持每天早起锻炼。",
+      "opts": ["虽然……但是……", "如果……就……", "因为……所以……", "只有……才……"],
+      "ans": 0,
+      "exp": "前后语义转折，使用「虽然……但是……」。"
+    },
+    {
+      "topic": "关联词与句式",
+      "q": "（ ）认真听课，成绩（ ）能慢慢提高。",
+      "opts": ["即使……也……", "只有……才……", "虽然……但是……", "与其……不如……"],
+      "ans": 1,
+      "exp": "「只有……才……」表示必要条件。"
+    },
+    {
+      "topic": "关联词与句式",
+      "q": "下列哪一句没有语病？",
+      "opts": ["我昨天买了一本非常好看的故事书。", "我昨天买了非常好看的一本故事书。", "昨天我买故事书一本非常好看。", "我买了一本故事书昨天非常好看。"],
+      "ans": 0,
+      "exp": "「我昨天买了一本非常好看的故事书」语序自然正确。"
+    },
+    {
+      "topic": "成语与俗语",
+      "q": "他总是把今天的事拖到明天，真是（ ）！",
+      "opts": ["半途而废", "明日复明日（拖拖拉拉）", "专心致志", "刻苦耐劳"],
+      "ans": 1,
+      "exp": "拖延时间、不及时完成任务可用「拖拖拉拉」。"
+    },
+    {
+      "topic": "成语与俗语",
+      "q": "看到老奶奶摔倒了，路人纷纷（ ）上前帮忙。",
+      "opts": ["袖手旁观", "争先恐后", "自私自利", "不知所措"],
+      "ans": 1,
+      "exp": "「争先恐后」形容大家积极抢着上前帮忙。"
+    },
+    {
+      "topic": "成语与俗语",
+      "q": "做事情不能（ ），遇到一点困难就停下来。",
+      "opts": ["坚持不懈", "半途而废", "雪中送炭", "守望相助"],
+      "ans": 1,
+      "exp": "「半途而废」比喻做事有头无尾，中途停止。"
+    },
+    {
+      "topic": "短文理解",
+      "q": "「小华每天睡前都会把书包收拾好，第二天早上就不会手忙脚乱。」这句话告诉我们什么道理？",
+      "opts": ["早上不要去上学", "提前做好准备能让人更从容", "书包越重越好", "晚上不应该睡觉"],
+      "ans": 1,
+      "exp": "睡前收拾书包就是提前做好准备，第二天自然从容不慌。"
+    },
+    {
+      "topic": "短文理解",
+      "q": "「一寸光阴一寸金，寸金难买寸光阴。」这句名言主要强调什么？",
+      "opts": ["金子比时间更值钱", "时间非常宝贵，失去了买不回来", "大家都要去买金子", "每天只需要学习一寸"],
+      "ans": 1,
+      "exp": "这句话比喻时间无比宝贵，金钱也买不到。"
+    }
   ]
 }
